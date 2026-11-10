@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · **Íslenska** · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · **Íslenska** · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Rúmfræði og deyfing
 
@@ -39,8 +39,8 @@ Locator (4, 6 eða 8 stafir; miðja reitsins, Maidenhead-kerfi IARU) [14]. Fjarl
 
 **Heimild:** formúlan úr grein Cerrotta–Sartori (mynd 7), með x = d/r, þar sem d er fjarlægð eftir yfirborði að endurvarpspunktinum, H hæð slóðarinnar og h hæð stöðvarinnar [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Prófun:** hún samsvarar nákvæmri kúlurúmfræði innan 0,03°. Forritið notar arkustangens með tveimur breytum, sem gefur neikvæð gildi handan sjóndeildarhrings og forðast lotuvandann sem nefndur er í greininni. Neikvætt hæðarhorn að miðpunktinum þýðir *leiðin er handan rúmfræðilegrar drægni eins stökks*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Fjarlægð eftir yfirborði þar sem geisli með hæðarhorn e nær hæðinni H (rúmfræðileg andhverfa formúlunnar hér að ofan) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Prófun:** H = 89,5 km, e = 0° → **1062 km**. Í dæmi greinarinnar (JN44BB–IO53RT) setur teikningin skurðpunkta sjóndeildarhringsins um 870 km frá stöðvunum, sem samsvarar geisla sem lyft er um 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Heimild:** greinin staðsetur skurðpunkta ferlanna þar sem sjóndeildarhringur hvorrar stöðvar mætir E-laginu: skurðpunkta tveggja hringja með hornradíus ρ = d_H/r með miðju í A og B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Ef 1 − |p0|² < 0 er leiðin lengri en 2·d_H og stöðvarnar sjá **ekkert sameiginlegt svæði í E-laginu**.
@@ -70,40 +69,42 @@ Ef 1 − |p0|² < 0 er leiðin lengri en 2·d_H og stöðvarnar sjá **ekkert sa
 
 ## Hot A og Hot B
 
-**Heimild:** endurvörpin safnast á tvö svæði („heita bletti“) um **50–150 km sitt hvorum megin við miðpunktinn**. Þetta er grunnurinn að töflunni um frávik loftnets í AMS Bulletin No. 203, sem W8WN tók upp (frávik 10° fyrir 1500 og 1800 km leiðir); MSHV eftir LZ2HV notar sama viðmið.
+**Heimild:** endurvörp stopulla loftsteina safnast á tvö svæði („heita bletti“) sitt hvorum megin við miðpunktinn. J. Richardson (AMS) gefur í töflunni sem DJ5HG vitnar í (*Die Geometrie von Meteorscatterverbindungen*, 2004) frávik loftnetsins frá beinu stefnunni: **13° við 1000 km, 11° við 1250 km, 10° við 1500 og 2000 km**. AMS Bulletin No. 203, sem W8WN tók upp, gefur 10° við 1500 og 1800 km.
 
-**Val:** Hot A og Hot B eru punktarnir í fjarlægðinni s frá miðpunktinum M, hornrétt á leiðina (s = 150 km, stillanlegt 30–400 km); A vinstra megin séð frá þinni stöð að DX, B hægra megin [21]. Frávikið séð frá stöðinni er um það bil [22]:
+**Val:** Hot A og Hot B eru punktarnir í fjarlægðinni s frá miðpunktinum M, hornrétt á leiðina. Þegar hakað er við *auto (AMS)* (sjálfgefið) fæst s úr frávikinu í töflu Richardsons, línulega brúað (13° undir 1000 km, 10° yfir 2000 km): s = (D/2)·tan(frávik). Án haks er s slegið inn handvirkt, 30–400 km (MSHV notar 150 km); A vinstra megin séð frá þinni stöð að DX, B hægra megin [21]. Frávikið séð frá stöðinni er um það bil [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Prófun:** JN70CN–IN78UO, D = 1710 km: 6,7° með s = 100 km, **10,0° með s = 150 km** (sama og MSHV og AMS/W8WN), 13,2° með s = 200 km.
+**Prófun:** með AMS-töflunni, 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, það sama og þeir 150 km sem notaðir voru áður og MSHV notar; á stuttum leiðum færir taflan heitu blettina nær miðpunktinum.
 
 ## Leiðardeyfing undirþéttra slóða
 
-**Heimild:** jafna McKinleys fyrir undirþéttar slóðir (β = 0, sin α = 1), án loftnetsmögnunar; q = línuleg rafeindaþéttni, r_e = klassískur rafeindageisli = 2,818·10⁻¹⁵ m, R1, R2 fjarlægðir frá slóðinni, φ hálft dreifihornið [36]:
+**Heimild:** jafna McKinleys og ITU-R-tilmæli P.843 fyrir undirþéttar slóðir (sin α = 1), án loftnetsmögnunar; q = línuleg rafeindaþéttni, r_e = klassískur rafeindageisli = 2,818·10⁻¹⁵ m, R1, R2 fjarlægðir frá slóðinni, φ hálft dreifihornið, β hornið milli slóðarinnar og sléttu leiðarinnar, a₁ upphafsgeislastuðull með r₀ í m og h í km (P.843, jöfnur 4 og 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Prófun:** með q = 10¹⁴ rafeindir/m á 144 MHz: **181–192 dB** milli 600 og 2200 km, í samræmi við viðmiðanir greinarinnar á 144 MHz: **182 dB lágmark** (GM8JBJ, eftir Kaiser & Closs 1952) og **200 dB að meðaltali** (OH5IY).
+**Val:** aflreikningurinn og deyfingartaflan nota β = 90° (slóð sem sker sléttu leiðarinnar, óhagstæðasta tilvikið: varfærið gildi) og aflreikningurinn sýnir einnig besta tilvikið, β = 0. r₀ er tekið í meðalhæð bergmála fyrir tíðnina, h = 124 − 17 log f (P.843, jafna 15): 0,76 m í 95 km fyrir 50 MHz, 0,40 m í 87 km fyrir 144 MHz, 0,21 m í 79 km fyrir 432 MHz. Yfir 1000 km er a₁ 0,2 dB á 50 MHz, 0,6 dB á 144 MHz og 1,4 dB á 432 MHz (2,9 dB við 600 km); í föstu 102 km hæð DJ5HG væri hann um 70 dB á 432 MHz, þ.e. ekkert bergmál.
+
+**Prófun:** með q = 10¹⁴ rafeindir/m, slóðir í 89,5 km og β = 0, á 144 MHz: **182–192 dB** milli 600 og 2100 km (185 dB við 1000 km), innan bilsins **172–190 dB** sem John Worsnop **G4BAO** reiknaði í doktorsritgerð sinni, eins og GM8JBJ greinir frá. Með β = 90° eykst deyfingin um 10 dB við 600 km, 13 dB við 1000 km og 16 dB við 2100 km; **200 dB meðaltal** OH5IY liggur milli tilvikanna tveggja. 182 dB í töflu GM8JBJ eru ekki staðfesting: taflan gefur enga tíðni, 86,4 dB hennar á hvern legg eru deyfing í lausu rúmi yfir 500 km á 1 MHz (liðinn 20 log f vantar: 129,6 dB á 144 MHz) og liðir hennar leggjast saman í 163,8 dB, ekki 182; á síðunni stendur hvorki „lágmark“ né „144 MHz“.
 
 ## Aflreikningur
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Mögnun er slegin inn í dBi og notuð í dBd (dBi − 2,15). Skýrslan gefur einnig borð fyrir báru með **meðalleiðardeyfingu OH5IY** (200 dB á 144 MHz, kvörðuð með λ³ að völdu tíðnisviði). Viðmiðun greinarinnar: um **70 dBm EIRP** þarf (−130 dBm + 200 dB, t.d. um 400 W inn á 14 dBi).
+[37–38]. Mögnun er slegin inn og notuð í dBi: deyfing McKinleys miðast við jafnátta loftnet, svo engin 2,15 dB tvípólsleiðrétting er dregin frá (EIRP = afl + mögnun). Skýrslan gefur einnig borð fyrir báru með **meðalleiðardeyfingu OH5IY** (200 dB á 144 MHz, kvörðuð með λ³ að völdu tíðnisviði). Viðmiðun greinarinnar: um **70 dBm EIRP** þarf (−130 dBm + 200 dB, t.d. um 400 W inn á 14 dBi).
 
 ## Loftnetsmögnun og geisli
 
 **Mögnun – heimild:** ferill Günters Hoch **DL6WU** fyrir löng Yagi-loftnet sem fall af lengd bómunnar L, eftir frásögn W8IO (gildir frá um 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Prófun á móti NEC-líkönum L.B. Cebik W4RNL á 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Munurinn fer aldrei yfir **0,1 dB**: mögnunin ræðst meira af lengd bómunnar 
 
 **Geisli – heimild:** regla Kraus, með hringlaga geisla θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Prófun:** NEC-líkön W4RNL af DL6WU Yagi-loftnetum gefa **láréttan geisla 5–10 % mjórri** en Kraus: 33,8° / 26,4° / 22,6° fyrir 12, 19 og 26 stök, á móti 37,3° / 28,0° / 23,9°. Einfaldar formúlur hunsa fremri hliðargeislana (W4RNL, *Long-Boom Yagi Rules of Thumb*). Á löngum bómum er lóðrétti geislinn aðeins breiðari en sá lárétti (14 λ: 18,4° / 18,8°).
 
 **Val** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Dæmi: 14 λ Yagi á 432 MHz → 20,3 dBi, geisli 18,1° láréttur og 19,5° lóðréttur; líkön W4RNL gefa 20,4 dBi og 18,4° / 18,8°. Þetta eru nálgunarreglur leiddar af fáeinum DL6WU-loftnetum.

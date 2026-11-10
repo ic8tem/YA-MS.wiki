@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · **עברית** · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · **עברית** · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # גאומטריה והנחתה
 
@@ -39,8 +39,8 @@
 
 **מקור:** הנוסחה של מאמר Cerrotta–Sartori (איור 7), עם x = d/r, ‏d המרחק הקרקעי לנקודת ההחזרה, H גובה השובלים ו-h גובה התחנה [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **בדיקה:** היא תואמת את הגאומטריה הכדורית המדויקת בטווח של 0.03°. התוכנה משתמשת בפונקציית הארקטנגנס בעלת שני הארגומנטים, הנותנת ערכים שליליים מעבר לאופק ונמנעת מבעיית המחזוריות שהוזכרה במאמר. הגבהה שלילית לעבר נקודת האמצע פירושה *הנתיב חורג מהטווח הגאומטרי של קפיצה אחת*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 המרחק הקרקעי שבו קרן בהגבהה e מגיעה לגובה H (ההפך הגאומטרי של הנוסחה הקודמת) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **בדיקה:** H = 89.5 km, ‏e = 0° ← **1062 km**. בדוגמה של המאמר (JN44BB–IO53RT) השרטוט ממקם את חציות האופק כ-870 km מהתחנות, מה שמתאים לאונה מוגבהת בכ-2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **מקור:** המאמר מאתר את נקודות החיתוך של העקומות שבהן האופק של כל תחנה פוגש את שכבת E: נקודות החיתוך של שני מעגלים ברדיוס זוויתי ρ = d_H/r שמרכזיהם ב-A וב-B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 אם 1 − |p0|² < 0 הנתיב ארוך מ-2·d_H והתחנות אינן רואות **שום אזור משותף בשכבת E**.
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A ו-Hot B
 
-**מקור:** ההחזרות מתרכזות בשני אזורים ("נקודות חמות") כ-**50–150 km משני צידי נקודת האמצע**. זהו הבסיס לטבלת היסט האנטנה של AMS Bulletin No. 203, שאומצה על ידי W8WN (היסט 10° לנתיבים של 1500 ו-1800 km); ‏MSHV של LZ2HV משתמשת באותו קריטריון.
+**מקור:** ההחזרות של מטאורים ספורדיים מתרכזות בשני אזורים ("נקודות חמות") משני צידי נקודת האמצע. J. Richardson ‏(AMS), בטבלה ש-DJ5HG מצטט (*Die Geometrie von Meteorscatterverbindungen*, 2004), נותן את היסט האנטנה מהכיוון הישיר: **13° ב-1000 km, ‏11° ב-1250 km, ‏10° ב-1500 וב-2000 km**. ‏AMS Bulletin No. 203, שאומץ על ידי W8WN, נותן 10° ב-1500 וב-1800 km.
 
-**בחירה:** Hot A ו-Hot B הן הנקודות במרחק s מנקודת האמצע M, בניצב לנתיב (s = 150 km, ניתן לכוונון 30–400 km); A משמאל במבט מהתחנה שלך לעבר ה-DX, ‏B מימין [21]. ההיסט כפי שנראה מהתחנה הוא בקירוב [22]:
+**בחירה:** Hot A ו-Hot B הן הנקודות במרחק s מנקודת האמצע M, בניצב לנתיב. כאשר *auto (AMS)* מסומן (ברירת מחדל), s נגזר מההיסט בטבלת Richardson, באינטרפולציה ליניארית (13° מתחת ל-1000 km, ‏10° מעל 2000 km): s = (D/2)·tan(היסט). כשאינו מסומן, s מוזן ידנית, 30–400 km ‏(MSHV משתמשת ב-150 km); A משמאל במבט מהתחנה שלך לעבר ה-DX, ‏B מימין [21]. ההיסט כפי שנראה מהתחנה הוא בקירוב [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**בדיקה:** JN70CN–IN78UO, ‏D = 1710 km: ‏6.7° עם s = 100 km, **10.0° עם s = 150 km** (כמו ב-MSHV וב-AMS/W8WN), ‏13.2° עם s = 200 km.
+**בדיקה:** עם טבלת AMS, ‏1000 km → 13°, s ≈ 115 km; ‏1250 km → 11°, s ≈ 121 km; ‏1500 km → 10°, s ≈ 132 km; ‏2000 km → 10°, s ≈ 176 km. ‏JN70CN–IN78UO ‏(1710 km) → 10°, s ≈ 151 km, כמו 150 ה-km ששימשו קודם ושבהם משתמשת MSHV; בנתיבים קצרים הטבלה מקרבת את הנקודות החמות לנקודת האמצע.
 
 ## הנחתת נתיב תת-צפופה
 
-**מקור:** משוואת McKinley לשובלים תת-צפופים (β = 0, ‏sin α = 1), ללא הגבר האנטנות; q = צפיפות אלקטרונים קווית, r_e = רדיוס האלקטרון הקלאסי = 2.818·10⁻¹⁵ m, ‏R1, R2 המרחקים מהשובל, φ מחצית זווית הפיזור [36]:
+**מקור:** משוואת McKinley והמלצה ITU-R P.843 לשובלים תת-צפופים (sin α = 1), ללא הגבר האנטנות; q = צפיפות אלקטרונים קווית, r_e = רדיוס האלקטרון הקלאסי = 2.818·10⁻¹⁵ m, ‏R1, R2 המרחקים מהשובל, φ מחצית זווית הפיזור, β הזווית בין השובל למישור הנתיב, a₁ מקדם הרדיוס ההתחלתי, עם r₀ ב-m ו-h ב-km (P.843, משוואות 4 ו-7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**בדיקה:** עם q = 10¹⁴ אלקטרונים/m ב-144 MHz: **181–192 dB** בין 600 ל-2200 km, בהתאם למקורות המאמר ב-144 MHz: **182 dB מינימום** (GM8JBJ, לפי Kaiser & Closs 1952) ו-**200 dB בממוצע** (OH5IY).
+**בחירה:** מאזן הקישור וטבלת ההנחתות משתמשים ב-β = 90° (שובל החוצה את מישור הנתיב, המקרה הפחות נוח: ערך זהיר), והמאזן מציג גם את המקרה הטוב ביותר, β = 0. r₀ נלקח בגובה ההד הממוצע עבור התדר, h = 124 − 17 log f (P.843, משוואה 15): 0.76 m ב-95 km עבור 50 MHz, ‏0.40 m ב-87 km עבור 144 MHz, ‏0.21 m ב-79 km עבור 432 MHz. לאורך 1000 km ‏a₁ הוא 0.2 dB ב-50 MHz, ‏0.6 dB ב-144 MHz ו-1.4 dB ב-432 MHz (2.9 dB ב-600 km); בגובה הקבוע של DJ5HG, ‏102 km, הוא היה כ-70 dB ב-432 MHz, כלומר אין הד כלל.
+
+**בדיקה:** עם q = 10¹⁴ אלקטרונים/m, שובלים ב-89.5 km ו-β = 0, ב-144 MHz: **182–192 dB** בין 600 ל-2100 km (185 dB ב-1000 km), בתוך הטווח **172–190 dB** שחישב John Worsnop **G4BAO** בעבודת הדוקטורט שלו, כפי שמדווח GM8JBJ. עם β = 90° ההנחתה גדלה ב-10 dB ב-600 km, ב-13 dB ב-1000 km וב-16 dB ב-2100 km; **200 dB בממוצע** של OH5IY נמצאים בין שני המקרים. 182 dB שבטבלה של GM8JBJ אינם אישור: הטבלה אינה מציינת תדר, ‏86.4 dB שלה לכל מקטע הם הנחתת המרחב החופשי על פני 500 km ב-1 MHz (חסר האיבר 20 log f: ‏129.6 dB ב-144 MHz) וסכום פריטיה הוא 163.8 dB, לא 182; העמוד אינו אומר "מינימום" ולא "144 MHz".
 
 ## מאזן קישור
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. ההגברים מוזנים ב-dBi ומשמשים ב-dBd ‏(dBi − 2.15). הדוח נותן גם את המרווח עם **הנחתת הנתיב הממוצעת של OH5IY** (‏200 dB ב-144 MHz, מותאמת לפי λ³ לפס שנבחר). מקור המאמר: נדרשים כ-**70 dBm EIRP** ‏(−130 dBm + 200 dB, למשל כ-400 W לאנטנה של 14 dBi).
+[37–38]. ההגברים מוזנים ומשמשים ב-dBi: הנחתה של McKinley מתייחסת לאנטנות איזוטרופיות, ולכן לא מופחת תיקון הדיפול של 2.15 dB ‏(EIRP = הספק + הגבר). הדוח נותן גם את המרווח עם **הנחתת הנתיב הממוצעת של OH5IY** (‏200 dB ב-144 MHz, מותאמת לפי λ³ לפס שנבחר). מקור המאמר: נדרשים כ-**70 dBm EIRP** ‏(−130 dBm + 200 dB, למשל כ-400 W לאנטנה של 14 dBi).
 
 ## הגבר האנטנה והאונה
 
 **הגבר – מקור:** העקומה של Günter Hoch **DL6WU** ליאגי ארוכות כפונקציה של אורך הבום L, כפי שדווחה על ידי W8IO (תקפה החל מכ-2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **בדיקה מול מודלי ה-NEC של L.B. Cebik W4RNL ב-432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **אונה – מקור:** כלל Kraus, עם אונה עגולה θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **בדיקה:** מודלי ה-NEC של W4RNL ליאגי DL6WU נותנים **אונה אופקית צרה ב-5–10 %** מ-Kraus: ‏33.8° / 26.4° / 22.6° עבור 12, 19 ו-26 אלמנטים, לעומת 37.3° / 28.0° / 23.9°. נוסחאות פשוטות מתעלמות מהאונות הצדדיות הקדמיות (W4RNL, *Long-Boom Yagi Rules of Thumb*). בבומים ארוכים האונה האנכית רחבה מעט מהאופקית (14 λ: ‏18.4° / 18.8°).
 
 **בחירה** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 דוגמה: יאגי של 14 λ ב-432 MHz ← 20.3 dBi, אונה 18.1° אופקית ו-19.5° אנכית; המודלים של W4RNL נותנים 20.4 dBi ו-18.4° / 18.8°. אלה כללים מקורבים הנגזרים מכמה אנטנות DL6WU.

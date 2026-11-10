@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · **한국어** · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · **한국어** · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # 설정과 데이터 폴더
 
@@ -16,7 +16,7 @@
 
 ## 언어
 
-인터페이스 언어 36가지:
+인터페이스 언어 36가지로, YAEC 및 E-LAYER ANALYZER와 같습니다(YAEC와 공통인 용어는 같은 방식으로 번역했습니다):
 
 | 언어 | 코드 | 파일 |
 |---|---|---|
@@ -25,8 +25,8 @@
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-처음 실행할 때 YA-MS는 **시스템 언어**가 이 중 하나이면 그 언어를, 아니면 이탈리아어를 사용합니다. 숫자와 날짜는 선택한 언어를 따릅니다(예: 영어는 소수점, 이탈리아어와 독일어는 쉼표). 번역 파일에 없는 텍스트는 이탈리아어로 표시됩니다. Linux에서 일본어를 표시하려면 알맞은 글꼴이 필요합니다: [문제 해결](Troubleshooting-FAQ-ko#linux-일본어-문자가-네모로-표시됨)을 참조하세요.
+처음 실행할 때 YA-MS는 **시스템 언어**가 이 중 하나이면 그 언어를, 아니면 이탈리아어를 사용합니다. 숫자와 날짜는 선택한 언어를 따릅니다(예: 영어는 소수점, 이탈리아어와 독일어는 쉼표). 번역 파일에 없는 텍스트는 이탈리아어로 표시됩니다. Linux에서 중국어, 일본어, 한국어, 아랍어, 히브리어, 우르두어, 힌디어, 벵골어를 표시하려면 알맞은 글꼴(예: Noto 계열)이 필요합니다: [문제 해결](Troubleshooting-FAQ-ko#linux-일본어-문자가-네모로-표시됨)을 참조하세요.
 
-[효율 - 설명](Efficiency-Explanation-ko) 문서와 계산 매뉴얼은 이탈리아어로 되어 있습니다.
+[효율 - 설명](Efficiency-Explanation-ko) 문서는 인터페이스 언어를 따릅니다. 계산 매뉴얼은 `doc/`(이탈리아어)와 `doc/manuali/`(나머지 35개 언어)에 있습니다.
 
 ## 색 구성
 
@@ -130,7 +130,7 @@
 | `elevazione_lobo_gradi` | 0 | 로브 앙각(°) |
 | `boom_m` | 4.6 | 야기 붐 길이(m) |
 | `hot_spot_km` | 150 | 중간점에서 Hot A / Hot B까지 거리(30–400 km) |
-| `lingua` | 시스템 / `it` | 언어 코드(`it`, `en`, `de`, `ko`, … – 36개 코드, [언어](#언어) 참조) |
+| `lingua` | 시스템 / `it` | 언어 코드(위의 36개 코드 중 하나, 예: `it`, `en`, `de`) |
 | `tema` | `chiaro` | 색 구성: `chiaro`(밝음), `scuro`(야간), `nero`(검정), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia`(유성 흔적) |
 | `carattere_pct` | 100 | 글꼴 크기(100–300 %) |
 | `comandi_visibili` | 1 | 1 = 조작 항목 표시, 0 = 접음 |

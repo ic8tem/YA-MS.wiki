@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · **हिन्दी** · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · **हिन्दी** · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES रडार
 
@@ -16,7 +16,7 @@
 
 | नियंत्रण | क्या करता है |
 |---|---|
-| **अभी** | आकाश गुंबद के समय को वास्तविक समय पर लौटाता है (यह टैब *आकाश गुंबद का समय* स्लाइडर का अनुसरण करता है)। |
+| **अभी** | गणना को वास्तविक समय पर लौटाता है: आज की तिथि और घंटे का स्लाइडर शून्य पर (यह टैब *गणना की तिथि* और *घंटे* का अनुसरण करता है)। |
 | **GRAVES को DX बनाएँ** | DX स्टेशन GRAVES बन जाता है (JN27SI, ऊँचाई 200 m) और मुख्य पथ की फिर से गणना होती है: तब बाकी सभी टैब GRAVES पथ दिखाते हैं। |
 | **बीम क्रम** | *प्रति चरण 0.8 s · चक्र 4.8 s (PE1ITR 2021)* (डिफ़ॉल्ट) या *प्रति चरण 3.2 s · चक्र 19.2 s (PE1ITR 2007)*। |
 
@@ -56,18 +56,16 @@ PE1ITR और Bolidozor wiki के अनुसार, **चार फ़ेज
 
 कोई ट्रेल तभी सुनाई देता है जब उसके रहते हुए बीम उसे प्रकाशित करे:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0.3 s, 143 MHz पर अल्प-घनत्व ट्रेल की एक सामान्य अवधि है – एक निश्चित मान, *प्रोग्राम का चयन* (SM6FHZ का λ² नियम बैंडों के बीच अवधियों को स्केल करता है पर कोई प्रारंभिक मान नहीं देता)।
 
 ### अपेक्षित इको (प्रायोगिक)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 [प्रायोगिक पूर्वानुमान](Experimental-Forecasts-hi) का पूर्वानुमान (जिसमें स्टेशन गुणांक K पहले से शामिल है) SM6FHZ नियम (वही घातांक k) से उसकी आवृत्ति f_fc से 143.050 MHz पर स्केल किया जाता है, दोनों पथों के उल्का वर्षा सूचकांकों के अनुपात से संशोधित किया जाता है (स्थिरांक 10 छिटपुट पृष्ठभूमि को दर्शाता है, जैसा पूर्वानुमान में) और पहचान गुणांक से गुणा किया जाता है। केवल सांकेतिक: RMOB पर्यवेक्षकों से तुलना करें।

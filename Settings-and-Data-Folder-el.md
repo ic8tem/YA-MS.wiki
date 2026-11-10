@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · **Ελληνικά** · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · **Ελληνικά** · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Ρυθμίσεις και φάκελος δεδομένων
 
@@ -8,15 +8,15 @@
 
 | Χειριστήριο | Τι κάνει |
 |---|---|
-| **Γλώσσα** (λίστα) | Γλώσσα διεπαφής· δείτε [Γλώσσα](#γλώσσα) |
+| **Γλώσσα** (λίστα) | Γλώσσα της διεπαφής· δείτε [Γλώσσα](#γλώσσα) |
 | **Θέμα** (λίστα) | Χρωματικός συνδυασμός· δείτε [Χρωματικοί συνδυασμοί](#χρωματικοί-συνδυασμοί) |
-| **Χειριστήρια ▴ / ▾** | Συμπτύσσει ή αναπτύσσει τις τρεις σειρές χειριστηρίων πάνω από τις καρτέλες· δείτε [Γραμματοσειρά και χειριστήρια](#γραμματοσειρά-και-χειριστήρια) |
+| **Χειριστήρια ▴ / ▾** | Αναδιπλώνει ή ξεδιπλώνει τις τρεις σειρές χειριστηρίων πάνω από τις καρτέλες· δείτε [Γραμματοσειρά και Χειριστήρια](#γραμματοσειρά-και-χειριστήρια) |
 
-Η αλλαγή γλώσσας ή θέματος αποθηκεύει τις ρυθμίσεις και **ξαναδημιουργεί το παράθυρο** στην ίδια θέση και με το ίδιο μέγεθος, στην ίδια καρτέλα: δεν χρειάζεται επανεκκίνηση.
+Η αλλαγή γλώσσας ή θέματος αποθηκεύει τις ρυθμίσεις και **ξαναχτίζει το παράθυρο** στην ίδια θέση και με το ίδιο μέγεθος, στην ίδια καρτέλα: δεν χρειάζεται επανεκκίνηση.
 
 ## Γλώσσα
 
-36 γλώσσες διεπαφής:
+36 γλώσσες διεπαφής, οι ίδιες με του YAEC και του E-LAYER ANALYZER (οι όροι που είναι κοινοί με το YAEC μεταφράζονται με τον ίδιο τρόπο):
 
 | Γλώσσα | Κωδικός | Αρχείο |
 |---|---|---|
@@ -25,8 +25,8 @@
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,36 +49,36 @@
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Στην πρώτη εκκίνηση το YA-MS χρησιμοποιεί τη **γλώσσα του συστήματος** αν είναι μία από αυτές, αλλιώς τα ιταλικά. Οι αριθμοί και οι ημερομηνίες ακολουθούν την επιλεγμένη γλώσσα (π.χ. υποδιαστολή με τελεία στα αγγλικά, με κόμμα στα ιταλικά, στα γερμανικά και στα ελληνικά). Όποιο κείμενο λείπει από ένα αρχείο μετάφρασης εμφανίζεται στα ιταλικά. Στο Linux, τα ιαπωνικά χρειάζονται κατάλληλες γραμματοσειρές: δείτε [Αντιμετώπιση προβλημάτων](Troubleshooting-FAQ-el#linux-το-ιαπωνικό-κείμενο-εμφανίζεται-ως-τετραγωνάκια).
+Στην πρώτη εκκίνηση το YA-MS χρησιμοποιεί τη **γλώσσα του συστήματος** αν είναι μία από αυτές, αλλιώς τα ιταλικά. Οι αριθμοί και οι ημερομηνίες ακολουθούν την επιλεγμένη γλώσσα (π.χ. υποδιαστολή με τελεία στα αγγλικά, με κόμμα στα ιταλικά, τα γερμανικά και τα ελληνικά). Όποιο κείμενο λείπει από ένα αρχείο μετάφρασης εμφανίζεται στα ιταλικά. Στο Linux, τα κινεζικά, ιαπωνικά, κορεατικά, αραβικά, εβραϊκά, ούρντου, χίντι και βεγγαλικά χρειάζονται κατάλληλες γραμματοσειρές (π.χ. τις οικογένειες Noto): δείτε [Επίλυση προβλημάτων](Troubleshooting-FAQ-el#linux-το-ιαπωνικό-κείμενο-εμφανίζεται-ως-κουτάκια).
 
-Το έγγραφο [Απόδοση - επεξήγηση](Efficiency-Explanation-el) και το εγχειρίδιο υπολογισμών είναι στα ιταλικά.
+Το έγγραφο [Απόδοση - επεξήγηση](Efficiency-Explanation-el) ακολουθεί τη γλώσσα της διεπαφής· το εγχειρίδιο υπολογισμών βρίσκεται στο `doc/` (ιταλικά) και στο `doc/manuali/` (οι άλλες 35 γλώσσες).
 
 ## Χρωματικοί συνδυασμοί
 
-Η λίστα **Θέμα** προσφέρει 12 συνδυασμούς, τους ίδιους με το πρόγραμμα EME του συγγραφέα YAEC, συν την αρχική παλέτα του YA-MS:
+Η λίστα **Θέμα** προσφέρει 12 συνδυασμούς, τους ίδιους με το πρόγραμμα EME του συγγραφέα, YAEC, συν την αρχική παλέτα του YA-MS:
 
 | Συνδυασμός | Περιγραφή |
 |---|---|
-| **Ανοιχτόχρωμο** | προεπιλογή |
-| **Νύχτα** | σκούροι μπλε τόνοι, για χρήση τη νύχτα |
+| **Φωτεινό** | προεπιλογή |
+| **Νυχτερινό** | σκούροι μπλε τόνοι, για χρήση τη νύχτα |
 | **Μαύρο** | μαύρο φόντο, για το σκοτάδι και για οθόνες OLED |
-| Παστέλ γαλάζιο · Παστέλ πορτοκαλί · Παστέλ γαλαζοπράσινο · Παστέλ πράσινο · Παστέλ ροζ · Παστέλ λιλά · Παστέλ λουλακί · Παστέλ καφέ | οκτώ ανοιχτόχρωμοι παστέλ συνδυασμοί |
-| **Ίχνος μετεωρίτη** | το αρχικό στυλ του YA-MS (έως την έκδοση 1.2.0): νυχτερινό βιολετί με γαλάζιο, βιολετί, ανοιχτό πράσινο, κίτρινο και πορτοκαλί |
+| Παστέλ γαλάζιο · Παστέλ πορτοκαλί · Παστέλ γαλαζοπράσινο · Παστέλ πράσινο · Παστέλ ροζ · Παστέλ λιλά · Παστέλ λουλακί · Παστέλ καφέ | οκτώ ανοιχτόχρωμοι συνδυασμοί σε παστέλ |
+| **Ίχνος μετεώρου** | το αρχικό στυλ του YA-MS (έως την έκδοση 1.2.0): νυχτερινό βιολετί με γαλάζιο, βιολετί, ανοιχτό πράσινο, κίτρινο και πορτοκαλί |
 
-Ο συνδυασμός ισχύει για όλες τις καρτέλες και αποθηκεύεται στο `config.ini` (κλειδί `tema`).
+Ο συνδυασμός εφαρμόζεται σε όλες τις καρτέλες και αποθηκεύεται στο `config.ini` (κλειδί `tema`).
 
-## Γραμματοσειρά και χειριστήρια
+## Γραμματοσειρά και Χειριστήρια
 
-- **Γραμματοσειρά** (στο τέλος της πρώτης σειράς χειριστηρίων): μεγεθύνει **όλο το κείμενο** από **100 έως 300 %** σε βήματα του 10 %· οι γραμμές, οι κύκλοι και οι χάρτες διατηρούν το μέγεθός τους. Με μεγάλες γραμματοσειρές οι καρτέλες αναδιπλώνονται σε δεύτερη γραμμή και οι κάρτες μεγαλώνουν.
-- **Χειριστήρια**: με μεγάλες γραμματοσειρές ή μικρή οθόνη, συμπτύξτε τις τρεις σειρές χειριστηρίων για να μείνει χώρος για χάρτες και διαγράμματα. Η κατάσταση απομνημονεύεται.
+- **Γραμματοσειρά** (τέλος της πρώτης σειράς χειριστηρίων): μεγεθύνει **όλο το κείμενο** από **100 έως 300 %** σε βήματα του 10 %· οι γραμμές, οι κύκλοι και οι χάρτες διατηρούν το μέγεθός τους. Με μεγάλες γραμματοσειρές οι καρτέλες αναδιπλώνονται σε δεύτερη γραμμή και οι κάρτες μεγαλώνουν.
+- **Χειριστήρια**: με μεγάλες γραμματοσειρές ή μικρή οθόνη, αναδιπλώστε τις τρεις σειρές χειριστηρίων για να αφήσετε χώρο στους χάρτες και τα διαγράμματα. Η κατάσταση απομνημονεύεται.
 
 ## Φάκελος δεδομένων
 
@@ -87,7 +87,7 @@
 | Σύστημα | Πρόγραμμα | Δεδομένα |
 |---|---|---|
 | Windows (πρόγραμμα εγκατάστασης) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
-| Windows (φορητό) | όπου το αποσυμπιέσατε | `data` δίπλα στο `YA-MS.exe` |
+| Windows (φορητή έκδοση) | όπου το αποσυμπιέσατε | `data` δίπλα στο `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
 | macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (δίπλα στην εφαρμογή) |
 
@@ -97,11 +97,11 @@
 
 | Αρχείο | Περιεχόμενο |
 |---|---|
-| `sciami.csv` | Κατάλογος βροχών μετεώρων (τιμές IMO και τιμές εργασίας)· δείτε [Βροχές μετεώρων](Showers-el#επεξεργασία-του-καταλόγου) |
-| `massimi_imo.csv` | Ημερομηνίες και ώρες κορύφωσης που δημοσίευσε ο IMO (2026, 2027): **προσθέστε εδώ νέα έτη** |
-| `ant_radiante.csv` | Θέση της Πηγής Αντηλίου (πίνακας 6 του IMO) |
-| `fonti_radar.csv` | Διευθύνσεις των ραντάρ· `attivo=1` κατεβάζει, `0` αγνοεί |
-| `regole_sperimentali.csv` | Οι σταθερές και οι κανόνες που χρησιμοποιούνται, ο καθένας με την πηγή του (για αναφορά) |
+| `sciami.csv` | Κατάλογος βροχών (τιμές IMO και τιμές εργασίας)· δείτε [Βροχές μετεώρων](Showers-el#επεξεργασία-του-καταλόγου) |
+| `massimi_imo.csv` | Ημερομηνίες και ώρες κορύφωσης που δημοσίευσε το IMO (2026, 2027): **προσθέστε νέα έτη** εδώ |
+| `ant_radiante.csv` | Θέση της Antihelion Source (πίνακας 6 του IMO) |
+| `fonti_radar.csv` | Διευθύνσεις ραντάρ· `attivo=1` κατεβάζει, `0` αγνοεί |
+| `regole_sperimentali.csv` | Σταθερές και κανόνες που χρησιμοποιούνται, ο καθένας με την πηγή του (για αναφορά) |
 | `lingue/<code>.txt` | Μεταφράσεις της διεπαφής· δείτε [Συνεισφορά](Contributing-and-Contacts-el#μεταφράσεις) |
 | `config.ini` | Ρυθμίσεις (δείτε παρακάτω) |
 
@@ -112,38 +112,38 @@
 | `config.ini` | Ρυθμίσεις |
 | `flusso_collm.csv` | Ωριαίο αρχείο της ροής του Collm |
 | `quote_collm.csv` | Αρχείο των υψών των ιχνών |
-| `radar/` | Οι τελευταίες εικόνες ραντάρ και τα αρχεία RMOB |
+| `radar/` | Οι πιο πρόσφατες εικόνες ραντάρ και αρχεία RMOB |
 | `mappa/` | Ακτογραμμές και σύνορα του Natural Earth (κατεβαίνουν στην πρώτη εκκίνηση) |
 | `adif_quadrati.csv` | Τετράγωνα από το τελευταίο ADIF που φορτώθηκε |
 | `efficienza_spiegazione.txt`, `.docx` | Το [έγγραφο επεξήγησης](Efficiency-Explanation-el) |
 
 ## config.ini
 
-Απλό κείμενο, ένα `key=value` ανά γραμμή (οι γραμμές που αρχίζουν με `#` ή `;` είναι σχόλια). Το πρόγραμμα το γράφει όταν κλείνει, γι' αυτό **επεξεργαστείτε το με το YA-MS κλειστό**. Τα κλειδιά που ίσως θέλετε να γνωρίζετε:
+Απλό κείμενο, ένα `key=value` ανά γραμμή (οι γραμμές που αρχίζουν με `#` ή `;` είναι σχόλια). Το πρόγραμμα το γράφει όταν κλείνει, γι' αυτό **επεξεργαστείτε το με το YA-MS κλειστό**. Τα κλειδιά που μπορεί να θέλετε να γνωρίζετε:
 
 | Κλειδί | Προεπιλογή | Σημασία |
 |---|---|---|
 | `mio_locator`, `mia_quota_m` | JN70CN, 62 | Το locator και το ύψος σας (m) |
 | `dx_locator`, `dx_quota_m` | JO62QM, 50 | Locator και ύψος του σταθμού DX (m) |
 | `banda_MHz` | 144 | Μπάντα (28, 50, 70, 144, 222, 432) |
-| `quota_scie_km`, `quota_da_radar` | 90, 1 | Ύψος ίχνους (km)· 1 = χρήση της επικρατούσας τιμής του Collm |
+| `quota_scie_km`, `quota_da_radar` | 90, 1 | Ύψος ιχνών (km)· 1 = χρήση της επικρατούσας τιμής του Collm |
 | `elevazione_lobo_gradi` | 0 | Ανύψωση λοβού (°) |
-| `boom_m` | 4.6 | Μήκος του boom της Yagi (m) |
-| `hot_spot_km` | 150 | Απόσταση των Hot A / Hot B από το μέσο σημείο (30–400 km) |
-| `lingua` | σύστημα / `it` | Κωδικός γλώσσας (`it`, `en`, `de`, `el`, … – 36 κωδικοί, δείτε [Γλώσσα](#γλώσσα)) |
-| `tema` | `chiaro` | Χρωματικός συνδυασμός: `chiaro` (Ανοιχτόχρωμο), `scuro` (Νύχτα), `nero` (Μαύρο), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Ίχνος μετεωρίτη) |
+| `boom_m` | 4.6 | Μήκος boom της Yagi (m) |
+| `hot_spot_km` | 150 | Απόσταση Hot A / Hot B από το μέσο (30–400 km) |
+| `lingua` | συστήματος / `it` | Κωδικός γλώσσας (ένας από τους 36 κωδικούς παραπάνω, π.χ. `it`, `en`, `de`) |
+| `tema` | `chiaro` | Χρωματικός συνδυασμός: `chiaro` (Φωτεινό), `scuro` (Νυχτερινό), `nero` (Μαύρο), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Ίχνος μετεώρου) |
 | `carattere_pct` | 100 | Μέγεθος γραμματοσειράς (100–300 %) |
-| `comandi_visibili` | 1 | 1 = οι σειρές χειριστηρίων εμφανίζονται, 0 = συμπτυγμένες |
+| `comandi_visibili` | 1 | 1 = οι σειρές χειριστηρίων εμφανίζονται, 0 = αναδιπλωμένες |
 | `mostra_mappa`, `vista_alto` | 1, 1 | Χάρτης της Ευρώπης, κάτοψη στον Θόλο του ουρανού |
 | `aggiornamento_automatico` | 1 | Αυτόματος έλεγχος των πηγών κάθε 5 λεπτά |
 | `esponente_lambda` | 3 | Εκθέτης λ στην καρτέλα Ροή ραντάρ |
-| `potenza_W`, `guadagno_dBi`, `sensibilita_dBm`, `densita_esponente_q` | 400, 14, −130, 14 | Δεδομένα εισόδου του ισοζυγίου ζεύξης |
-| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | Πειραματική πρόβλεψη: συχνότητα, k, K |
-| `rmob_osservatore` | κενό | Όνομα του παρατηρητή RMOB |
-| `rmob_automatico` | 0 | Αυτόματη λήψη RMOB (ενεργοποιήστε μόνο με την άδεια του RMOB) |
+| `potenza_W`, `guadagno_dBi`, `sensibilita_dBm`, `densita_esponente_q` | 400, 14, −130, 14 | Είσοδοι του ισοζυγίου ζεύξης |
+| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | Πειραματική πρόγνωση: συχνότητα, k, K |
+| `rmob_osservatore` | κενό | Όνομα παρατηρητή RMOB |
+| `rmob_automatico` | 0 | Αυτόματη λήψη από το RMOB (ενεργοποιήστε μόνο με άδεια του RMOB) |
 | `rmob_url` | `https://rmob.org/index.php/livedata/live_datas/{NOME}_{MMAAAA}rmob.TXT` | Πρότυπο διεύθυνσης RMOB |
-| `graves_sequenza` | 0 | Ακολουθία της δέσμης του GRAVES: 0 = 0,8 s (2021), 1 = 3,2 s (2007) |
+| `graves_sequenza` | 0 | Ακολουθία δέσμης GRAVES: 0 = 0,8 s (2021), 1 = 3,2 s (2007) |
 
 ## Απόρρητο
 
-Το YA-MS δεν συλλέγει δεδομένα και δεν εμφανίζει διαφημίσεις. Συνδέεται στο διαδίκτυο μόνο για να κατεβάσει δημόσια δεδομένα: τις εικόνες των ραντάρ του Collm και του Sodankylä, τον χάρτη Natural Earth (πρώτη εκκίνηση) και, αν το ζητήσετε, ένα αρχείο RMOB.
+Το YA-MS δεν συλλέγει δεδομένα και δεν εμφανίζει διαφημίσεις. Συνδέεται στο διαδίκτυο μόνο για να κατεβάσει δημόσια δεδομένα: τις εικόνες των ραντάρ του Collm και του Sodankylä, τον χάρτη του Natural Earth (πρώτη εκκίνηση) και, αν το ζητήσετε, ένα αρχείο RMOB.

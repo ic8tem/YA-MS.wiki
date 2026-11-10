@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · **Español** · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · **Español** · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # Radar GRAVES
 
@@ -16,7 +16,7 @@ La pestaña trata **GRAVES → tú** como un trayecto de meteor scatter propio: 
 
 | Control | Qué hace |
 |---|---|
-| **Ahora** | Devuelve la hora de la bóveda celeste al tiempo real (la pestaña sigue al regulador *Hora de la bóveda celeste*). |
+| **Ahora** | Devuelve el cálculo al tiempo real: la fecha de hoy y el regulador de las horas a cero (la pestaña sigue *Fecha del cálculo* y *Horas*). |
 | **Poner GRAVES como DX** | El corresponsal pasa a ser GRAVES (JN27SI, altura 200 m) y el trayecto principal se recalcula: todas las demás pestañas muestran entonces el trayecto de GRAVES. |
 | **Secuencia del haz** | *0,8 s por paso · ciclo 4,8 s (PE1ITR 2021)* (por defecto) o *3,2 s por paso · ciclo 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ La secuencia está ligada a la hora **UTC** (PE1ITR): el paso iluminado ahora se
 
 Una estela solo se oye si el haz la ilumina mientras dura:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s es una duración típica de una estela subdensa a 143 MHz: un valor fijo, *decisión del programa* (la regla λ² de SM6FHZ escala las duraciones entre bandas, pero no da un valor de partida).
 
 ### Ecos esperados (experimental)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 La previsión de [Previsiones experimentales](Experimental-Forecasts-es) (que ya incluye el factor de estación K) se escala de su frecuencia f_fc a 143,050 MHz con la regla de SM6FHZ (mismo exponente k), se corrige con la razón entre los índices de lluvias de los dos trayectos (la constante 10 representa el fondo esporádico, como en la previsión) y se multiplica por el factor de detección. Solo orientativo: compáralo con los observadores RMOB.

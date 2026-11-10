@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · **Bahasa Indonesia** · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · **Bahasa Indonesia** · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Memulai
 
@@ -26,14 +26,15 @@ Di atas tab terdapat tiga baris kontrol yang berlaku untuk semua tab. Tombol **K
 | **Ketinggian jejak km** + **dari radar** | Ketinggian jejak meteor (bawaan 90 km). Jika *dari radar* dicentang, dipakai ketinggian yang paling sering (modus) yang diukur radar Collm; lihat [Fluks radar](Radar-Flux-id). |
 | **Elevasi lobus °** | Elevasi terendah lobus antena Anda (0° = cakrawala). Hanya titik lapisan E yang terlihat oleh kedua stasiun di atas elevasi ini yang dipakai. |
 | **Antena Yagi: boom m** | Panjang boom Yagi Anda. Program menampilkan panjangnya dalam λ, penguatan (kurva DL6WU) dan lobus −3 dB, horizontal dan vertikal; lihat [Geometri dan redaman](Geometry-and-Path-Loss-id#penguatan-dan-lobus-antena). Di bawah 2 λ perkiraannya kasar. |
-| **Hot spot dari titik tengah km** | Jarak Hot A dan Hot B dari titik tengah, 30–400 km (bawaan 150 km, seperti AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot dari titik tengah km** + **auto (AMS)** | Jarak Hot A dan Hot B dari titik tengah. Dengan *auto (AMS)* dicentang (bawaan), jarak mengikuti tabel offset antena J. Richardson (AMS) yang dikutip DJ5HG: 13° pada 1000 km, 11° pada 1250 km, 10° pada 1500 dan 2000 km (sekitar 115, 121, 132, dan 176 km dari titik tengah). Hapus centang untuk memasukkan 30–400 km secara manual (MSHV memakai 150 km). |
 
 **Baris 3 – waktu**
 
 | Kontrol | Fungsinya |
 |---|---|
 | **Jam** | Jam UTC. |
-| **Waktu kubah langit (±36 h)** | Menggeser [Kubah langit](Sky-View-id) dan tab [Radar GRAVES](GRAVES-Radar-id) hingga 36 jam ke belakang atau ke depan, dengan langkah 15 menit. |
+| **Tanggal perhitungan (UTC)** | Hari perhitungan untuk [Perhitungan prakiraan](Sky-View-id) dan [Radar GRAVES](GRAVES-Radar-id) (bawaan hari ini), pada jam saat ini. |
+| **Jam (−12 hingga +36 h)** | Menggeser saat perhitungan dari 12 jam sebelum hingga 36 jam sesudah waktu tersebut, dengan langkah 15 menit. Di sampingnya: *Perhitungan untuk: sekarang* atau *Perhitungan untuk: dd/mm hh:mm UTC*. |
 | **Waktu nyata** | Kembali ke saat ini. |
 | **Hari untuk tabel 24 jam (UTC)** | Hari yang ditampilkan di [Perhitungan efisiensi](Efficiency-Calculation-id) dan di kronologi GRAVES. |
 

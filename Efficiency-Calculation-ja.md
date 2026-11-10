@@ -1,4 +1,4 @@
-[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-br) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [ไทย](Efficiency-Calculation-th) · **日本語** · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-tw)
+[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-BR) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [ไทย](Efficiency-Calculation-th) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · **日本語** · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-TW)
 
 # 効率の計算
 
@@ -49,46 +49,56 @@
 
 **1. 鏡面反射。** 流星痕が信号を A から B へ送るのは、A と B を焦点とする回転楕円体に流星痕が接するときだけです (McKinley 1961)。流星群の流星痕は放射点の方向 ŝ に平行です (記事; McKinley)。E 層の各点 P について、両局への単位ベクトルを用いて:
 
-```
-ê_A = (A − P)/|A − P|     ê_B = (B − P)/|B − P|     n̂ = (ê_A + ê_B)/|ê_A + ê_B|     specular condition: ŝ·n̂ = 0
-```
-
-同じ法則が DJ5HG の QTFGUI (円錐散乱) の基礎にもなっています。条件はガウス型の許容幅 σ = 0.05 rad (約 3°) で受け入れます – *プログラム独自の選択*:
-
-```
-S_P = exp( −(ŝ·n̂)² / (2σ²) )
+```math
+\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
 ```
 
-**2. 各点の重み。** アンダーデンス流星痕の電力 (McKinley)。φ = 散乱角の半分 (85° で制限、*選択*):
+同じ法則が DJ5HG の QTFGUI と、彼の文書 *"Die Geometrie von Meteorscatterverbindungen"* (2004) の基礎にもなっています: 流星痕は自身を軸とする円錐上に散乱し、その円錐上にある受信局だけが聞くことができます。理想的な流星痕では円錐の壁はごく薄くなります (波長の数千倍の長さのラジエーター)。プログラムは条件をガウス型の許容幅 σ = 0.05 rad (約 3°) で受け入れます。これは理想的な円錐が考慮しないもの、すなわち流星群の放射点の広がり (GMN の測定で 0.3–1.4°)、風で曲げられた流星痕、流星痕の有限な長さを表します – *プログラム独自の選択*:
 
+```math
+S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 ```
-φ = ½·arccos(ê_A·ê_B)        w_P = 1 / [ R1·R2·(R1 + R2)·cos²φ ]
+
+**2. 各点の重み。** アンダーデンス流星痕の電力 (McKinley、ITU-R P.843 の式 3)。φ = 散乱角の半分 (85° で制限、*選択*)、β = 流星痕と伝搬面 A-P-B のなす角、p̂ = その面の単位法線ベクトル:
+
+```math
+\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
 ```
+
+**オプション「流星痕とパスのなす角 β (McKinley の完全な式)」** (既定でオン、控えめな設定)。オン: 伝搬面を横切る流星痕は、面内にある流星痕より 10–15 dB 低い値になるため、過大評価される流星痕はありません。オフ: すべての流星痕を面内にあるものとして重み付けします (β = 0、cos²φ を含む重み)。バージョン 1.6 までと同じです。*検証:* 1000 km のパスでは、β なしの場合、最良の放射点方位は放射点の仰角に応じてパスから 15°–90° 離れ (放射点 30° で 30°、放射点 60° でパスに直角)、直角方向の放射点は仰角 30° で 67 % の値になります。β ありでは最良の放射点は常にパスに沿い、直角方向の放射点は 15 % に下がります。β を使うと SM6FHZ / DH9GCD の最良方向の法則が失われます。β はオプションのままで、最も控えめな値が得られるため既定でオンになっており、オフにするとこの法則が戻ります。
 
 ある点に到達する流星の数は、その点での放射点高度の正弦 (ŝ·û_P) に比例します。IMO が ZHR に用いるのと同じ補正です。
 
+**オプション「放射点が低いときの長い流星痕 (DJ5HG)」** (グラフ上のチェックボックス、既定ではオフ、ツールチップあり): DJ5HG によれば、放射点が低いと 1 km² あたりに落ちる流星は少なくなりますが、流星痕は長くなり (有効長は最大 100 km)、反射の法則を満たす機会が増えます。オプションをオンにすると重みは min(sin El, 15/100) になります: 有効な層の厚さ 15 km を仰角の正弦で割ると流星痕の長さが得られ、100 km で頭打ちになります。約 9° を超えると 2 つの効果は打ち消し合います。オフのときは計算は控えめなままです。
+
+**計算の設定** (同じ行、ラジオボタン): **控えめ** (既定、最も控えめな値: レーダーによる流星痕高度、通常の流星痕、β オン)、**DJ5HG と同じ** (102 km、長い流星痕、β)、**カスタム**。カスタムは、高度、*レーダーより* のボックス、長い流星痕のオプション、β を手で変更すると自動的に選ばれます。
+
 **3. 合計とパーセント。** 流星痕高度で 15 km ごとの点を、両局からビーム仰角より上に見える場所だけ使います (*選択*)。100 % はそのパスにとって最も有利な放射点の位置です:
 
-```
-F(ŝ) = Σ_P w_P · S_P · max(0, ŝ·û_P)          η(ŝ) = 100 · F(ŝ) / max F   %
+```math
+F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
 ```
 
 F はパスごとに 1 度、方向のグリッド (方位 5° ごと、仰角 2.5° ごと) 上で計算し、補間します。
 
+**dB 表示の効率 (DJ5HG 基準)。** パーセントはそのパスにとって最良の放射点位置に対する相対値にすぎません。異なるパスを比較できるよう、プログラムは DJ5HG の固定基準に対する dB 表示の効率も示します: 0 dB は、赤道をまたぐ 1000 km の南北パスで、分点に放射点が天の赤道上にあるときの最大値で、同じ高度と同じ重みで計算したものです。DJ5HG は自分の値の精度を 6 dB より良いとしています。
+
 **4. 側と指数。**
 
-```
-f_A = Σ_{P∈A} w_P·S_P·(ŝ·û_P) / Σ_P w_P·S_P·(ŝ·û_P)          I(t) = Σ_showers ZHR(t)·η(t) / 100
+```math
+f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
 ```
 
 表の文字は割合の大きい側です。*プログラム独自の選択 (マニュアル式 32–33)。*
 
 ## DH9GCD との比較
 
-独立した検証: **DH9GCD** による最良方向の式。**DF5HC** による紹介 (DARC 講演、2018 年 1 月)。El と Az は自局から見た放射点の仰角と方位、P は相手局の方位です:
+最良方向の一次資料は Eshleman & Mlodnosky と Meeks & James (Proc. IRE, 1957)、Hines (1955)、およびその実験的検証である Forsyth, Hines & Vogan (1955) です: 有効なのは散乱角の二等分線に垂直な天空の半円上にある放射点だけで、流星痕の数は sin El とともに増え、中間点付近では有効な流星痕は放射点と反対側に、横方向に約 H·tan El 離れたところに落ちます。DJ5HG は一つ留保を付けています: **低い**放射点がちょうどパスに沿っているとき、McKinley の式は強い信号を与えます (ハンブルク–ナルビク、しぶんぎ座流星群、19 UTC 頃)。したがって「放射点がパスと一直線 = ほぼゼロ」は高い放射点にしか当てはまりません。プログラムは控えめな計算を保ち、警告 *放射点が低くパスに沿っている* を表示します。
 
-```
-E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · cos El · |sin(P − Az)|
+独立した検証: **DH9GCD** による最良方向の式。**DF5HC** による紹介 (DARC 講演、2018 年 1 月) で、公表された一次資料はありません。El と Az は自局から見た放射点の仰角と方位、P は相手局の方位です:
+
+```math
+E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
 ```
 
 放射点が 45° でパスに対して真横のとき最大になります。DF5HC は放射点が 20° 未満では低すぎ、**70° 超では高すぎ**とみなします: それらの時間は表で ↑ が付き、[天球図](Sky-View-ja#警告) に警告が出ます。この式は距離と高度を考慮しませんが、良い参考になります。
@@ -99,6 +109,7 @@ E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · c
 |---|---|
 | SM6FHZ 則 (VUSHF 2025): 最良のパスは放射点方位に直交、方向 = 放射点方位 ±90°、許容 ±40–50° | モデルで再現。放射点がパスと同じ向きで空高くにあると効率はほぼゼロ |
 | DJ5HG の QTFGUI、ハンブルク JO53IM – バルセロナ、しぶんぎ座流星群、1 月 4 日 (そのマニュアルの例) | QTFGUI: 07:00 方向 252°、−8 dB; 08:00 反射領域なし; 09:00 方向 168°、−4 dB。YA-MS (QTFGUI と同じ高度 102 km): 07:00 241°、−5.4 dB; 08:00 0.6 % (−22 dB); 09:00 161°、−4.0 dB。DH9GCD: 26 %、2 %、32 %。3 つの方法すべてが、放射点がほぼ天頂にある 08:00 の落ち込みを示す |
+| DJ5HG の曲線 (*Die Geometrie…*、Bild 8–9: ハンブルクとミュンヘンから、しぶんぎ座流星群、1 月 4 日。グラフからの読み取りで約 ±0.5 dB、±15 分) と自動テスト `--prova-dj5hg` (1 時間ごとに 1 値) の比較 | 時刻: 放射点が天頂付近にあるときの穴は同じ時間帯に現れます (バルセロナ 07:30–08:30 対 07–09、ソフィア 06:36–07:48 対 07–08、ナルビク 07–08:30 対 07–09)。モスクワはどちらでも 03–10 は閉じており、DJ5HG の記述どおり、ハンブルクからは 02:30 頃まで、ミュンヘンからは 00:30 頃まで開いています。方向: 2–10° の差。高度 102 km でのレベルと形 (曲線との平均差と RMS 差): β なし・長い流星痕なしで −1.6 / 4.0 dB、長い流星痕で +1.1 / 4.6 dB、β で −5.4 / 6.2 dB ですが形は最もよく (平均を除くと 3.0 dB、対して 3.6)、放射点が低いときの深い最小値が現れます (バルセロナ 17 時に −15.6 dB、対して 19:36 に −16 dB。ソフィア 20 時に −18.5 dB、対して −14 dB)。β と長い流星痕 (*DJ5HG と同じ*) で −2.2 / 4.7 dB、控えめな設定 (レーダー高度 89.5 km、β オン、長い流星痕なし) で −6.9 / 7.6 dB、形は 3.3 dB。β なしでは、放射点が低くパスとほぼ一直線になるときの最小値が YA-MS ではほとんど現れません (−8.6 と −10.4 dB): これは DJ5HG 自身の留保で、そのため警告を表示します |
 | 15 km ではなく 5 km ごとのサンプリング | パーセントの変化は 0.3 ポイント未満 |
 
-> OH5IY と MCG_MS が使う目盛の詳細は不明です (MS-Soft のマニュアルが入手できないため): 同等とみなす前に、それらのプログラムのパーセントと比較してください。モデルはアンダーデンス流星痕のみを、等方性アンテナで扱います。オーバーデンスのバーストと散在流星のバックグラウンドは効率に含まれません (散在流星のバックグラウンドはレーダーフラックスで表されます)。
+> MS-Soft 5.2 の文書は、OH5IY の効率をアンダーデンス流星痕のみを対象とする相対指標と定義しています。因子は 2 つ (放射点の仰角、最良は約 45°、およびパスとの角度、最良は 90°) で、オーバーデンス流星痕のために最小値を手作業で 20 % に引き上げています。式は公表されていません。MCG_MS は 4 つの固定方向について、また相手局のロケーターがあれば実際のパスについて計算します。モデルはアンダーデンス流星痕のみを、等方性アンテナで扱います。オーバーデンスのバーストと散在流星のバックグラウンドは効率に含まれません (散在流星のバックグラウンドはレーダーフラックスで表されます)。

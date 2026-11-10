@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · **Français** · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · **Français** · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Essaims
 
@@ -22,7 +22,8 @@ Le catalogue des essaims utilisé par tous les calculs : **45 essaims** du **IMO
 | v km/s, r | Vitesse géocentrique et indice de population |
 | ZHR | ZHR au maximum (*var.* = variable) |
 | Type | *visuel* ou *radio, diurne* |
-| Actif aujourd'hui | *oui* quand l'essaim est actif en ce moment |
+
+Les essaims **actifs aujourd'hui (UTC)** sont mis en évidence par un voile jaune et un texte en gras.
 
 ## Prochain maximum
 
@@ -38,9 +39,8 @@ Le catalogue comprend les **essaims mineurs** de la liste IMO – par exemple le
 
 ## Profil d'activité et déplacement du radiant
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 et λ_max viennent du calendrier IMO ; les pentes B (différentes avant et après le maximum) et les déplacements quotidiens dα/dλ, dδ/dλ sont des **valeurs de travail** inscrites dans `data/sciami.csv` (le tableau IMO des déplacements n'a pas encore été saisi). *Manuel, éq. 9 et 13.* La position de la Source de l'antihélion est interpolée linéairement entre les dates du tableau 6 de l'IMO (`data/ant_radiante.csv` ; active du 10 décembre au 20 septembre, ZHR environ 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 et λ_max viennent du calendrier IMO ; les pentes B (différen
 
 `data/sciami.csv` est un simple fichier texte (séparateur `;`) que vous pouvez modifier : code, nom, début et fin (MM-DD), λ max, A.D., Décl., déplacements, v, r, ZHR, B avant/après, type (V visuel, R radio diurne). Si une ligne est erronée, le programme affiche un message au démarrage et l'ignore.
 
-Sources : International Meteor Organization – Meteor Shower Calendar 2026 et 2027, [www.imo.net](https://www.imo.net) (tableaux 5, 6 et 7) ; Philip G0ISW (taux horaires radio maximaux) ; Rossano IZ5TEK (scattertek).
+Sources : International Meteor Organization – Meteor Shower Calendar 2026 et 2027, [www.imo.net](https://www.imo.net) (tableaux 5, 6 et 7) ; Rossano IZ5TEK (scattertek).

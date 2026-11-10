@@ -1,4 +1,4 @@
-**English** · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+**English** · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Geometry and path loss
 
@@ -39,8 +39,8 @@ Locator (4, 6 or 8 characters; centre of the square, IARU Maidenhead system) [14
 
 **Source:** formula of the Cerrotta–Sartori article (Figure 7), with x = d/r, d the ground distance to the reflection point, H the trail height and h the station height [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Check:** it matches exact spherical geometry within 0.03°. The program uses the two-argument arctangent, which gives negative values beyond the horizon and avoids the periodicity problem mentioned in the article. A negative elevation towards the midpoint means *path beyond the geometric range of a single hop*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Ground distance at which a ray with elevation e reaches the height H (geometric inverse of the formula above) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Check:** H = 89.5 km, e = 0° → **1062 km**. In the article's example (JN44BB–IO53RT) the drawing puts the horizon crossings about 870 km from the stations, which corresponds to a lobe raised about 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Source:** the article locates the crossings of the curves where each station's horizon meets the E layer: the crossings of two circles of angular radius ρ = d_H/r centred on A and B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 If 1 − |p0|² < 0 the path is longer than 2·d_H and the stations see **no common E-layer zone**.
@@ -70,40 +69,42 @@ If 1 − |p0|² < 0 the path is longer than 2·d_H and the stations see **no com
 
 ## Hot A and Hot B
 
-**Source:** reflections concentrate in two zones ("hot spots") about **50–150 km either side of the midpoint**. This is the basis of the antenna-offset table of AMS Bulletin No. 203, taken up by W8WN (10° offset for 1500 and 1800 km paths); MSHV by LZ2HV uses the same criterion.
+**Source:** reflections of sporadic meteors concentrate in two zones ("hot spots") either side of the midpoint. J. Richardson (AMS), in the table quoted by DJ5HG (*Die Geometrie von Meteorscatterverbindungen*, 2004), gives the antenna offset from the direct heading: **13° at 1000 km, 11° at 1250 km, 10° at 1500 and 2000 km**. AMS Bulletin No. 203, taken up by W8WN, gives 10° at 1500 and 1800 km.
 
-**Choice:** Hot A and Hot B are the points at distance s from the midpoint M, perpendicular to the path (s = 150 km, adjustable 30–400 km); A to the left looking from your station to the DX, B to the right [21]. The offset seen from the station is about [22]:
+**Choice:** Hot A and Hot B are the points at distance s from the midpoint M, perpendicular to the path. With *auto (AMS)* ticked (default) s comes from the offset of Richardson's table, interpolated linearly (13° below 1000 km, 10° above 2000 km): s = (D/2)·tan(offset). Unticked, s is entered by hand, 30–400 km (MSHV uses 150 km); A to the left looking from your station to the DX, B to the right [21]. The offset seen from the station is about [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Check:** JN70CN–IN78UO, D = 1710 km: 6.7° with s = 100 km, **10.0° with s = 150 km** (same as MSHV and AMS/W8WN), 13.2° with s = 200 km.
+**Check:** with the AMS table, 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, the same as the 150 km used before and by MSHV; on short paths the table brings the hot spots closer to the midpoint.
 
 ## Underdense path loss
 
-**Source:** McKinley's equation for underdense trails (β = 0, sin α = 1), antenna gains excluded; q = electron line density, r_e = classical electron radius = 2.818·10⁻¹⁵ m, R1, R2 distances from the trail, φ half the scattering angle [36]:
+**Source:** McKinley's equation and ITU-R Recommendation P.843 for underdense trails (sin α = 1), antenna gains excluded; q = electron line density, r_e = classical electron radius = 2.818·10⁻¹⁵ m, R1, R2 distances from the trail, φ half the scattering angle, β angle between the trail and the path plane, a₁ initial-radius factor with r₀ in m and h in km (P.843, eq. 4 and 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Check:** with q = 10¹⁴ electrons/m at 144 MHz: **181–192 dB** between 600 and 2200 km, in line with the article references at 144 MHz: **182 dB minimum** (GM8JBJ, from Kaiser & Closs 1952) and **200 dB average** (OH5IY).
+**Choice:** the budget and the loss table use β = 90° (trail crossing the path plane, the least favourable case: cautious value) and the budget also shows the best case, β = 0. r₀ is taken at the mean echo height for the frequency, h = 124 − 17 log f (P.843, eq. 15): 0.76 m at 95 km for 50 MHz, 0.40 m at 87 km for 144 MHz, 0.21 m at 79 km for 432 MHz. Over 1000 km a₁ is 0.2 dB at 50 MHz, 0.6 dB at 144 MHz and 1.4 dB at 432 MHz (2.9 dB at 600 km); at DJ5HG's fixed 102 km it would be about 70 dB at 432 MHz, i.e. no echo at all.
+
+**Check:** with q = 10¹⁴ electrons/m, trails at 89.5 km and β = 0, at 144 MHz: **182–192 dB** between 600 and 2100 km (185 dB at 1000 km), inside the **172–190 dB** range computed by John Worsnop **G4BAO** in his PhD thesis, as reported by GM8JBJ. With β = 90° the loss grows by 10 dB at 600 km, 13 dB at 1000 km and 16 dB at 2100 km; the **200 dB average** of OH5IY lies between the two cases. The 182 dB in GM8JBJ's table are not a confirmation: the table gives no frequency, its 86.4 dB per leg are the free-space loss over 500 km at 1 MHz (the 20 log f term is missing: 129.6 dB at 144 MHz) and its items add up to 163.8 dB, not 182; the page says neither "minimum" nor "144 MHz".
 
 ## Link budget
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Gains are entered in dBi and used in dBd (dBi − 2.15). The report also gives the margin with **OH5IY's average path loss** (200 dB at 144 MHz, scaled with λ³ to the chosen band). Article reference: about **70 dBm EIRP** is needed (−130 dBm + 200 dB, e.g. about 400 W into 14 dBi).
+[37–38]. Gains are entered and used in dBi: McKinley's loss refers to isotropic antennas, so no 2.15 dB dipole correction is subtracted (EIRP = power + gain). The report also gives the margin with **OH5IY's average path loss** (200 dB at 144 MHz, scaled with λ³ to the chosen band). Article reference: about **70 dBm EIRP** is needed (−130 dBm + 200 dB, e.g. about 400 W into 14 dBi).
 
 ## Antenna gain and lobe
 
 **Gain – source:** curve by Günter Hoch **DL6WU** for long Yagis as a function of boom length L, reported by W8IO (valid from about 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Check against the NEC models of L.B. Cebik W4RNL at 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ The difference never exceeds **0.1 dB**: the gain depends on the boom length mor
 
 **Lobe – source:** Kraus rule, with a circular lobe θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Check:** W4RNL's NEC models of DL6WU Yagis give a **horizontal lobe 5–10 % narrower** than Kraus: 33.8° / 26.4° / 22.6° for 12, 19 and 26 elements, against 37.3° / 28.0° / 23.9°. Simple formulas ignore the forward side lobes (W4RNL, *Long-Boom Yagi Rules of Thumb*). On long booms the vertical lobe is slightly wider than the horizontal (14 λ: 18.4° / 18.8°).
 
 **Choice** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Example: 14 λ Yagi at 432 MHz → 20.3 dBi, lobe 18.1° horizontal and 19.5° vertical; W4RNL's models give 20.4 dBi and 18.4° / 18.8°. These are approximate rules derived from a few DL6WU antennas.

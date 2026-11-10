@@ -1,4 +1,4 @@
-[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-br) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · **বাংলা** · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [ไทย](Credits-and-Thanks-th) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-tw)
+[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-BR) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · **বাংলা** · [ไทย](Credits-and-Thanks-th) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-TW)
 
 # কৃতজ্ঞতা ও ধন্যবাদ
 
@@ -24,10 +24,9 @@ YA-MS দাঁড়িয়ে আছে বহু রেডিও অ্য�
 | **VK5DJ** John Drew | Yagi Calculator |
 | **W8WN** Shelby | সর্বোত্তম এলিভেশন ও অ্যান্টেনার বিচ্যুতি (AMS Bulletin 203-এর টেবিল) |
 | **LZ2HV** | MSHV: Hot A / Hot B-র তুলনাসূত্র |
-| **GM8JBJ** John | মিটিওর স্ক্যাটারের পথ ক্ষয় (182 dB ন্যূনতম) |
+| **GM8JBJ** John | মিটিওর স্ক্যাটারের পথ ক্ষয়; **G4BAO** John Worsnop-এর গণনা করা 172–190 dB উল্লেখ করেন |
 | **PE1ITR** Rob Hardenberg | GRAVES রাডার: সেক্টর, ধাপ ও বিমের সময়সূচি (DUBUS 4/2007, হালনাগাদ 2021) |
 | **DL1DBC** | Swan Meteor Skyview, আকাশ-গম্বুজের গ্রাফিক্সের সূত্র |
-| **G0ISW** Philip | রেডিওতে সর্বোচ্চ ঘণ্টাভিত্তিক হার |
 | **IZ5TEK** Rossano | উল্কাবৃষ্টির তথ্য (scattertek) |
 | G3WZT, DH8BQA, WB2FKO, IU6GIR | প্রবন্ধের অন্যান্য তথ্যসূত্র |
 

@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · **Bahasa Indonesia** · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · **Bahasa Indonesia** · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Prakiraan eksperimental
 
@@ -27,17 +27,16 @@ Baris oranye di bawah kontrol menampilkan aturan dengan angka saat ini, mis. *N(
 
 ## Dari radar ke band amatir
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Sumber:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, Nordic VUSHF ke-45, Mei 2025 – jumlah dan intensitas pantulan berskala dengan **λ³**, durasinya dengan **λ²** (432 MHz berada 14–15 dB di bawah 144 MHz dan berlangsung 1/9-nya). **Verifikasi:** ketergantungan λ³ sama dengan pada persamaan underdense McKinley. Dengan k = 3, 1000 meteor/jam di Collm menjadi sekitar **16 pantulan/jam di 144 MHz**; pengamat RMOB untuk GRAVES di 143,050 MHz biasanya menghitung **20 sampai 140 gema/jam** (buletin RMOB, Juni 2018): orde besarnya cocok, dan selisihnya adalah faktor stasiun K. (Manual pers. 44–45.)
+**Sumber:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, Nordic VUSHF ke-45, Mei 2025 – jumlah dan intensitas pantulan berskala dengan **λ³**, durasinya dengan **λ²** (432 MHz berada 14–15 dB di bawah 144 MHz dan berlangsung 1/9-nya). **Verifikasi:** dalam persamaan McKinley, λ³ adalah daya satu jejak underdense, bukan jumlah jejak; untuk indeks massa 2, jumlah jejak di atas ambang tetap berskala kira-kira dengan λ^1,5 (IZ5TEK; OH5IY). Program mempertahankan k = 3, aturan eksperimental SM6FHZ, dan menyatakannya; k yang tepat untuk stasiun Anda diperoleh dari perbandingan dengan RMOB. Pada hamburan maju, durasi juga bertambah dengan sec²φ (McKinley; OH5IY): Collm mengukur dalam hamburan balik (φ = 0), sehingga prakiraan dikalikan dengan sec²φ di titik tengah lintasan (×4 pada 60°, ×8,5 pada 70°, ×33 pada 80°). Dengan k = 3, 1000 meteor/jam di Collm menjadi sekitar **16 pantulan/jam di 144 MHz**; pengamat RMOB untuk GRAVES di 143,050 MHz biasanya menghitung **20 sampai 140 gema/jam** (buletin RMOB, Juni 2018): orde besarnya cocok, dan selisihnya adalah faktor stasiun K. (Manual pers. 44–45.)
 
 ## 24 jam ke depan
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Persistensi:** nilai terskala dari jam yang sama pada hari sebelumnya (atau dua hari sebelumnya jika tidak ada), dikoreksi dengan perubahan **indeks hujan meteor lintasan** I (Σ ZHR × efisiensi, lihat [Perhitungan efisiensi](Efficiency-Calculation-id#model)). Konstanta 10 mewakili latar sporadis dan membatasi koreksi saat indeksnya kecil. *Pilihan program (manual pers. 47).*
@@ -65,8 +64,8 @@ Bulan dan tahun diambil dari nama file (`…_MMYYYYrmob…`) atau dari header; j
 
 **Mencocokkan eksponen.** Dengan K = 1, dari median rasio RMOB/Collm pada jam-jam yang sama (paling sedikit 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Pilihan program (manual pers. 46).* Dialog menampilkan jam-jam yang sama, rasio median dan k; **Ya** menerapkan k (dan menetapkan K = 1), **Tidak** mempertahankan k = 3 – lalu sesuaikan K secara manual ke nilai yang disarankan dalam dialog yang sama.

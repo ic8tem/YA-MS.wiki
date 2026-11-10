@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · **العربية** · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · **العربية** · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # الزخات
 
@@ -22,7 +22,8 @@
 | v km/s، r | السرعة المركزية الأرضية ومؤشر المجموعة (population index) |
 | ZHR | ZHR الذروة (*متغير* = متغير) |
 | النوع | *بصري* أو *راديوي، نهاري* |
-| نشطة اليوم | *نعم* عندما تكون الزخة نشطة الآن |
+
+تُبرَز الزخات **النشطة اليوم (UTC)** بغلالة صفراء ونص عريض.
 
 ## الذروة التالية
 
@@ -38,9 +39,8 @@
 
 ## منحنى النشاط وانجراف نقطة الإشعاع
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 تؤخذ ZHR_max وα0 وδ0 وλ_max من تقويم IMO؛ أما الميلان B (المختلفان قبل الذروة وبعدها) والانجرافان اليوميان dα/dλ وdδ/dλ فهي **قيم عمل** مكتوبة في `data/sciami.csv` (لم يُدخل جدول الانجراف الخاص بـ IMO بعد). *المعادلتان 9 و13 في الدليل.* يُستوفى موضع مصدر مقابل الشمس خطياً بين تواريخ الجدول 6 من IMO (`data/ant_radiante.csv`؛ نشط من 10 ديسمبر إلى 20 سبتمبر، ZHR نحو 4).
@@ -49,4 +49,4 @@ ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
 
 الملف `data/sciami.csv` ملف نصي بسيط (الفاصل `;`) يمكنك تعديله: الرمز، الاسم، البداية والنهاية (MM-DD)، λ max، المطلع المستقيم، الميل، الانجرافات، v، ‏r، ‏ZHR، ‏B قبل/بعد، النوع (V بصري، R راديوي نهاري). إذا كان أحد الأسطر خاطئاً يعرض البرنامج رسالة عند بدء التشغيل ويتجاهله.
 
-المصادر: International Meteor Organization – Meteor Shower Calendar 2026 و2027، [www.imo.net](https://www.imo.net) (الجداول 5 و6 و7)؛ Philip G0ISW (المعدلات الساعية الراديوية القصوى)؛ Rossano IZ5TEK ‏(scattertek).
+المصادر: International Meteor Organization – Meteor Shower Calendar 2026 و2027، [www.imo.net](https://www.imo.net) (الجداول 5 و6 و7)؛ Rossano IZ5TEK ‏(scattertek).

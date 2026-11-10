@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · **Türkçe** · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · **Türkçe** · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # İlk adımlar
 
@@ -26,14 +26,15 @@ Sekmelerin üstünde, tüm sekmeler için geçerli üç sıra kontrol vardır. S
 | **İz yüksekliği km** + **radardan** | Meteor izlerinin yüksekliği (varsayılan 90 km). *radardan* işaretliyse Collm radarının ölçtüğü en sık yükseklik (mod) kullanılır; bkz. [Radar akısı](Radar-Flux-tr). |
 | **Lob elevasyonu °** | Anten lobunuzun en düşük elevasyonu (0° = ufuk). Yalnızca iki istasyonun da bu elevasyonun üstünde gördüğü E katmanı noktaları kullanılır. |
 | **Yagi anten: boom m** | Yagi'nizin boom uzunluğu. Program uzunluğu λ cinsinden, kazancı (DL6WU eğrisi) ve yatay ile dikey −3 dB lobu gösterir; bkz. [Geometri ve yol kaybı](Geometry-and-Path-Loss-tr#anten-kazancı-ve-lobu). 2 λ'nın altında tahmin kabadır. |
-| **Orta noktadan hot spot km** | Hot A ve Hot B'nin orta noktaya uzaklığı, 30–400 km (varsayılan 150 km; AMS Bulletin 203 / W8WN / MSHV'deki gibi). |
+| **Orta noktadan hot spot km** + **auto (AMS)** | Hot A ve Hot B'nin orta noktaya uzaklığı. *auto (AMS)* işaretliyken (varsayılan) DJ5HG'nin aktardığı J. Richardson (AMS) anten sapma tablosunu izler: 1000 km'de 13°, 1250 km'de 11°, 1500 ve 2000 km'de 10° (orta noktadan yaklaşık 115, 121, 132 ve 176 km). 30–400 km'yi elle girmek için işareti kaldırın (MSHV 150 km kullanır). |
 
 **3. sıra – saat**
 
 | Kontrol | Ne yapar |
 |---|---|
 | **Saat** | UTC saati. |
-| **Gökyüzü kubbesi saati (±36 sa)** | [Gökyüzü kubbesini](Sky-View-tr) ve [GRAVES radarı](GRAVES-Radar-tr) sekmesini 15 dakikalık adımlarla 36 saate kadar geri ya da ileri götürür. |
+| **Hesap tarihi (UTC)** | [Tahmin hesabı](Sky-View-tr) ve [GRAVES radarı](GRAVES-Radar-tr) için hesap günü (varsayılan bugün), günün şu anki saatinde. |
+| **Saatler (−12 ile +36 sa arası)** | Hesap anını 15 dakikalık adımlarla o saatin 12 saat öncesinden 36 saat sonrasına kadar kaydırır. Yanında: *Hesap zamanı: şimdi* ya da *Hesap zamanı: dd/mm hh:mm UTC*. |
 | **Gerçek zaman** | Şimdiye döner. |
 | **24 saatlik tablo için gün (UTC)** | [Verim hesabı](Efficiency-Calculation-tr) sekmesinde ve GRAVES zaman çizelgesinde gösterilen gün. |
 

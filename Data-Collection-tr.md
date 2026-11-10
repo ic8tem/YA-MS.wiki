@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · **Türkçe** · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · **Türkçe** · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # Veri toplama
 
@@ -6,18 +6,19 @@
 
 [![Veri toplama](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## Üç cluster akışı
+## Dört kaynak
 
-Sekme **meteor scatter spot'larını** üç telnet akışından toplar; her biri kendi alt sekmesindedir:
+Sekme **meteor scatter spot'larını** üç telnet akışından ve PSKReporter MQTT akışından toplar; her biri kendi alt sekmesindedir:
 
 | Alt sekme | Varsayılan | Notlar |
 |---|---|---|
 | **1. DX cluster** | on0dxk.dyndns.org : 8000 | Seçtiğiniz bir cluster. ON0DXK'de VHF bantları filtrelenmiştir: `set/filter dxbm/pass 6` ile açın (sonra 4, 2…). |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY, 7001 = FT8). Skimmer'lar MS modlarını nadiren çözer. |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | **PSKReporter** spot'larını taşıyan DM4X cluster'ı: WSJT-X ve MSHV'nin MSK144 çözümleri buraya gelir. |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | **MQTT** üzerinden canlı PSKReporter spot'ları (M0LTE hizmeti): oturum açmak gerekmez, her spot gönderen ve alan istasyonun lokatörlerini zaten içerir. Varsayılan konular: 6 m, 4 m, 2 m, 1,25 m, 70 cm'de MSK144 ve 2 m'de FSK441 (`pskr/filter/v2/band/mode/#`); *Varsayılan konular* bunları geri yükler. |
 | **Toplanan MS spot'ları** | – | Kabul edilen spot'ların tablosu, en yenisi başta. |
 
-Her akışın sunucusu, portu, oturum açıldıktan sonra gönderilen komutları, *Yeniden bağlan*, *Açılışta bağlan* seçenekleri, bir konsolu ve komut göndermek için bir satırı vardır. **Oturum için çağrı işaretinizi** en üste yazın. Bir şerit üç oturumun durumunu gösterir (yeşil nokta = bağlı). Dili ya da renk şemasını değiştirdiğinizde oturumlar açık kalır.
+Her akışın sunucusu, portu, oturum açıldıktan sonra gönderilen komutları, *Yeniden bağlan*, *Açılışta bağlan* seçenekleri, bir konsolu ve komut göndermek için bir satırı vardır. **Oturum için çağrı işaretinizi** en üste yazın. MQTT kaynağının sunucusu, portu, konuları (satır başına bir tane ya da `;` ile ayrılmış), *Yeniden bağlan* ve *Açılışta bağlan* seçenekleri (varsayılan olarak kapalı) ve alınan spot'ları gösteren bir konsolu vardır; spot'ları aynı filtreden geçer. Bir şerit dört kaynağın durumunu gösterir (yeşil nokta = bağlı). Dili ya da renk şemasını değiştirdiğinizde oturumlar açık kalır.
 
 ## Filtre (pencerenin %40'ı)
 

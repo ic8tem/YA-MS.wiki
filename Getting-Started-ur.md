@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · **اردو** · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · **اردو** · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # آغاز
 
@@ -26,14 +26,15 @@
 | **لکیروں کی اونچائی km** + **ریڈار سے** | شہابی لکیروں کی اونچائی (پہلے سے طے شدہ 90 km)۔ *ریڈار سے* پر نشان ہو تو Collm ریڈار سے ناپی گئی سب سے عام اونچائی (موڈ) استعمال ہوتی ہے؛ دیکھیں [ریڈار فلکس](Radar-Flux-ur)۔ |
 | **لوب کا ارتفاع °** | آپ کے اینٹینا لوب کا کم از کم ارتفاع (0° = افق)۔ E تہہ کے صرف وہ نقاط استعمال ہوتے ہیں جو دونوں اسٹیشن اس ارتفاع سے اوپر دیکھتے ہیں۔ |
 | **Yagi اینٹینا: بوم m** | آپ کے Yagi کے بوم کی لمبائی۔ پروگرام لمبائی λ میں، گین (DL6WU منحنی) اور افقی و عمودی −3 dB لوب دکھاتا ہے؛ دیکھیں [جیومیٹری اور راستے کا نقصان](Geometry-and-Path-Loss-ur#اینٹینا-گین-اور-لوب)۔ 2 λ سے کم پر تخمینہ موٹا سا ہے۔ |
-| **وسطی نقطے سے hot spot km** | وسطی نقطے سے Hot A اور Hot B کا فاصلہ، 30–400 km (پہلے سے طے شدہ 150 km، جیسا کہ AMS Bulletin 203 / W8WN / MSHV میں)۔ |
+| **وسطی نقطے سے hot spot km** + **auto (AMS)** | وسطی نقطے سے Hot A اور Hot B کا فاصلہ۔ *auto (AMS)* پر نشان ہو (پہلے سے طے شدہ) تو یہ J. Richardson (AMS) کے اینٹینا انحراف جدول کی پیروی کرتا ہے جس کا حوالہ DJ5HG دیتے ہیں: 1000 km پر 13°، 1250 km پر 11°، 1500 اور 2000 km پر 10° (وسطی نقطے سے تقریباً 115، 121، 132 اور 176 km)۔ 30–400 km ہاتھ سے درج کرنے کے لیے نشان ہٹا دیں (MSHV ‏150 km استعمال کرتا ہے)۔ |
 
 **قطار 3 – وقت**
 
 | کنٹرول | کیا کرتا ہے |
 |---|---|
 | **وقت** | UTC گھڑی۔ |
-| **آسمانی گنبد کا وقت (±36 h)** | [آسمانی گنبد](Sky-View-ur) اور [GRAVES ریڈار](GRAVES-Radar-ur) ٹیب کو 15 منٹ کے قدموں میں 36 گھنٹے تک پیچھے یا آگے لے جاتا ہے۔ |
+| **حساب کی تاریخ (UTC)** | [پیش گوئی کا حساب](Sky-View-ur) اور [GRAVES ریڈار](GRAVES-Radar-ur) کے لیے حساب کا دن (پہلے سے آج)، دن کے موجودہ وقت پر۔ |
+| **گھنٹے (−12 سے +36 h تک)** | حساب کے لمحے کو 15 منٹ کے قدموں میں اس وقت سے 12 گھنٹے پہلے سے 36 گھنٹے بعد تک لے جاتا ہے۔ ساتھ ہی: *حساب برائے: ابھی* یا *حساب برائے: dd/mm hh:mm UTC*۔ |
 | **حقیقی وقت** | موجودہ وقت پر واپس۔ |
 | **24 h جدول کے لیے دن (UTC)** | [کارکردگی کا حساب](Efficiency-Calculation-ur) اور GRAVES کی زمانی ترتیب میں دکھایا جانے والا دن۔ |
 

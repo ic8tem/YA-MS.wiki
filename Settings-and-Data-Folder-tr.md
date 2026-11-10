@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · **Türkçe** · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · **Türkçe** · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Ayarlar ve veri klasörü
 
@@ -16,7 +16,7 @@ Dili ya da temayı değiştirmek ayarları kaydeder ve **pencereyi** aynı konum
 
 ## Dil
 
-36 arayüz dili:
+36 arayüz dili; YAEC ve E-LAYER ANALYZER ile aynı (YAEC ile ortak terimler aynı şekilde çevrilmiştir):
 
 | Dil | Kod | Dosya |
 |---|---|---|
@@ -25,8 +25,8 @@ Dili ya da temayı değiştirmek ayarları kaydeder ve **pencereyi** aynı konum
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ Dili ya da temayı değiştirmek ayarları kaydeder ve **pencereyi** aynı konum
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-İlk açılışta YA-MS, bunlardan biriyse **sistem dilini**, değilse İtalyancayı kullanır. Sayılar ve tarihler seçilen dili izler (örn. İngilizcede ondalık nokta, İtalyanca ve Almancada virgül). Bir çeviri dosyasında eksik olan her metin İtalyanca gösterilir. Linux'ta Japonca için uygun yazı tipleri gerekir: bkz. [Sorun giderme](Troubleshooting-FAQ-tr#linux-japonca-metin-kutucuk-olarak-görünüyor).
+İlk açılışta YA-MS, bunlardan biriyse **sistem dilini**, değilse İtalyancayı kullanır. Sayılar ve tarihler seçilen dili izler (örn. İngilizcede ondalık nokta, İtalyanca ve Almancada virgül). Bir çeviri dosyasında eksik olan her metin İtalyanca gösterilir. Linux'ta Çince, Japonca, Korece, Arapça, İbranice, Urduca, Hintçe ve Bengalce için uygun yazı tipleri gerekir (örn. Noto aileleri): bkz. [Sorun giderme](Troubleshooting-FAQ-tr#linux-japonca-metin-kutucuk-olarak-görünüyor).
 
-[Verim - açıklama](Efficiency-Explanation-tr) belgesi ve hesap kılavuzu İtalyancadır.
+[Verim - açıklama](Efficiency-Explanation-tr) belgesi arayüz dilini izler; hesap kılavuzu `doc/` (İtalyanca) ve `doc/manuali/` (diğer 35 dil) klasörlerindedir.
 
 ## Renk şemaları
 
@@ -130,7 +130,7 @@ Düz metin, her satırda bir `key=value` (`#` ya da `;` ile başlayan satırlar 
 | `elevazione_lobo_gradi` | 0 | Lob elevasyonu (°) |
 | `boom_m` | 4.6 | Yagi boom uzunluğu (m) |
 | `hot_spot_km` | 150 | Hot A / Hot B'nin orta noktaya uzaklığı (30–400 km) |
-| `lingua` | sistem / `it` | Dil kodu (`it`, `en`, `de`, `tr`, … – 36 kod, bkz. [Dil](#dil)) |
+| `lingua` | sistem / `it` | Dil kodu (yukarıdaki 36 koddan biri, örn. `it`, `en`, `de`) |
 | `tema` | `chiaro` | Renk şeması: `chiaro` (Açık), `scuro` (Gece), `nero` (Siyah), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteor izi) |
 | `carattere_pct` | 100 | Yazı tipi boyutu (%100–300) |
 | `comandi_visibili` | 1 | 1 = kontrol sıraları görünür, 0 = katlı |

@@ -1,4 +1,4 @@
-**English** · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+**English** · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Showers
 
@@ -22,7 +22,8 @@ The shower catalogue used by all calculations: **45 showers** from the **IMO Met
 | v km/s, r | Geocentric speed and population index |
 | ZHR | Peak ZHR (*var.* = variable) |
 | Type | *visual* or *radio, daytime* |
-| Active today | *yes* when the shower is active now |
+
+The showers **active today (UTC)** are highlighted with a yellow veil and bold text.
 
 ## Next peak
 
@@ -38,9 +39,8 @@ The catalogue includes the **minor showers** of the IMO list – for example the
 
 ## Activity profile and radiant drift
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 and λ_max from the IMO calendar; the slopes B (different before and after the peak) and the daily drifts dα/dλ, dδ/dλ are **working values** written in `data/sciami.csv` (the IMO drift table has not been entered yet). *Manual eq. 9 and 13.* The Antihelion Source position is interpolated linearly between the dates of IMO table 6 (`data/ant_radiante.csv`; active 10 December – 20 September, ZHR about 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 and λ_max from the IMO calendar; the slopes B (different befo
 
 `data/sciami.csv` is a plain text file (separator `;`) that you can edit: code, name, start and end (MM-DD), λ max, R.A., Dec., drifts, v, r, ZHR, B before/after, type (V visual, R daytime radio). If a line is wrong the program shows a message at start-up and ignores it.
 
-Sources: International Meteor Organization – Meteor Shower Calendar 2026 and 2027, [www.imo.net](https://www.imo.net) (tables 5, 6 and 7); Philip G0ISW (maximum radio hourly rates); Rossano IZ5TEK (scattertek).
+Sources: International Meteor Organization – Meteor Shower Calendar 2026 and 2027, [www.imo.net](https://www.imo.net) (tables 5, 6 and 7); Rossano IZ5TEK (scattertek).

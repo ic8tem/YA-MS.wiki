@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · **Lietuvių** · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · **Lietuvių** · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES radaras
 
@@ -16,7 +16,7 @@ Kortelė traktuoja **GRAVES → jūs** kaip atskirą meteor scatter trasą: su t
 
 | Valdiklis | Ką daro |
 |---|---|
-| **Dabar** | Grąžina dangaus skliauto laiką į realų laiką (kortelė seka slankiklį *Dangaus skliauto laikas*). |
+| **Dabar** | Grąžina skaičiavimą į realų laiką: šiandienos data ir valandų slankiklis ties nuliu (kortelė seka *Skaičiavimo data* ir *Valandos*). |
 | **GRAVES kaip DX** | Korespondentu tampa GRAVES (JN27SI, aukštis 200 m), o pagrindinė trasa perskaičiuojama: visos kitos kortelės tada rodo GRAVES trasą. |
 | **Pluošto seka** | *0,8 s žingsniui · ciklas 4,8 s (PE1ITR 2021)* (numatytoji) arba *3,2 s žingsniui · ciklas 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Seka susieta su **UTC** laiku (PE1ITR): dabar apšviestas žingsnis apskaičiuoj
 
 Pėdsakas girdimas tik tada, jei pluoštas jį apšviečia, kol jis egzistuoja:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s – tipinė retojo pėdsako trukmė ties 143 MHz – fiksuota vertė, *programos sprendimas* (SM6FHZ λ² taisyklė perskaičiuoja trukmes tarp juostų, bet neduoda pradinės vertės).
 
 ### Laukiami aidai (eksperimentiniai)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 [Eksperimentinių prognozių](Experimental-Forecasts-lt) prognozė (kurioje jau yra stoties koeficientas K) perskaičiuojama iš jos dažnio f_fc į 143,050 MHz pagal SM6FHZ taisyklę (tas pats rodiklis k), pataisoma dviejų trasų srautų indeksų santykiu (konstanta 10 atspindi sporadinį foną, kaip prognozėje) ir padauginama iš aptikimo koeficiento. Tik orientacinė vertė: palyginkite su RMOB stebėtojais.

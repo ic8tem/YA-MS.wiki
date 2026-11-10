@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · **Latviešu** · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · **Latviešu** · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Plūsmas
 
@@ -22,7 +22,8 @@ Plūsmu katalogs, ko izmanto visi aprēķini: **45 plūsmas** no **IMO Meteor Sh
 | v km/s, r | Ģeocentriskais ātrums un populācijas indekss |
 | ZHR | Maksimālais ZHR (*main.* = mainīgs) |
 | Tips | *vizuāli* vai *radio, dienas* |
-| Aktīva šodien | *jā*, ja plūsma tagad ir aktīva |
+
+**Šodien (UTC) aktīvās** plūsmas ir izceltas ar dzeltenu plīvuru un treknrakstu.
 
 ## Nākamais maksimums
 
@@ -38,9 +39,8 @@ Katalogā ir IMO saraksta **mazās plūsmas** – piemēram, Oktobra Kameloparda
 
 ## Aktivitātes profils un radianta pārvietošanās
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 un λ_max ir no IMO kalendāra; slīpumi B (atšķirīgi pirms un pēc maksimuma) un ikdienas pārvietojumi dα/dλ, dδ/dλ ir **darba vērtības**, kas ierakstītas failā `data/sciami.csv` (IMO pārvietojumu tabula vēl nav ievadīta). *Rokasgrāmatas 9. un 13. vien.* Antihēlija avota stāvoklis tiek lineāri interpolēts starp IMO 6. tabulas datumiem (`data/ant_radiante.csv`; aktīvs no 10. decembra līdz 20. septembrim, ZHR ap 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 un λ_max ir no IMO kalendāra; slīpumi B (atšķirīgi pirms
 
 `data/sciami.csv` ir vienkāršs teksta fails (atdalītājs `;`), ko var rediģēt: kods, nosaukums, sākums un beigas (MM-DD), λ max, RA, Dekl., pārvietojumi, v, r, ZHR, B pirms/pēc, tips (V vizuāla, R dienas radio). Ja rinda ir kļūdaina, programma startējot parāda ziņojumu un to ignorē.
 
-Avoti: International Meteor Organization – Meteor Shower Calendar 2026 un 2027, [www.imo.net](https://www.imo.net) (5., 6. un 7. tabula); Philip G0ISW (maksimālie radio stundas skaiti); Rossano IZ5TEK (scattertek).
+Avoti: International Meteor Organization – Meteor Shower Calendar 2026 un 2027, [www.imo.net](https://www.imo.net) (5., 6. un 7. tabula); Rossano IZ5TEK (scattertek).

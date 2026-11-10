@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · **Deutsch** · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · **Deutsch** · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Erste Schritte
 
@@ -26,14 +26,15 @@ Beim ersten Start zeigt YA-MS eine Beispielstrecke (JN70CN → JO62QM auf 144 MH
 | **Spurhöhe km** + **vom Radar** | Höhe der Meteorspuren (Standard 90 km). Mit angekreuztem *vom Radar* wird die häufigste vom Collm-Radar gemessene Höhe (Modalwert) verwendet; siehe [Radarfluss](Radar-Flux-de). |
 | **Keulenelev. °** | Niedrigste Elevation deiner Antennenkeule (0° = Horizont). Verwendet werden nur Punkte der E-Schicht, die beide Stationen oberhalb dieser Elevation sehen. |
 | **Yagi: Boomlänge m** | Boomlänge deiner Yagi. Das Programm zeigt die Länge in λ, den Gewinn (DL6WU-Kurve) und den Öffnungswinkel (−3 dB) horizontal und vertikal; siehe [Geometrie und Dämpfung](Geometry-and-Path-Loss-de#antennengewinn-und-keule). Unter 2 λ ist die Schätzung ungenau. |
-| **Hot-Spot ab Mittelpunkt km** | Abstand von Hot A und Hot B vom Mittelpunkt, 30–400 km (Standard 150 km, wie AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot-Spot ab Mittelpunkt km** + **auto (AMS)** | Abstand von Hot A und Hot B vom Mittelpunkt. Mit angekreuztem *auto (AMS)* (Standard) folgt er der von DJ5HG zitierten Tabelle der Antennenablage von J. Richardson (AMS): 13° bei 1000 km, 11° bei 1250 km, 10° bei 1500 und 2000 km (etwa 115, 121, 132 und 176 km vom Mittelpunkt). Kreuz es nicht an, um 30–400 km von Hand einzugeben (MSHV verwendet 150 km). |
 
 **Zeile 3 – Zeit**
 
 | Bedienelement | Was es tut |
 |---|---|
 | **Zeit** | UTC-Uhr. |
-| **Zeit der Himmelsansicht (±36 h)** | Verschiebt die [Himmelsansicht](Sky-View-de) und den Reiter [Radar GRAVES](GRAVES-Radar-de) um bis zu 36 Stunden zurück oder vor, in Schritten von 15 Minuten. |
+| **Berechnungsdatum (UTC)** | Der Tag der Berechnung für [Vorhersageberechnung](Sky-View-de) und [Radar GRAVES](GRAVES-Radar-de) (standardmäßig heute), zur aktuellen Tageszeit. |
+| **Stunden (−12 bis +36 h)** | Verschiebt den Zeitpunkt der Berechnung von 12 Stunden vor bis 36 Stunden nach dieser Uhrzeit, in Schritten von 15 Minuten. Daneben: *Berechnung für: jetzt* oder *Berechnung für: TT/MM hh:mm UTC*. |
 | **Echtzeit** | Zurück zu jetzt. |
 | **Tag für 24-h-Tabelle (UTC)** | Der Tag, der in [Effektivitätsberechnung](Efficiency-Calculation-de) und in der GRAVES-Zeitleiste gezeigt wird. |
 

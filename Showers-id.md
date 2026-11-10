@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · **Bahasa Indonesia** · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · **Bahasa Indonesia** · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Hujan meteor
 
@@ -22,7 +22,8 @@ Katalog hujan meteor yang dipakai oleh semua perhitungan: **45 hujan meteor** da
 | v km/s, r | Kecepatan geosentris dan indeks populasi |
 | ZHR | ZHR puncak (*var.* = variabel) |
 | Jenis | *visual* atau *radio, siang hari* |
-| Aktif hari ini | *ya* jika hujan meteor sedang aktif |
+
+Hujan meteor yang **aktif hari ini (UTC)** disorot dengan latar kuning transparan dan teks tebal.
 
 ## Puncak berikutnya
 
@@ -38,9 +39,8 @@ Katalog ini memuat **hujan meteor minor** dari daftar IMO – misalnya Camelopar
 
 ## Profil aktivitas dan pergeseran radian
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 dan λ_max dari kalender IMO; kemiringan B (berbeda sebelum dan sesudah puncak) serta pergeseran harian dα/dλ, dδ/dλ adalah **nilai kerja** yang ditulis di `data/sciami.csv` (tabel pergeseran IMO belum dimasukkan). *Manual pers. 9 dan 13.* Posisi Sumber Antihelion diinterpolasi secara linear di antara tanggal-tanggal pada tabel 6 IMO (`data/ant_radiante.csv`; aktif 10 Desember – 20 September, ZHR sekitar 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 dan λ_max dari kalender IMO; kemiringan B (berbeda sebelum da
 
 `data/sciami.csv` adalah file teks biasa (pemisah `;`) yang dapat Anda edit: kode, nama, awal dan akhir (MM-DD), λ max, A.R., Dekl., pergeseran, v, r, ZHR, B sebelum/sesudah, jenis (V visual, R radio siang hari). Jika ada baris yang salah, program menampilkan pesan saat mulai dan mengabaikannya.
 
-Sumber: International Meteor Organization – Meteor Shower Calendar 2026 dan 2027, [www.imo.net](https://www.imo.net) (tabel 5, 6 dan 7); Philip G0ISW (laju per jam radio maksimum); Rossano IZ5TEK (scattertek).
+Sumber: International Meteor Organization – Meteor Shower Calendar 2026 dan 2027, [www.imo.net](https://www.imo.net) (tabel 5, 6 dan 7); Rossano IZ5TEK (scattertek).

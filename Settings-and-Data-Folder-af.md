@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · **Afrikaans** · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · **Afrikaans** · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Instellings en datagids
 
@@ -16,7 +16,7 @@ As jy die taal of tema verander, word die instellings gestoor en die **venster h
 
 ## Taal
 
-36 koppelvlaktale:
+36 koppelvlaktale, dieselfde as dié van YAEC en E-LAYER ANALYZER (terme wat met YAEC gedeel word, word op dieselfde manier vertaal):
 
 | Taal | Kode | Lêer |
 |---|---|---|
@@ -25,8 +25,8 @@ As jy die taal of tema verander, word die instellings gestoor en die **venster h
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ As jy die taal of tema verander, word die instellings gestoor en die **venster h
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-By die eerste opstart gebruik YA-MS die **stelseltaal** as dit een van hierdie is, anders Italiaans. Getalle en datums volg die gekose taal (bv. desimale punt in Engels, komma in Italiaans en Duits). Enige teks wat in 'n vertaallêer ontbreek, word in Italiaans gewys. Op Linux het Japannees geskikte lettertipes nodig: sien [Probleemoplossing](Troubleshooting-FAQ-af#linux-japannese-teks-verskyn-as-blokkies).
+By die eerste opstart gebruik YA-MS die **stelseltaal** as dit een van hierdie is, anders Italiaans. Getalle en datums volg die gekose taal (bv. desimale punt in Engels, komma in Italiaans en Duits). Enige teks wat in 'n vertaallêer ontbreek, word in Italiaans gewys. Op Linux het Chinees, Japannees, Koreaans, Arabies, Hebreeus, Oerdoe, Hindi en Bengaals geskikte lettertipes nodig (bv. die Noto-families): sien [Probleemoplossing](Troubleshooting-FAQ-af#linux-japannese-teks-verskyn-as-blokkies).
 
-Die dokument [Doeltreffendheid - verduideliking](Efficiency-Explanation-af) en die berekeningshandleiding is in Italiaans.
+Die dokument [Doeltreffendheid - verduideliking](Efficiency-Explanation-af) volg die koppelvlaktaal; die berekeningshandleiding is in `doc/` (Italiaans) en `doc/manuali/` (die ander 35 tale).
 
 ## Kleurskemas
 
@@ -130,7 +130,7 @@ Gewone teks, een `sleutel=waarde` per reël (reëls wat met `#` of `;` begin, is
 | `elevazione_lobo_gradi` | 0 | Lob-elevasie (°) |
 | `boom_m` | 4.6 | Boomlengte van die Yagi (m) |
 | `hot_spot_km` | 150 | Afstand van Hot A / Hot B vanaf die middelpunt (30–400 km) |
-| `lingua` | stelsel / `it` | Taalkode (`it`, `en`, `de`, `af`, … – 36 kodes, sien [Taal](#taal)) |
+| `lingua` | stelsel / `it` | Taalkode (een van die 36 kodes hierbo, bv. `it`, `en`, `de`) |
 | `tema` | `chiaro` | Kleurskema: `chiaro` (Lig), `scuro` (Nag), `nero` (Swart), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteoorspoor) |
 | `carattere_pct` | 100 | Lettergrootte (100–300 %) |
 | `comandi_visibili` | 1 | 1 = rye kontroles gewys, 0 = weggevou |

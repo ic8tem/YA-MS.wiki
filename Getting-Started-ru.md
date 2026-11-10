@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · **Русский** · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · **Русский** · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Начало работы
 
@@ -26,14 +26,15 @@
 | **Высота следов km** + **по радару** | Высота метеорных следов (по умолчанию 90 km). При отмеченном *по радару* используется наиболее частая высота (мода), измеренная радаром Collm; см. [Поток по радару](Radar-Flux-ru). |
 | **Угол места ДН, °** | Нижний угол места ДН вашей антенны (0° = горизонт). Используются только те точки слоя E, которые обе станции видят выше этого угла. |
 | **Антенна Яги: траверса, m** | Длина траверсы вашей антенны Яги. Программа показывает длину в λ, усиление (кривая DL6WU) и ширину ДН по уровню −3 dB в горизонтальной и вертикальной плоскостях; см. [Геометрия и затухание](Geometry-and-Path-Loss-ru#усиление-и-дн-антенны). При длине менее 2 λ оценка неточна. |
-| **Hot от средней точки, km** | Расстояние Hot A и Hot B от средней точки, 30–400 km (по умолчанию 150 km, как в AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot от средней точки, km** + **auto (AMS)** | Расстояние Hot A и Hot B от средней точки. При отмеченном *auto (AMS)* (по умолчанию) оно следует таблице смещений антенны J. Richardson (AMS), которую цитирует DJ5HG: 13° при 1000 km, 11° при 1250 km, 10° при 1500 и 2000 km (примерно 115, 121, 132 и 176 km от средней точки). Снимите отметку, чтобы ввести 30–400 km вручную (MSHV использует 150 km). |
 
 **Ряд 3 – время**
 
 | Элемент | Что делает |
 |---|---|
 | **Время** | Часы UTC. |
-| **Время небесной сферы (±36 h)** | Сдвигает [Небесную сферу](Sky-View-ru) и вкладку [Радар GRAVES](GRAVES-Radar-ru) на величину до 36 часов назад или вперёд с шагом 15 минут. |
+| **Дата расчёта (UTC)** | День расчёта для [Расчёта прогноза](Sky-View-ru) и [Радара GRAVES](GRAVES-Radar-ru) (по умолчанию сегодня) в текущее время суток. |
+| **Часы (от −12 до +36 ч)** | Сдвигает момент расчёта в пределах от 12 часов раньше до 36 часов позже этого времени с шагом 15 минут. Рядом: *Расчёт на: сейчас* или *Расчёт на: dd/mm hh:mm UTC*. |
 | **Реальное время** | Возврат к текущему моменту. |
 | **День для таблицы 24 h (UTC)** | День, показываемый в [Расчёте эффективности](Efficiency-Calculation-ru) и на временной шкале GRAVES. |
 

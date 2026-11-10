@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · **اردو** · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · **اردو** · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # جیومیٹری اور راستے کا نقصان
 
@@ -39,8 +39,8 @@
 
 **ماخذ:** Cerrotta–Sartori مضمون کا فارمولا (شکل 7)، جہاں x = d/r، d انعکاس کے نقطے تک زمینی فاصلہ، H لکیروں کی اونچائی اور h اسٹیشن کی اونچائی [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **جانچ:** یہ درست کروی جیومیٹری سے 0.03° کے اندر مطابقت رکھتا ہے۔ پروگرام دو دلیلوں والا arctangent استعمال کرتا ہے، جو افق سے آگے منفی قدریں دیتا ہے اور مضمون میں مذکور دوریت (periodicity) کے مسئلے سے بچاتا ہے۔ وسطی نقطے کی طرف منفی ارتفاع کا مطلب ہے *راستہ واحد ہاپ کی جیومیٹریائی رینج سے باہر ہے*۔
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 وہ زمینی فاصلہ جس پر e ارتفاع والی شعاع H اونچائی تک پہنچتی ہے (اوپر والے فارمولے کا جیومیٹریائی الٹ) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **جانچ:** H = 89.5 km، e = 0° → **1062 km**۔ مضمون کی مثال (JN44BB–IO53RT) میں خاکہ افق کے تقاطع اسٹیشنوں سے تقریباً 870 km پر رکھتا ہے، جو تقریباً 2° اٹھے ہوئے لوب کے مطابق ہے (865 km)۔
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **ماخذ:** مضمون ان منحنیوں کے تقاطع معلوم کرتا ہے جہاں ہر اسٹیشن کا افق E تہہ سے ملتا ہے: A اور B پر مرکوز ρ = d_H/r زاویائی رداس کے دو دائروں کے تقاطع [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 اگر 1 − |p0|² < 0 ہو تو راستہ 2·d_H سے لمبا ہے اور اسٹیشن **E تہہ کا کوئی مشترکہ زون** نہیں دیکھتے۔
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A اور Hot B
 
-**ماخذ:** انعکاس دو زونوں ("hot spots") میں مرکوز ہوتے ہیں، **وسطی نقطے کے دونوں طرف تقریباً 50–150 km**۔ یہی AMS Bulletin No. 203 کے اینٹینا انحراف جدول کی بنیاد ہے، جسے W8WN نے اپنایا (1500 اور 1800 km راستوں کے لیے 10° انحراف)؛ LZ2HV کا MSHV یہی معیار استعمال کرتا ہے۔
+**ماخذ:** منتشر شہابیوں کے انعکاس وسطی نقطے کے دونوں طرف دو زونوں ("hot spots") میں مرکوز ہوتے ہیں۔ J. Richardson (AMS) اس جدول میں جس کا حوالہ DJ5HG دیتے ہیں (*Die Geometrie von Meteorscatterverbindungen*، 2004)، براہِ راست سمت سے اینٹینا کا انحراف دیتے ہیں: **1000 km پر 13°، 1250 km پر 11°، 1500 اور 2000 km پر 10°**۔ AMS Bulletin No. 203، جسے W8WN نے اپنایا، 1500 اور 1800 km پر 10° دیتا ہے۔
 
-**انتخاب:** Hot A اور Hot B وسطی نقطے M سے s فاصلے پر، راستے پر عمودی نقاط ہیں (s = 150 km، 30–400 km تک قابلِ تبدیل)؛ اپنے اسٹیشن سے DX کی طرف دیکھتے ہوئے A بائیں، B دائیں [21]۔ اسٹیشن سے نظر آنے والا انحراف تقریباً [22]:
+**انتخاب:** Hot A اور Hot B وسطی نقطے M سے s فاصلے پر، راستے پر عمودی نقاط ہیں۔ *auto (AMS)* پر نشان ہو (پہلے سے طے شدہ) تو s، Richardson کے جدول کے انحراف سے خطی interpolation کے ذریعے حاصل ہوتا ہے (1000 km سے کم پر 13°، 2000 km سے زیادہ پر 10°): s = (D/2)·tan(انحراف)۔ نشان نہ ہو تو s ہاتھ سے درج کیا جاتا ہے، 30–400 km (MSHV ‏150 km استعمال کرتا ہے)؛ اپنے اسٹیشن سے DX کی طرف دیکھتے ہوئے A بائیں، B دائیں [21]۔ اسٹیشن سے نظر آنے والا انحراف تقریباً [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**جانچ:** JN70CN–IN78UO، D = 1710 km: s = 100 km پر 6.7°، **s = 150 km پر 10.0°** (MSHV اور AMS/W8WN جیسا)، s = 200 km پر 13.2°۔
+**جانچ:** AMS جدول کے ساتھ، 1000 km → 13°، s ≈ 115 km؛ 1250 km → 11°، s ≈ 121 km؛ 1500 km → 10°، s ≈ 132 km؛ 2000 km → 10°، s ≈ 176 km۔ JN70CN–IN78UO (1710 km) → 10°، s ≈ 151 km، یعنی وہی 150 km جو پہلے اور MSHV میں استعمال ہوتے تھے؛ چھوٹے راستوں پر جدول hot spots کو وسطی نقطے کے قریب لے آتا ہے۔
 
 ## کم کثافت راستے کا نقصان
 
-**ماخذ:** کم کثافت لکیروں کے لیے McKinley کی مساوات (β = 0، sin α = 1)، اینٹینا گین کے بغیر؛ q = خطی الیکٹران کثافت، r_e = الیکٹران کا کلاسیکی رداس = 2.818·10⁻¹⁵ m، R1، R2 لکیر سے فاصلے، φ انتشار کے زاویے کا نصف [36]:
+**ماخذ:** کم کثافت لکیروں کے لیے McKinley کی مساوات اور ITU-R سفارش P.843 (sin α = 1)، اینٹینا گین کے بغیر؛ q = خطی الیکٹران کثافت، r_e = الیکٹران کا کلاسیکی رداس = 2.818·10⁻¹⁵ m، R1، R2 لکیر سے فاصلے، φ انتشار کے زاویے کا نصف، β لکیر اور راستے کی سطح کے درمیان زاویہ، a₁ ابتدائی رداس کا عامل، r₀ m میں اور h km میں (P.843، مساوات 4 اور 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**جانچ:** 144 MHz پر q = 10¹⁴ الیکٹران/m کے ساتھ: 600 اور 2200 km کے درمیان **181–192 dB**، 144 MHz پر مضمون کے حوالوں کے مطابق: **182 dB کم از کم** (GM8JBJ، Kaiser & Closs 1952 سے) اور **200 dB اوسط** (OH5IY)۔
+**انتخاب:** لنک بجٹ اور نقصان کی جدول β = 90° استعمال کرتے ہیں (لکیر راستے کی سطح کو کاٹتی ہے، سب سے ناموافق صورت: محتاط قدر) اور بجٹ بہترین صورت، β = 0، بھی دکھاتا ہے۔ r₀ فریکوئنسی کی اوسط بازگشت اونچائی پر لیا جاتا ہے، h = 124 − 17 log f (P.843، مساوات 15): 50 MHz کے لیے 95 km پر 0.76 m، 144 MHz کے لیے 87 km پر 0.40 m، 432 MHz کے لیے 79 km پر 0.21 m۔ 1000 km پر a₁ کی قدر 50 MHz پر 0.2 dB، 144 MHz پر 0.6 dB اور 432 MHz پر 1.4 dB ہے (600 km پر 2.9 dB)؛ DJ5HG کی مقررہ 102 km اونچائی پر یہ 432 MHz پر تقریباً 70 dB ہوتی، یعنی کوئی بازگشت نہیں۔
+
+**جانچ:** 144 MHz پر q = 10¹⁴ الیکٹران/m، 89.5 km پر لکیروں اور β = 0 کے ساتھ: 600 اور 2100 km کے درمیان **182–192 dB** (1000 km پر 185 dB)، جو John Worsnop **G4BAO** کے PhD مقالے میں حساب کی گئی **172–190 dB** کی حد کے اندر ہے، جیسا کہ GM8JBJ بتاتے ہیں۔ β = 90° پر نقصان 600 km پر 10 dB، 1000 km پر 13 dB اور 2100 km پر 16 dB بڑھ جاتا ہے؛ OH5IY کا **200 dB اوسط** دونوں صورتوں کے درمیان ہے۔ GM8JBJ کی جدول کے 182 dB کوئی تصدیق نہیں: جدول کوئی فریکوئنسی نہیں بتاتی، فی حصہ اس کے 86.4 dB، 1 MHz پر 500 km کا آزاد فضا نقصان ہیں (20 log f کی اصطلاح غائب ہے: 144 MHz پر 129.6 dB) اور اس کی مدوں کا مجموعہ 163.8 dB ہے، 182 نہیں؛ صفحہ نہ "کم از کم" کہتا ہے نہ "144 MHz"۔
 
 ## لنک بجٹ
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]۔ گین dBi میں درج کیے جاتے ہیں اور dBd (dBi − 2.15) میں استعمال ہوتے ہیں۔ رپورٹ **OH5IY کے اوسط راستے کے نقصان** کے ساتھ بھی مارجن دیتی ہے (144 MHz پر 200 dB، منتخب بینڈ پر λ³ کے تناسب سے منتقل)۔ مضمون کا حوالہ: تقریباً **70 dBm EIRP** درکار ہے (−130 dBm + 200 dB، مثلاً 14 dBi میں تقریباً 400 W)۔
+[37–38]۔ گین dBi میں درج اور استعمال کیے جاتے ہیں: McKinley کا نقصان isotropic اینٹینا کے لیے ہے، اس لیے ڈائپول کی 2.15 dB اصلاح منہا نہیں کی جاتی (EIRP = پاور + گین)۔ رپورٹ **OH5IY کے اوسط راستے کے نقصان** کے ساتھ بھی مارجن دیتی ہے (144 MHz پر 200 dB، منتخب بینڈ پر λ³ کے تناسب سے منتقل)۔ مضمون کا حوالہ: تقریباً **70 dBm EIRP** درکار ہے (−130 dBm + 200 dB، مثلاً 14 dBi میں تقریباً 400 W)۔
 
 ## اینٹینا گین اور لوب
 
 **گین – ماخذ:** لمبے Yagi کے لیے بوم کی لمبائی L کے تفاعل کے طور پر Günter Hoch **DL6WU** کا منحنی، W8IO کے بیان کے مطابق (تقریباً 2 λ سے درست) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **432 MHz پر L.B. Cebik W4RNL کے NEC ماڈلز سے جانچ** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*؛ *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **لوب – ماخذ:** Kraus کا اصول، گول لوب کے ساتھ θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **جانچ:** DL6WU Yagi کے W4RNL NEC ماڈلز Kraus سے **5–10 % تنگ افقی لوب** دیتے ہیں: 12، 19 اور 26 عناصر کے لیے 33.8° / 26.4° / 22.6°، بمقابلہ 37.3° / 28.0° / 23.9°۔ سادہ فارمولے سامنے کے ضمنی لوب کو نظرانداز کرتے ہیں (W4RNL، *Long-Boom Yagi Rules of Thumb*)۔ لمبے بوم پر عمودی لوب افقی سے تھوڑا چوڑا ہوتا ہے (14 λ: 18.4° / 18.8°)۔
 
 **انتخاب** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 مثال: 432 MHz پر 14 λ Yagi → 20.3 dBi، لوب افقی 18.1° اور عمودی 19.5°؛ W4RNL کے ماڈل 20.4 dBi اور 18.4° / 18.8° دیتے ہیں۔ یہ چند DL6WU اینٹیناؤں سے اخذ کردہ تخمینی اصول ہیں۔

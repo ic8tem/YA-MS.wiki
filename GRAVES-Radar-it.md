@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · **Italiano** · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · **Italiano** · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # Radar GRAVES
 
@@ -16,7 +16,7 @@ La linguetta tratta **GRAVES → te** come una tratta meteor scatter a sé: con 
 
 | Comando | Che cosa fa |
 |---|---|
-| **Adesso** | Riporta l'ora della volta celeste al tempo reale (la linguetta segue il cursore *Ora della volta celeste*). |
+| **Adesso** | Riporta il calcolo al tempo reale: la data di oggi e il cursore delle ore a zero (la linguetta segue *Data del calcolo* e *Ore*). |
 | **Metti GRAVES come DX** | Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata: tutte le altre linguette mostrano allora la tratta di GRAVES. |
 | **Sequenza del fascio** | *0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)* (predefinita) oppure *3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ La sequenza è legata all'**UTC** (PE1ITR): il passo illuminato adesso si calcol
 
 Una scia si sente solo se il fascio la illumina mentre dura:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s è una durata tipica di una scia sottodensa a 143 MHz – un valore fisso, *scelta del programma* (la regola λ² di SM6FHZ scala le durate tra le bande ma non dà un valore di partenza).
 
 ### Eco attese (sperimentale)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 La previsione dell'[Attuazione sperimentale previsioni](Experimental-Forecasts-it) (che contiene già il fattore di stazione K) viene traslata dalla sua frequenza f_fc a 143,050 MHz con la regola di SM6FHZ (stesso esponente k), corretta con il rapporto tra gli indici sciami delle due tratte (la costante 10 rappresenta il fondo sporadico, come nella previsione) e moltiplicata per il fattore di rilevamento. Solo indicativo: confrontalo con gli osservatori RMOB.

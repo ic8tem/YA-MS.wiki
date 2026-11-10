@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · **Čeština** · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · **Čeština** · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Nastavení a datová složka
 
@@ -10,13 +10,13 @@ Na pravém konci lišty karet, zprava doleva:
 |---|---|
 | **Jazyk** (seznam) | Jazyk rozhraní; viz [Jazyk](#jazyk) |
 | **Motiv** (seznam) | Barevné schéma; viz [Barevná schémata](#barevná-schémata) |
-| **Ovládání ▴ / ▾** | Sbalí nebo rozbalí tři řady ovládacích prvků nad kartami; viz [Písmo a ovládání](#písmo-a-ovládání) |
+| **Ovládání ▴ / ▾** | Skryje nebo zobrazí tři řady ovládacích prvků nad kartami; viz [Písmo a Ovládání](#písmo-a-ovládání) |
 
 Změna jazyka nebo motivu uloží nastavení a **znovu sestaví okno** ve stejné poloze a velikosti, na stejné kartě: restart není potřeba.
 
 ## Jazyk
 
-36 jazyků rozhraní:
+36 jazyků rozhraní, stejných jako u YAEC a E-LAYER ANALYZER (pojmy společné s YAEC jsou přeloženy stejně):
 
 | Jazyk | Kód | Soubor |
 |---|---|---|
@@ -25,8 +25,8 @@ Změna jazyka nebo motivu uloží nastavení a **znovu sestaví okno** ve stejn�
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,36 +49,36 @@ Změna jazyka nebo motivu uloží nastavení a **znovu sestaví okno** ve stejn�
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Při prvním spuštění YA-MS použije **jazyk systému**, pokud je jedním z nich, jinak italštinu. Čísla a data se řídí zvoleným jazykem (např. desetinná tečka v angličtině, čárka v italštině, němčině a češtině). Text, který v souboru překladu chybí, se zobrazí italsky. Na Linuxu japonština vyžaduje vhodná písma: viz [Řešení problémů](Troubleshooting-FAQ-cs#linux-japonský-text-se-zobrazuje-jako-čtverečky).
+Při prvním spuštění použije YA-MS **jazyk systému**, pokud je mezi nimi, jinak italštinu. Čísla a data se řídí zvoleným jazykem (např. desetinná tečka v angličtině, čárka v italštině a němčině). Text, který v souboru překladu chybí, se zobrazí italsky. Na Linuxu potřebují čínština, japonština, korejština, arabština, hebrejština, urdština, hindština a bengálština vhodná písma (např. rodiny Noto): viz [Řešení problémů](Troubleshooting-FAQ-cs#linux-japonský-text-se-zobrazuje-jako-čtverečky).
 
-Dokument [Účinnost - vysvětlení](Efficiency-Explanation-cs) a výpočetní příručka jsou v italštině.
+Dokument [Účinnost - vysvětlení](Efficiency-Explanation-cs) se řídí jazykem rozhraní; manuál výpočtů je v `doc/` (italsky) a v `doc/manuali/` (ostatních 35 jazyků).
 
 ## Barevná schémata
 
-Seznam **Motiv** nabízí 12 schémat, stejných jako v autorově programu pro EME YAEC, plus původní paletu YA-MS:
+Seznam **Motiv** nabízí 12 schémat, stejných jako v autorově EME programu YAEC, plus původní paletu YA-MS:
 
 | Schéma | Popis |
 |---|---|
-| **Světlé** | výchozí |
-| **Noc** | tmavě modré tóny, pro noční použití |
-| **Černé** | černé pozadí, pro tmu a pro obrazovky OLED |
-| Pastelová světle modrá · Pastelová oranžová · Pastelová akvamarínová · Pastelová zelená · Pastelová růžová · Pastelová šeříková · Pastelová indigová · Pastelová hnědá | osm světlých pastelových schémat |
+| **Světlý** | výchozí |
+| **Noc** | tmavě modré tóny pro použití v noci |
+| **Černý** | černé pozadí pro tmu a pro displeje OLED |
+| Pastelová světle modrá · Pastelová oranžová · Pastelová akvamarínová · Pastelová zelená · Pastelová růžová · Pastelová lila · Pastelová indigová · Pastelová hnědá | osm světlých pastelových schémat |
 | **Meteorická stopa** | původní styl YA-MS (do verze 1.2.0): noční fialová se světle modrou, fialovou, světle zelenou, žlutou a oranžovou |
 
 Schéma platí pro všechny karty a ukládá se do `config.ini` (klíč `tema`).
 
-## Písmo a ovládání
+## Písmo a Ovládání
 
 - **Písmo** (na konci první řady ovládacích prvků): zvětší **veškerý text** ze **100 na 300 %** v krocích po 10 %; čáry, kružnice a mapy si zachovají velikost. Při velkém písmu se karty zalomí na druhý řádek a přehledové karty se zvětší.
-- **Ovládání**: při velkém písmu nebo malé obrazovce sbalte tři řady ovládacích prvků, aby zbylo místo pro mapy a grafy. Stav se pamatuje.
+- **Ovládání**: při velkém písmu nebo malé obrazovce skryjte tři řady ovládacích prvků, aby zůstalo místo pro mapy a grafy. Stav se pamatuje.
 
 ## Datová složka
 
@@ -87,63 +87,63 @@ Všechna data a nastavení jsou v jediné složce **`data`** **vedle programu** 
 | Systém | Program | Data |
 |---|---|---|
 | Windows (instalátor) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
-| Windows (přenosná verze) | tam, kam jste ji rozbalili | `data` vedle `YA-MS.exe` |
+| Windows (přenosná verze) | tam, kam jste ho rozbalili | `data` vedle `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
 | macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (vedle aplikace) |
 
-Při spuštění program v případě potřeby složku vytvoří a zkopíruje jen **chybějící** výchozí soubory: soubory, které jste změnili, se nikdy nepřepisují. Soubory překladů v `data/lingue` jsou soubory programu a nahradí se, pokud jsou soubory nové verze novější.
+Při spuštění program v případě potřeby složku vytvoří a zkopíruje jen **chybějící** výchozí soubory: soubory, které jste změnili, se nikdy nepřepíší. Soubory překladů v `data/lingue` jsou soubory programu a nahradí se, pokud jsou soubory nové verze novější.
 
 ### Soubory, které můžete upravovat
 
 | Soubor | Obsah |
 |---|---|
 | `sciami.csv` | Katalog rojů (hodnoty IMO a pracovní hodnoty); viz [Roje](Showers-cs#úprava-katalogu) |
-| `massimi_imo.csv` | Data a časy maxim zveřejněné IMO (2026, 2027): sem **přidávejte nové roky** |
-| `ant_radiante.csv` | Poloha Antihelionového zdroje (tabulka 6 IMO) |
+| `massimi_imo.csv` | Data a časy maxim publikované IMO (2026, 2027): sem **přidávejte nové roky** |
+| `ant_radiante.csv` | Poloha Antihelion Source (tabulka 6 IMO) |
 | `fonti_radar.csv` | Adresy radarů; `attivo=1` stahuje, `0` ignoruje |
-| `regole_sperimentali.csv` | Použité konstanty a pravidla, každé se svým zdrojem (pro informaci) |
-| `lingue/<code>.txt` | Překlady rozhraní; viz [Přispívání](Contributing-and-Contacts-cs#překlady) |
+| `regole_sperimentali.csv` | Použité konstanty a pravidla, každé se svým zdrojem (odkazem) |
+| `lingue/<code>.txt` | Překlady rozhraní; viz [Spolupráce](Contributing-and-Contacts-cs#překlady) |
 | `config.ini` | Nastavení (viz níže) |
 
-### Soubory vytvořené programem
+### Soubory vytvářené programem
 
 | Soubor / složka | Obsah |
 |---|---|
 | `config.ini` | Nastavení |
 | `flusso_collm.csv` | Hodinový archiv toku z Collmu |
 | `quote_collm.csv` | Archiv výšek stop |
-| `radar/` | Nejnovější snímky radarů a soubory RMOB |
+| `radar/` | Nejnovější radarové obrázky a soubory RMOB |
 | `mappa/` | Pobřeží a hranice z Natural Earth (stažené při prvním spuštění) |
 | `adif_quadrati.csv` | Čtverce z naposledy načteného ADIF |
-| `efficienza_spiegazione.txt`, `.docx` | [Vysvětlující dokument](Efficiency-Explanation-cs) |
+| `efficienza_spiegazione.txt`, `.docx` | [Dokument s vysvětlením](Efficiency-Explanation-cs) |
 
 ## config.ini
 
-Prostý text, jedna dvojice `key=value` na řádek (řádky začínající `#` nebo `;` jsou komentáře). Program ho zapisuje při zavření, proto ho **upravujte, když je YA-MS zavřený**. Klíče, které se vám mohou hodit:
+Prostý text, jeden `key=value` na řádek (řádky začínající `#` nebo `;` jsou komentáře). Program ho zapisuje při ukončení, proto ho **upravujte, když je YA-MS zavřený**. Klíče, které se vám mohou hodit:
 
 | Klíč | Výchozí | Význam |
 |---|---|---|
 | `mio_locator`, `mia_quota_m` | JN70CN, 62 | Váš lokátor a výška (m) |
-| `dx_locator`, `dx_quota_m` | JO62QM, 50 | Lokátor a výška stanice DX (m) |
+| `dx_locator`, `dx_quota_m` | JO62QM, 50 | Lokátor a výška DX stanice (m) |
 | `banda_MHz` | 144 | Pásmo (28, 50, 70, 144, 222, 432) |
-| `quota_scie_km`, `quota_da_radar` | 90, 1 | Výška stopy (km); 1 = použít modus z Collmu |
+| `quota_scie_km`, `quota_da_radar` | 90, 1 | Výška stop (km); 1 = použít modus z Collmu |
 | `elevazione_lobo_gradi` | 0 | Elevace laloku (°) |
-| `boom_m` | 4.6 | Délka ráhna Yagi (m) |
+| `boom_m` | 4,6 | Délka ráhna Yagi (m) |
 | `hot_spot_km` | 150 | Vzdálenost Hot A / Hot B od středu trasy (30–400 km) |
-| `lingua` | systém / `it` | Kód jazyka (`it`, `en`, `de`, `cs`, … – 36 kódů, viz [Jazyk](#jazyk)) |
-| `tema` | `chiaro` | Barevné schéma: `chiaro` (Světlé), `scuro` (Noc), `nero` (Černé), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteorická stopa) |
+| `lingua` | systém / `it` | Kód jazyka (jeden z 36 kódů výše, např. `it`, `en`, `de`) |
+| `tema` | `chiaro` | Barevné schéma: `chiaro` (Světlý), `scuro` (Noc), `nero` (Černý), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteorická stopa) |
 | `carattere_pct` | 100 | Velikost písma (100–300 %) |
-| `comandi_visibili` | 1 | 1 = řady ovládacích prvků zobrazeny, 0 = sbaleny |
-| `mostra_mappa`, `vista_alto` | 1, 1 | Mapa Evropy, pohled shora v Nebeské klenbě |
+| `comandi_visibili` | 1 | 1 = řady ovládacích prvků zobrazeny, 0 = skryty |
+| `mostra_mappa`, `vista_alto` | 1, 1 | Mapa Evropy, pohled shora na Nebeské klenbě |
 | `aggiornamento_automatico` | 1 | Automatická kontrola zdrojů každých 5 minut |
 | `esponente_lambda` | 3 | Exponent λ na kartě Tok z radaru |
 | `potenza_W`, `guadagno_dBi`, `sensibilita_dBm`, `densita_esponente_q` | 400, 14, −130, 14 | Vstupy energetické bilance spoje |
-| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | Experimentální předpověď: kmitočet, k, K |
+| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | Experimentální předpověď: frekvence, k, K |
 | `rmob_osservatore` | prázdné | Jméno pozorovatele RMOB |
-| `rmob_automatico` | 0 | Automatické stahování RMOB (povolte jen se svolením RMOB) |
+| `rmob_automatico` | 0 | Automatické stahování z RMOB (zapínejte jen se svolením RMOB) |
 | `rmob_url` | `https://rmob.org/index.php/livedata/live_datas/{NOME}_{MMAAAA}rmob.TXT` | Šablona adresy RMOB |
 | `graves_sequenza` | 0 | Sekvence svazku GRAVES: 0 = 0,8 s (2021), 1 = 3,2 s (2007) |
 
 ## Soukromí
 
-YA-MS neshromažďuje žádná data a nezobrazuje žádnou reklamu. K internetu se připojuje jen kvůli stahování veřejných dat: snímků radarů z Collmu a Sodankylä, mapy Natural Earth (při prvním spuštění) a, pokud o to požádáte, souboru RMOB.
+YA-MS nesbírá žádná data a nezobrazuje reklamu. K internetu se připojuje jen kvůli stažení veřejných dat: radarových obrázků z Collmu a Sodankylä, mapy Natural Earth (při prvním spuštění) a, pokud o to požádáte, souboru RMOB.

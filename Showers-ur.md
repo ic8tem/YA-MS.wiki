@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · **اردو** · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · **اردو** · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # شہابی بارشیں
 
@@ -22,7 +22,8 @@
 | v km/s، r | ارض مرکزی رفتار اور آبادی کا اشاریہ |
 | ZHR | عروج کا ZHR (*متغیر* = بدلتا ہوا) |
 | قسم | *بصری* یا *ریڈیو، دن کا* |
-| آج فعال | جب شہابی بارش ابھی فعال ہو تو *ہاں* |
+
+**آج (UTC) فعال** شہابی بارشیں پیلے نیم شفاف پس منظر اور جلی متن سے نمایاں کی جاتی ہیں۔
 
 ## اگلا عروج
 
@@ -38,9 +39,8 @@
 
 ## سرگرمی کا پروفائل اور ریڈیئنٹ کی حرکت
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max، α0، δ0 اور λ_max، IMO کیلنڈر سے؛ ڈھلوانیں B (عروج سے پہلے اور بعد مختلف) اور روزانہ حرکت dα/dλ، dδ/dλ وہ **عملی قدریں** ہیں جو `data/sciami.csv` میں لکھی ہیں (IMO کا حرکت کا جدول ابھی شامل نہیں کیا گیا)۔ *دستی کتابچے کی مساوات 9 اور 13۔* اینٹی ہیلیئن ماخذ کا مقام IMO جدول 6 کی تاریخوں کے درمیان خطی طور پر نکالا جاتا ہے (`data/ant_radiante.csv`؛ 10 دسمبر – 20 ستمبر فعال، ZHR تقریباً 4)۔
@@ -49,4 +49,4 @@ ZHR_max، α0، δ0 اور λ_max، IMO کیلنڈر سے؛ ڈھلوانیں B (
 
 `data/sciami.csv` ایک سادہ متنی فائل ہے (جداکار `;`) جس میں آپ ترمیم کر سکتے ہیں: کوڈ، نام، آغاز اور اختتام (MM-DD)، λ max، R.A.، Dec.، حرکت، v، r، ZHR، پہلے/بعد B، قسم (V بصری، R دن کا ریڈیو)۔ اگر کوئی لائن غلط ہو تو پروگرام آغاز پر پیغام دکھاتا ہے اور اسے نظرانداز کرتا ہے۔
 
-ذرائع: International Meteor Organization – Meteor Shower Calendar 2026 اور 2027، [www.imo.net](https://www.imo.net) (جدول 5، 6 اور 7)؛ Philip G0ISW (ریڈیو میں زیادہ سے زیادہ گھنٹہ وار شرح)؛ Rossano IZ5TEK (scattertek)۔
+ذرائع: International Meteor Organization – Meteor Shower Calendar 2026 اور 2027، [www.imo.net](https://www.imo.net) (جدول 5، 6 اور 7)؛ Rossano IZ5TEK (scattertek)۔

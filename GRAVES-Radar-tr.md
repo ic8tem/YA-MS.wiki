@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · **Türkçe** · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · **Türkçe** · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES radarı
 
@@ -16,7 +16,7 @@ Sekme **GRAVES → siz** yolunu başlı başına bir meteor scatter yolu olarak 
 
 | Kontrol | Ne yapar |
 |---|---|
-| **Şimdi** | Gökyüzü kubbesi saatini gerçek zamana döndürür (sekme *Gökyüzü kubbesi saati* kaydırıcısını izler). |
+| **Şimdi** | Hesabı gerçek zamana döndürür: bugünün tarihi ve saat kaydırıcısı sıfırda (sekme *Hesap tarihi* ve *Saatler* ayarlarını izler). |
 | **GRAVES'i DX yap** | Karşı istasyon GRAVES olur (JN27SI, yükseklik 200 m) ve ana yol yeniden hesaplanır: bundan sonra diğer tüm sekmeler GRAVES yolunu gösterir. |
 | **Huzme dizisi** | *adım başına 0,8 s · döngü 4,8 s (PE1ITR 2021)* (varsayılan) ya da *adım başına 3,2 s · döngü 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Dizi **UTC**'ye bağlıdır (PE1ITR): şu anda aydınlatılan adım, 00:00 UTC'd
 
 Bir iz, ancak sürdüğü sırada huzme onu aydınlatırsa duyulur:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s, 143 MHz'de tipik bir underdense iz süresidir – sabit bir değer, *programın seçimi* (SM6FHZ'nin λ² kuralı süreleri bantlar arasında ölçekler ama bir başlangıç değeri vermez).
 
 ### Beklenen yankılar (deneysel)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 [Deneysel tahminler](Experimental-Forecasts-tr) sekmesindeki tahmin (istasyon katsayısı K'yı zaten içerir) SM6FHZ kuralıyla (aynı k üssü) kendi frekansı f_fc'den 143,050 MHz'e ölçeklenir, iki yolun yağmur endekslerinin oranıyla düzeltilir (10 sabiti, tahmindeki gibi sporadik arka planı temsil eder) ve algılama katsayısıyla çarpılır. Yalnızca yol göstericidir: RMOB gözlemcileriyle karşılaştırın.

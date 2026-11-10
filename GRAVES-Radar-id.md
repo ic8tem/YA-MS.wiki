@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · **Bahasa Indonesia** · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · **Bahasa Indonesia** · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # Radar GRAVES
 
@@ -16,7 +16,7 @@ Tab ini memperlakukan **GRAVES → Anda** sebagai lintasan meteor scatter tersen
 
 | Kontrol | Fungsinya |
 |---|---|
-| **Sekarang** | Mengembalikan waktu kubah langit ke waktu nyata (tab mengikuti penggeser *Waktu kubah langit*). |
+| **Sekarang** | Mengembalikan perhitungan ke waktu nyata: tanggal hari ini dan penggeser jam di nol (tab mengikuti *Tanggal perhitungan* dan *Jam*). |
 | **Jadikan GRAVES sebagai DX** | Stasiun DX menjadi GRAVES (JN27SI, ketinggian 200 m) dan lintasan utama dihitung ulang: semua tab lain kemudian menampilkan lintasan GRAVES. |
 | **Urutan berkas** | *0,8 s per langkah · siklus 4,8 s (PE1ITR 2021)* (bawaan) atau *3,2 s per langkah · siklus 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Urutannya terikat pada **UTC** (PE1ITR): langkah yang sedang diterangi dihitung 
 
 Sebuah jejak hanya terdengar jika berkas meneranginya selama jejak itu ada:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s adalah durasi khas jejak underdense pada 143 MHz – nilai tetap, *pilihan program* (aturan λ² SM6FHZ menskalakan durasi antarband tetapi tidak memberikan nilai awal).
 
 ### Gema yang diharapkan (eksperimental)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 Prakiraan dari [Prakiraan eksperimental](Experimental-Forecasts-id) (yang sudah memuat faktor stasiun K) diskalakan dari frekuensinya f_fc ke 143,050 MHz dengan aturan SM6FHZ (eksponen k yang sama), dikoreksi dengan rasio indeks hujan meteor kedua lintasan (konstanta 10 mewakili latar sporadis, seperti pada prakiraan) dan dikalikan dengan faktor deteksi. Hanya indikatif: bandingkan dengan pengamat RMOB.

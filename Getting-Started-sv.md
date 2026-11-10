@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · **Svenska** · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · **Svenska** · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Kom igång
 
@@ -26,14 +26,15 @@ Ovanför flikarna finns tre rader med reglage som gäller för alla flikar. Knap
 | **Spårhöjd km** + **från radar** | Meteorspårens höjd (standard 90 km). Med *från radar* ikryssat används den vanligaste höjden (typvärdet) som Collm-radarn har mätt; se [Radarflöde](Radar-Flux-sv). |
 | **Lobelevation °** | Lägsta elevation för din antennlob (0° = horisonten). Endast punkter i E-skiktet som båda stationerna ser ovanför denna elevation används. |
 | **Yagiantenn: bom m** | Bomlängden på din yagi. Programmet visar längden i λ, förstärkningen (DL6WU-kurvan) och −3 dB-loben, horisontellt och vertikalt; se [Geometri och dämpning](Geometry-and-Path-Loss-sv#antennförstärkning-och-lob). Under 2 λ är uppskattningen grov. |
-| **Hot spot från mittpunkt km** | Avståndet från mittpunkten till Hot A och Hot B, 30–400 km (standard 150 km, som i AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot från mittpunkt km** + **auto (AMS)** | Avståndet från mittpunkten till Hot A och Hot B. Med *auto (AMS)* ikryssat (standard) följer det tabellen över antennförskjutning av J. Richardson (AMS) som DJ5HG citerar: 13° vid 1000 km, 11° vid 1250 km, 10° vid 1500 och 2000 km (omkring 115, 121, 132 och 176 km från mittpunkten). Kryssa ur för att ange 30–400 km för hand (MSHV använder 150 km). |
 
 **Rad 3 – tid**
 
 | Reglage | Vad det gör |
 |---|---|
 | **Tid** | UTC-klocka. |
-| **Himlavalvets tid (±36 h)** | Flyttar [Himlavalvet](Sky-View-sv) och fliken [GRAVES-radar](GRAVES-Radar-sv) upp till 36 timmar bakåt eller framåt, i steg om 15 minuter. |
+| **Beräkningsdatum (UTC)** | Dagen för beräkningen i [Prognosberäkning](Sky-View-sv) och [GRAVES-radar](GRAVES-Radar-sv) (i dag som standard), vid aktuell tid på dygnet. |
+| **Timmar (−12 till +36 h)** | Flyttar beräkningens tidpunkt från 12 timmar före till 36 timmar efter den tiden, i steg om 15 minuter. Bredvid: *Beräkning för: nu* eller *Beräkning för: dd/mm hh:mm UTC*. |
 | **Realtid** | Tillbaka till nu. |
 | **Dag för 24 h-tabellen (UTC)** | Den dag som visas i [Effektivitetsberäkning](Efficiency-Calculation-sv) och i GRAVES-tidslinjen. |
 

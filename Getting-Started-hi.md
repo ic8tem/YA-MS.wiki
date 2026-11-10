@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · **हिन्दी** · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · **हिन्दी** · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # शुरुआत
 
@@ -26,14 +26,15 @@
 | **ट्रेल ऊँचाई km** + **रडार से** | उल्का ट्रेलों की ऊँचाई (डिफ़ॉल्ट 90 km)। *रडार से* चुना हो तो Collm रडार द्वारा मापी गई सबसे अधिक बार आने वाली ऊँचाई (बहुलक) उपयोग होती है; देखें [रडार फ्लक्स](Radar-Flux-hi)। |
 | **लोब उन्नयन °** | आपके ऐंटेना लोब का न्यूनतम उन्नयन (0° = क्षितिज)। E परत के केवल वे बिंदु उपयोग होते हैं जिन्हें दोनों स्टेशन इस उन्नयन से ऊपर देखते हैं। |
 | **यागी ऐंटेना: बूम m** | आपके यागी के बूम की लंबाई। प्रोग्राम λ में लंबाई, गेन (DL6WU वक्र) और क्षैतिज व ऊर्ध्व −3 dB लोब दिखाता है; देखें [ज्यामिति और क्षीणन](Geometry-and-Path-Loss-hi#ऐंटेना-गेन-और-लोब)। 2 λ से कम पर अनुमान मोटा है। |
-| **मध्य बिंदु से हॉट स्पॉट km** | मध्य बिंदु से Hot A और Hot B की दूरी, 30–400 km (डिफ़ॉल्ट 150 km, जैसा AMS Bulletin 203 / W8WN / MSHV में)। |
+| **मध्य बिंदु से हॉट स्पॉट km** + **auto (AMS)** | मध्य बिंदु से Hot A और Hot B की दूरी। *auto (AMS)* चुना हो (डिफ़ॉल्ट) तो यह DJ5HG द्वारा उद्धृत J. Richardson (AMS) की ऐंटेना-विचलन तालिका का अनुसरण करती है: 1000 km पर 13°, 1250 km पर 11°, 1500 और 2000 km पर 10° (मध्य बिंदु से लगभग 115, 121, 132 और 176 km)। 30–400 km हाथ से दर्ज करने के लिए इसे अचयनित करें (MSHV 150 km उपयोग करता है)। |
 
 **पंक्ति 3 – समय**
 
 | नियंत्रण | क्या करता है |
 |---|---|
 | **समय** | UTC घड़ी। |
-| **आकाश गुंबद का समय (±36 h)** | [आकाश गुंबद](Sky-View-hi) और [GRAVES रडार](GRAVES-Radar-hi) टैब को 36 घंटे तक पीछे या आगे ले जाता है, 15 मिनट के चरणों में। |
+| **गणना की तिथि (UTC)** | [पूर्वानुमान गणना](Sky-View-hi) और [GRAVES रडार](GRAVES-Radar-hi) के लिए गणना का दिन (डिफ़ॉल्ट रूप से आज), दिन के वर्तमान समय पर। |
+| **घंटे (−12 से +36 h)** | गणना के क्षण को उस समय से 12 घंटे पहले से 36 घंटे बाद तक ले जाता है, 15 मिनट के चरणों में। बगल में: *गणना हेतु: अभी* या *गणना हेतु: dd/mm hh:mm UTC*। |
 | **वास्तविक समय** | वर्तमान समय पर वापस। |
 | **24 h तालिका का दिन (UTC)** | [दक्षता की गणना](Efficiency-Calculation-hi) और GRAVES समयरेखा में दिखाया गया दिन। |
 

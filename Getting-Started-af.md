@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · **Afrikaans** · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · **Afrikaans** · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Aan die gang
 
@@ -26,14 +26,15 @@ Bo die oortjies is daar drie rye kontroles, geldig vir al die oortjies. Die knop
 | **Spoorhoogte km** + **van radar** | Hoogte van die meteoorspore (verstek 90 km). Met *van radar* gemerk word die mees algemene hoogte (modus) gebruik wat deur die Collm-radar gemeet is; sien [Radarvloed](Radar-Flux-af). |
 | **Lob-elevasie °** | Laagste elevasie van jou antennalob (0° = horison). Slegs punte van die E-laag wat albei stasies bo hierdie elevasie sien, word gebruik. |
 | **Yagi-antenna: boom m** | Boomlengte van jou Yagi. Die program wys die lengte in λ, die wins (DL6WU-kurwe) en die −3 dB-lob, horisontaal en vertikaal; sien [Geometrie en padverlies](Geometry-and-Path-Loss-af#wins-en-lob-van-die-antenna). Onder 2 λ is die skatting rof. |
-| **Hot spot vanaf middelpunt km** | Afstand van Hot A en Hot B vanaf die middelpunt, 30–400 km (verstek 150 km, soos AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot vanaf middelpunt km** + **auto (AMS)** | Afstand van Hot A en Hot B vanaf die middelpunt. Met *auto (AMS)* gemerk (verstek) volg dit die antennaverskuiwingstabel van J. Richardson (AMS) wat DJ5HG aanhaal: 13° by 1000 km, 11° by 1250 km, 10° by 1500 en 2000 km (ongeveer 115, 121, 132 en 176 km vanaf die middelpunt). Ontmerk dit om 30–400 km met die hand in te voer (MSHV gebruik 150 km). |
 
 **Ry 3 – tyd**
 
 | Kontrole | Wat dit doen |
 |---|---|
 | **Tyd** | UTC-horlosie. |
-| **Tyd van die hemelkoepel (±36 h)** | Skuif die [hemelkoepel](Sky-View-af) en die oortjie [GRAVES-radar](GRAVES-Radar-af) tot 36 uur terug of vorentoe, in stappe van 15 minute. |
+| **Berekeningsdatum (UTC)** | Die dag van die berekening vir [Voorspellingsberekening](Sky-View-af) en [GRAVES-radar](GRAVES-Radar-af) (verstek vandag), op die huidige tyd van die dag. |
+| **Ure (−12 tot +36 h)** | Skuif die oomblik van die berekening van 12 uur voor tot 36 uur na daardie tyd, in stappe van 15 minute. Langsaan: *Berekening vir: nou* of *Berekening vir: dd/mm hh:mm UTC*. |
 | **Intyds** | Terug na nou. |
 | **Dag vir die 24 h-tabel (UTC)** | Die dag wat in [Berekening van doeltreffendheid](Efficiency-Calculation-af) en in die GRAVES-tydlyn gewys word. |
 

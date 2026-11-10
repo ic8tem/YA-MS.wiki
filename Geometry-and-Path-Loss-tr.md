@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · **Türkçe** · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · **Türkçe** · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Geometri ve yol kaybı
 
@@ -39,8 +39,8 @@ Lokatör (4, 6 ya da 8 karakter; karenin merkezi, IARU Maidenhead sistemi) [14].
 
 **Kaynak:** Cerrotta–Sartori makalesinin formülü (Şekil 7); x = d/r, d yansıma noktasına yer mesafesi, H iz yüksekliği ve h istasyon yüksekliği [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Doğrulama:** kesin küresel geometriyle 0,03° içinde örtüşür. Program iki argümanlı arktanjantı kullanır; bu, ufkun ötesinde negatif değerler verir ve makalede değinilen periyodiklik sorununu ortadan kaldırır. Orta noktaya doğru negatif elevasyon *yolun tek atlamanın geometrik menzilinin ötesinde* olduğu anlamına gelir.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Elevasyonu e olan bir ışının H yüksekliğine ulaştığı yer mesafesi (yukarıdaki formülün geometrik tersi) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Doğrulama:** H = 89,5 km, e = 0° → **1062 km**. Makalenin örneğinde (JN44BB–IO53RT) çizim ufuk kesişimlerini istasyonlardan yaklaşık 870 km'ye koyar; bu da yaklaşık 2° yükseltilmiş bir loba (865 km) karşılık gelir.
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Kaynak:** makale, her istasyonun ufkunun E katmanıyla buluştuğu eğrilerin kesişimlerini bulur: merkezleri A ve B'de olan, açısal yarıçapı ρ = d_H/r iki dairenin kesişimleri [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 1 − |p0|² < 0 ise yol 2·d_H'den uzundur ve istasyonlar **ortak bir E katmanı bölgesi görmez**.
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A ve Hot B
 
-**Kaynak:** yansımalar **orta noktanın iki yanında yaklaşık 50–150 km**'deki iki bölgede ("hot spot'lar") yoğunlaşır. Bu, AMS Bulletin No. 203'teki anten sapma tablosunun temelidir; W8WN tarafından da benimsenmiştir (1500 ve 1800 km'lik yollar için 10° sapma); LZ2HV'nin MSHV programı aynı ölçütü kullanır.
+**Kaynak:** sporadik meteorların yansımaları orta noktanın iki yanındaki iki bölgede ("hot spot'lar") yoğunlaşır. J. Richardson (AMS), DJ5HG'nin aktardığı tabloda (*Die Geometrie von Meteorscatterverbindungen*, 2004), doğrudan yöne göre anten sapmasını verir: **1000 km'de 13°, 1250 km'de 11°, 1500 ve 2000 km'de 10°**. W8WN'nin de benimsediği AMS Bulletin No. 203, 1500 ve 1800 km'de 10° verir.
 
-**Seçim:** Hot A ve Hot B, orta nokta M'den s uzaklığında, yola dik noktalardır (s = 150 km, 30–400 km arası ayarlanabilir); A, istasyonunuzdan DX'e bakarken solda, B sağdadır [21]. İstasyondan görülen sapma yaklaşık olarak [22]:
+**Seçim:** Hot A ve Hot B, orta nokta M'den s uzaklığında, yola dik noktalardır. *auto (AMS)* işaretliyken (varsayılan) s, Richardson tablosundaki sapmadan doğrusal enterpolasyonla elde edilir (1000 km'nin altında 13°, 2000 km'nin üstünde 10°): s = (D/2)·tan(sapma). İşaretli değilse s elle girilir, 30–400 km (MSHV 150 km kullanır); A, istasyonunuzdan DX'e bakarken solda, B sağdadır [21]. İstasyondan görülen sapma yaklaşık olarak [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Doğrulama:** JN70CN–IN78UO, D = 1710 km: s = 100 km ile 6,7°, **s = 150 km ile 10,0°** (MSHV ve AMS/W8WN ile aynı), s = 200 km ile 13,2°.
+**Doğrulama:** AMS tablosuyla 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km; bu, daha önce ve MSHV'de kullanılan 150 km ile aynıdır; kısa yollarda tablo hot spot'ları orta noktaya yaklaştırır.
 
 ## Underdense yol kaybı
 
-**Kaynak:** underdense izler için McKinley denklemi (β = 0, sin α = 1), anten kazançları hariç; q = doğrusal elektron yoğunluğu, r_e = klasik elektron yarıçapı = 2,818·10⁻¹⁵ m, R1, R2 ize olan mesafeler, φ saçılma açısının yarısı [36]:
+**Kaynak:** underdense izler için McKinley denklemi ve ITU-R P.843 Tavsiyesi (sin α = 1), anten kazançları hariç; q = doğrusal elektron yoğunluğu, r_e = klasik elektron yarıçapı = 2,818·10⁻¹⁵ m, R1, R2 ize olan mesafeler, φ saçılma açısının yarısı, β iz ile yol düzlemi arasındaki açı, a₁ başlangıç yarıçapı çarpanı, r₀ m ve h km cinsinden (P.843, denk. 4 ve 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Doğrulama:** 144 MHz'de q = 10¹⁴ elektron/m ile: 600 ile 2200 km arasında **181–192 dB**; makalenin 144 MHz referanslarıyla uyumlu: **en az 182 dB** (GM8JBJ, Kaiser & Closs 1952'den) ve **ortalama 200 dB** (OH5IY).
+**Seçim:** bağlantı bütçesi ve kayıp tablosu β = 90° kullanır (iz yol düzlemini keser, en elverişsiz durum: temkinli değer) ve bütçe en iyi durumu, β = 0'ı da gösterir. r₀, frekans için ortalama yankı yüksekliğinde alınır, h = 124 − 17 log f (P.843, denk. 15): 50 MHz için 95 km'de 0,76 m, 144 MHz için 87 km'de 0,40 m, 432 MHz için 79 km'de 0,21 m. 1000 km'de a₁, 50 MHz'de 0,2 dB, 144 MHz'de 0,6 dB ve 432 MHz'de 1,4 dB'dir (600 km'de 2,9 dB); DJ5HG'nin sabit 102 km'sinde 432 MHz'de yaklaşık 70 dB olurdu, yani hiç yankı olmazdı.
+
+**Doğrulama:** 144 MHz'de q = 10¹⁴ elektron/m, 89,5 km'de izler ve β = 0 ile: 600 ile 2100 km arasında **182–192 dB** (1000 km'de 185 dB); bu, GM8JBJ'nin aktardığı gibi John Worsnop **G4BAO**'nun doktora tezinde hesapladığı **172–190 dB** aralığının içindedir. β = 90° ile kayıp 600 km'de 10 dB, 1000 km'de 13 dB ve 2100 km'de 16 dB artar; OH5IY'nin **ortalama 200 dB** değeri iki durumun arasındadır. GM8JBJ'nin tablosundaki 182 dB bir doğrulama değildir: tablo frekans vermez, bacak başına 86,4 dB'si 1 MHz'de 500 km'lik serbest uzay kaybıdır (20 log f terimi eksiktir: 144 MHz'de 129,6 dB) ve kalemlerinin toplamı 182 değil 163,8 dB'dir; sayfada ne "en az" ne de "144 MHz" yazar.
 
 ## Bağlantı bütçesi
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Kazançlar dBi olarak girilir ve dBd olarak kullanılır (dBi − 2,15). Rapor ayrıca **OH5IY'nin ortalama yol kaybıyla** (144 MHz'de 200 dB, λ³ ile seçilen banda ölçeklenmiş) payı da verir. Makaledeki referans: yaklaşık **70 dBm EIRP** gerekir (−130 dBm + 200 dB, örn. 14 dBi'ye yaklaşık 400 W).
+[37–38]. Kazançlar dBi olarak girilir ve kullanılır: McKinley'nin kaybı izotropik antenlere göredir, bu nedenle 2,15 dB'lik dipol düzeltmesi çıkarılmaz (EIRP = güç + kazanç). Rapor ayrıca **OH5IY'nin ortalama yol kaybıyla** (144 MHz'de 200 dB, λ³ ile seçilen banda ölçeklenmiş) payı da verir. Makaledeki referans: yaklaşık **70 dBm EIRP** gerekir (−130 dBm + 200 dB, örn. 14 dBi'ye yaklaşık 400 W).
 
 ## Anten kazancı ve lobu
 
 **Kazanç – kaynak:** Günter Hoch **DL6WU**'nun uzun Yagi'ler için boom uzunluğu L'ye bağlı eğrisi, W8IO'nun aktarımıyla (yaklaşık 2 λ'dan itibaren geçerli) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **L.B. Cebik W4RNL'nin 432 MHz'deki NEC modelleriyle doğrulama** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Fark hiçbir zaman **0,1 dB**'yi aşmaz: kazanç tasarımdan çok boom uzunluğu
 
 **Lob – kaynak:** Kraus kuralı, dairesel lobla θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Doğrulama:** W4RNL'nin DL6WU Yagi'lerine ait NEC modelleri, Kraus'a göre **%5–10 daha dar bir yatay lob** verir: 12, 19 ve 26 eleman için 33,8° / 26,4° / 22,6°, karşılığında 37,3° / 28,0° / 23,9°. Basit formüller öndeki yan lobları hesaba katmaz (W4RNL, *Long-Boom Yagi Rules of Thumb*). Uzun boom'larda dikey lob yataydan biraz daha geniştir (14 λ: 18,4° / 18,8°).
 
 **Seçim** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Örnek: 432 MHz'de 14 λ'lık Yagi → 20,3 dBi, yatayda 18,1° ve dikeyde 19,5° lob; W4RNL'nin modelleri 20,4 dBi ve 18,4° / 18,8° verir. Bunlar birkaç DL6WU anteninden türetilmiş yaklaşık kurallardır.

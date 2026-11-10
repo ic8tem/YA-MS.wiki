@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · **Nederlands** · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · **Nederlands** · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # Bronnen
 
@@ -12,7 +12,7 @@ Het tabblad **Bronnen** somt elk werk op waarop YA-MS is gebouwd, gegroepeerd zo
 
 | Bron | Gebruikt voor |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel in het Italiaans, versie 7) | Sporen in de E-laag op ongeveer 90 km (SKiYMET-radar), aardstraal 6372,7955 km, elevatieformule, Hot A / Hot B, side-scatter 10–30°, trajectdemping 182–200 dB, minimaal signaal −130 dBm, IARU-pingduur, sporadisch maximum om 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel in het Italiaans, versie 7) | Sporen in de E-laag op ongeveer 90 km (SKiYMET-radar), aardstraal 6372,7955 km, elevatieformule, Hot A / Hot B, side-scatter 10–30°, trajectdemping, minimaal signaal −130 dBm, IARU-pingduur, sporadisch maximum om 06 UTC |
 
 ## BEREKENING EN THEORIE VAN DE EFFICIËNTIE
 
@@ -22,7 +22,7 @@ Het tabblad **Bronnen** somt elk werk op waarop YA-MS is gebouwd, gegroepeerd zo
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61, qsl.net/dl5mcg | Efficiëntie op vier vaste richtingen (vergelijking) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, mei 2025 | λ³- en λ²-regels, middelpunt, beste richting (az. radiant ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | Spiegelende reflectie, vergelijking voor onderdichte sporen |
-| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (naar Kaiser & Closs 1952) | Minimale trajectdemping van 182 dB |
+| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (naar Kaiser & Closs 1952) | Trajectdemping van 172–190 dB berekend door John Worsnop **G4BAO** (proefschrift), ongeveer 6 dB minder voor sporen in lijn met het traject; de eigen tabel van 182 dB op de pagina wordt niet gebruikt (zie [Geometrie en demping](Geometry-and-Path-Loss-nl)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (afwijkingstabel uit AMS Bulletin 203) | Optimale elevatie en afwijking, hotspots op 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (vergelijking; in de handleiding) |
 | Klaus von der Heide **DJ5HG** – QTFGUI en de handleiding "QTFGUI Help" (2007) | Wet van cone scattering; testgeval Hamburg – Barcelona met de Quadrantiden, gebruikt om het model te verifiëren |
@@ -38,7 +38,6 @@ Het tabblad **Bronnen** somt elk werk op waarop YA-MS is gebouwd, gegroepeerd zo
 | Bron | Gebruikt voor |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (en 2027), www.imo.net, tabellen 5, 6 en 7 | Radianten, λ max, v, r, ZHR, Antihelion-bron, data en tijden van de maxima |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | Maximale radio-uurtellingen |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | Zwermgegevens |
 
 ## LIVE RADARGEGEVENS

@@ -1,4 +1,4 @@
-[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-br) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · **বাংলা** · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [ไทย](Radar-Flux-th) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-tw)
+[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-BR) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · **বাংলা** · [ไทย](Radar-Flux-th) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-TW)
 
 # রাডার ফ্লাক্স
 
@@ -35,8 +35,8 @@ Collm চার্টের (720 × 720 পিক্সেল, বিশুদ�
 2. সর্বোচ্চ দাগ ও শূন্যের **লেবেল পড়ে**, প্রতিটি অক্ষরকে চার্টের ডট-ম্যাট্রিক্স ফন্টের সাথে মিলিয়ে;
 3. প্রতিটি ঘণ্টা i-এর জন্য (0–47, গতকাল ও আজ) কেন্দ্রীয় কলাম এবং ওপর থেকে প্রথম সায়ান পিক্সেল y নেয়:
 
-```
-x_i = 101 + (i + 0.5)·(676 − 101)/48        N = (y0 − y)·N_top / (y0 − y_top)   meteors/hour
+```math
+x_i = 101 + (i+0{.}5)\,\frac{676-101}{48},\qquad N = (y_0-y)\,\frac{N_{top}}{y_0-y_{top}}
 ```
 
 y_top ও y0 হলো সর্বোচ্চ দাগ ও শূন্যের সারি, N_top সর্বোচ্চ লেবেলে পড়া মান (×1000)। রেজোলিউশন: প্রতি পিক্সেলে প্রায় 7–8 উল্কা/ঘণ্টা। *প্রোগ্রামের নির্বাচন (ম্যানুয়ালের সমীকরণ 42)।*
@@ -47,8 +47,8 @@ y_top ও y0 হলো সর্বোচ্চ দাগ ও শূন্যে
 
 উচ্চতার হিস্টোগ্রাম থেকে (km k-তে n_k উল্কা, গড় উচ্চতা h_k):
 
-```
-h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sqrt( Σ n_k·(h_k − mean)² / Σ n_k )
+```math
+\hat{h} = h_{k^*},\ k^* = \arg\max_k n_k,\qquad \bar{h} = \frac{\sum_k n_k h_k}{\sum_k n_k},\qquad s = \sqrt{\frac{\sum_k n_k (h_k-\bar{h})^2}{\sum_k n_k}}
 ```
 
 *ম্যানুয়ালের সমীকরণ 43।* **রাডার থেকে** টিক দেওয়া থাকলে (নিয়ন্ত্রণের সারি 2) **মোড** সব হিসাবের উল্কা-রেখার উচ্চতা হয়ে যায়। যাচাই: 5/11/2026-এর চার্ট – মোড 89.5 km, গড় 88.6 km, আদর্শ বিচ্যুতি 6.8 km, যা Cerrotta–Sartori প্রবন্ধের ~90 km (SKiYMET গড়) নিশ্চিত করে।
@@ -57,11 +57,11 @@ h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sq
 
 ## আপনার ব্যান্ডে অনুমান
 
-```
-meteors/hour at f = Collm(36.2 MHz) · (36.2 / f)^k          ping duration · (36.2 / f)²          k = 3
+```math
+N(f) = N_{Collm}(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k},\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}
 ```
 
-**SM6FHZ**-এর পরীক্ষামূলক নিয়ম (VUSHF 2025): প্রতিফলনের সংখ্যা ও তীব্রতা λ³ অনুপাতে, স্থায়িত্ব λ² অনুপাতে বদলায়; λ³ নির্ভরতা McKinley-র আন্ডারডেন্স সমীকরণের মতোই। IARU Region 1-এর সর্বোচ্চ পিং-স্থায়িত্বও দেখানো হয় (50 MHz-এ 1000 ms, 70 MHz-এ 500 ms, 144 MHz-এ 100 ms, 432 MHz-এ 13 ms)। মানগুলো নির্দেশক, ব্যান্ডের অভিজ্ঞতার সাথে তুলনার জন্য। স্টেশন গুণক K ও RMOB-এর সাথে তুলনা আছে [পরীক্ষামূলক পূর্বাভাস](Experimental-Forecasts-bn)-এ।
+**SM6FHZ**-এর পরীক্ষামূলক নিয়ম (VUSHF 2025): প্রতিফলনের সংখ্যা ও তীব্রতা λ³ অনুপাতে, স্থায়িত্ব λ² অনুপাতে বদলায় (McKinley-তে λ³ হলো একটি উল্কা-রেখার শক্তি; উল্কা-রেখার সংখ্যা মোটামুটি λ^1.5 অনুপাতে বদলায়, এবং সম্মুখ বিক্ষেপণে স্থায়িত্ব sec²φ-এর সাথেও বাড়ে: দেখুন [পরীক্ষামূলক পূর্বাভাস](Experimental-Forecasts-bn))। IARU Region 1-এর সর্বোচ্চ পিং-স্থায়িত্বও দেখানো হয় (50 MHz-এ 1000 ms, 70 MHz-এ 500 ms, 144 MHz-এ 100 ms, 432 MHz-এ 13 ms)। মানগুলো নির্দেশক, ব্যান্ডের অভিজ্ঞতার সাথে তুলনার জন্য। স্টেশন গুণক K ও RMOB-এর সাথে তুলনা আছে [পরীক্ষামূলক পূর্বাভাস](Experimental-Forecasts-bn)-এ।
 
 ## অফলাইন
 

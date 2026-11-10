@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · **עברית** · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · **עברית** · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # מקורות
 
@@ -12,7 +12,7 @@
 
 | מקור | שימש עבור |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, ‏Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (מאמר באיטלקית, גרסה 7) | שובלים בשכבת E בגובה כ-90 km (מכ״ם SKiYMET), רדיוס כדור הארץ 6372.7955 km, נוסחת ההגבהה, Hot A / Hot B, פיזור צדי 10–30°, הנחתת נתיב 182–200 dB, אות מינימלי ‎−130 dBm, משכי פינג לפי IARU, שיא הספורדיים ב-06 UTC |
+| Costantino Cerrotta **IC8TEM**, ‏Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (מאמר באיטלקית, גרסה 7) | שובלים בשכבת E בגובה כ-90 km (מכ״ם SKiYMET), רדיוס כדור הארץ 6372.7955 km, נוסחת ההגבהה, Hot A / Hot B, פיזור צדי 10–30°, הנחתת נתיב, אות מינימלי ‎−130 dBm, משכי פינג לפי IARU, שיא הספורדיים ב-06 UTC |
 
 ## יעילות: חישוב ותאוריה
 
@@ -22,7 +22,7 @@
 | Wilhelm Rauh **DL5MCG** – MCG_MS, ‏MS Efficiency Calculator v1.61, ‏qsl.net/dl5mcg | יעילות על ארבעה כיוונים קבועים (השוואה) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, מאי 2025 | כללי λ³ ו-λ², נקודת אמצע, הכיוון הטוב ביותר (אזימוט הרדיאנט ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | החזרה ספקולרית, משוואת השובל התת-צפוף |
-| John **GM8JBJ** – Meteor scatter path loss, ‏hamradio.engineering (לפי Kaiser & Closs 1952) | הנחתת נתיב מינימלית 182 dB |
+| John **GM8JBJ** – Meteor scatter path loss, ‏hamradio.engineering (לפי Kaiser & Closs 1952) | הנחתת נתיב 172–190 dB שחישב John Worsnop **G4BAO** (עבודת דוקטורט), כ-6 dB פחות לשובלים בקו הנתיב; הטבלה של העמוד עצמו (182 dB) אינה בשימוש (ראו [גאומטריה והנחתה](Geometry-and-Path-Loss-he)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (טבלת ההיסט של AMS Bulletin 203) | הגבהה והיסט מיטביים, נקודות חמות 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (השוואה; במדריך) |
 | Klaus von der Heide **DJ5HG** – QTFGUI והמדריך "QTFGUI Help" ‏(2007) | חוק הפיזור החרוטי; מקרה הבדיקה המבורג – ברצלונה בקוודרנטידים, ששימש לאימות המודל |
@@ -38,7 +38,6 @@
 | מקור | שימש עבור |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (ו-2027), ‏www.imo.net, טבלאות 5, 6 ו-7 | רדיאנטים, λ max, ‏v, ‏r, ‏ZHR, מקור אנטי-הליון (Antihelion Source), תאריכי ושעות שיא |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | קצבים שעתיים מרביים ברדיו |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | נתוני מטרים |
 
 ## נתוני מכ״ם בזמן אמת

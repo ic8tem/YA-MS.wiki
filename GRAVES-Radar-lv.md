@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · **Latviešu** · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · **Latviešu** · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES radars
 
@@ -16,7 +16,7 @@ Cilne aplūko **GRAVES → tu** kā atsevišķu meteor scatter trasi: ar tām pa
 
 | Vadīkla | Ko tā dara |
 |---|---|
-| **Tagad** | Atgriež debess velves laiku reālajā laikā (cilne seko slīdnim *Debess velves laiks*). |
+| **Tagad** | Atgriež aprēķinu reālajā laikā: šodienas datums un stundu slīdnis uz nulles (cilne seko *Aprēķina datums* un *Stundas*). |
 | **Iestatīt GRAVES kā DX** | Korespondents kļūst par GRAVES (JN27SI, augstums 200 m), un galvenā trase tiek pārrēķināta: visas pārējās cilnes tad rāda GRAVES trasi. |
 | **Kūļa secība** | *0,8 s solī · cikls 4,8 s (PE1ITR 2021)* (noklusējumā) vai *3,2 s solī · cikls 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Secība ir piesaistīta **UTC** (PE1ITR): tagad apgaismotais solis tiek aprēķi
 
 Sliedi dzird tikai tad, ja kūlis to apgaismo, kamēr tā pastāv:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s ir tipisks zema blīvuma sliedes ilgums 143 MHz – fiksēta vērtība, *programmas izvēle* (SM6FHZ λ² likums pārrēķina ilgumus starp joslām, bet nedod sākuma vērtību).
 
 ### Gaidāmās atbalsis (eksperimentāli)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 [Eksperimentālo prognožu](Experimental-Forecasts-lv) prognoze (kurā jau ir stacijas koeficients K) tiek pārrēķināta no tās frekvences f_fc uz 143,050 MHz ar SM6FHZ likumu (tas pats kāpinātājs k), koriģēta ar abu trašu plūsmu indeksu attiecību (konstante 10 attēlo sporādisko fonu, tāpat kā prognozē) un reizināta ar uztveršanas koeficientu. Tikai orientējoši: salīdzini ar RMOB novērotājiem.

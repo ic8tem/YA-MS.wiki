@@ -1,4 +1,4 @@
-[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-br) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · **العربية** · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [ไทย](Credits-and-Thanks-th) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-tw)
+[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-BR) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · **العربية** · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [ไทย](Credits-and-Thanks-th) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-TW)
 
 # الإسهامات والشكر
 
@@ -24,10 +24,9 @@
 | **VK5DJ** John Drew | Yagi Calculator |
 | **W8WN** Shelby | زاوية الارتفاع المثلى وإزاحات الهوائي (جدول AMS Bulletin 203) |
 | **LZ2HV** | MSHV: مرجع Hot A / Hot B |
-| **GM8JBJ** John | توهين مسار التشتت النيزكي (الحد الأدنى 182 dB) |
+| **GM8JBJ** John | توهين مسار التشتت النيزكي؛ ينقل قيم 172–190 dB التي حسبها **G4BAO** John Worsnop |
 | **PE1ITR** Rob Hardenberg | رادار GRAVES: القطاعات والخطوات وتوقيت الحزمة (DUBUS 4/2007، تحديث 2021) |
 | **DL1DBC** | Swan Meteor Skyview، مرجع رسومات القبة السماوية |
-| **G0ISW** Philip | المعدلات الساعية الراديوية القصوى |
 | **IZ5TEK** Rossano | بيانات الزخات (scattertek) |
 | G3WZT، DH8BQA، WB2FKO، IU6GIR | مراجع أخرى من المقال |
 

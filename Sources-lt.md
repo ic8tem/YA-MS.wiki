@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · **Lietuvių** · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · **Lietuvių** · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # Šaltiniai
 
@@ -12,7 +12,7 @@ Kortelėje **Šaltiniai** išvardyti visi darbai, kuriais remiasi YA-MS, sugrupu
 
 | Šaltinis | Kam naudojamas |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (straipsnis italų kalba, 7 versija) | Pėdsakai E sluoksnyje apie 90 km aukštyje (SKiYMET radaras), Žemės spindulys 6372,7955 km, elevacijos formulė, Hot A / Hot B, šoninė sklaida 10–30°, slopinimas 182–200 dB, minimalus signalas −130 dBm, IARU atspindžių trukmės, sporadinių maksimumas 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (straipsnis italų kalba, 7 versija) | Pėdsakai E sluoksnyje apie 90 km aukštyje (SKiYMET radaras), Žemės spindulys 6372,7955 km, elevacijos formulė, Hot A / Hot B, šoninė sklaida 10–30°, slopinimas, minimalus signalas −130 dBm, IARU atspindžių trukmės, sporadinių maksimumas 06 UTC |
 
 ## EFEKTYVUMAS: SKAIČIAVIMAS IR TEORIJA
 
@@ -22,7 +22,7 @@ Kortelėje **Šaltiniai** išvardyti visi darbai, kuriais remiasi YA-MS, sugrupu
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61, qsl.net/dl5mcg | Efektyvumas keturioms fiksuotoms kryptims (palyginimas) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45-asis Nordic VUSHF, 2025 m. gegužė | λ³ ir λ² taisyklės, vidurio taškas, geriausia kryptis (radianto az ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | Veidrodinis atspindys, retojo pėdsako lygtis |
-| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (pagal Kaiser & Closs 1952) | 182 dB mažiausias slopinimas |
+| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (pagal Kaiser & Closs 1952) | 172–190 dB slopinimas, apskaičiuotas John Worsnop **G4BAO** (daktaro disertacija), apie 6 dB mažesnis pėdsakams išilgai trasos; paties puslapio 182 dB lentelė nenaudojama (žr. [Geometrija ir slopinimas](Geometry-and-Path-Loss-lt)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (AMS Bulletin 203 nuokrypių lentelė) | Optimali elevacija ir nuokrypis, hot spot 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (palyginimas; vadove) |
 | Klaus von der Heide **DJ5HG** – QTFGUI ir vadovas „QTFGUI Help“ (2007) | Kūginės sklaidos dėsnis; Hamburgo – Barselonos Kvadrantidų bandomasis atvejis modeliui patikrinti |
@@ -38,7 +38,6 @@ Kortelėje **Šaltiniai** išvardyti visi darbai, kuriais remiasi YA-MS, sugrupu
 | Šaltinis | Kam naudojamas |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (ir 2027), www.imo.net, 5, 6 ir 7 lentelės | Radiantai, λ max, v, r, ZHR, Antihelio šaltinis, maksimumų datos ir laikai |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | Didžiausi radijo valandiniai dažniai |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | Srautų duomenys |
 
 ## RADARŲ DUOMENYS REALIUOJU LAIKU

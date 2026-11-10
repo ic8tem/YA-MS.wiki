@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · **Íslenska** · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · **Íslenska** · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES-ratsjá
 
@@ -16,7 +16,7 @@ Flipinn meðhöndlar **GRAVES → þú** sem sérstaka meteor scatter-leið: me�
 
 | Stýring | Hvað hún gerir |
 |---|---|
-| **Núna** | Færir tíma himinhvelfingarinnar aftur í rauntíma (flipinn fylgir sleðanum *Tími himinhvelfingar*). |
+| **Núna** | Færir útreikninginn aftur í rauntíma: dagsetningin í dag og klukkustundasleðinn á núlli (flipinn fylgir *Dagsetning útreiknings* og *Klukkustundir*). |
 | **Setja GRAVES sem DX** | Mótstöðin verður GRAVES (JN27SI, hæð 200 m) og aðalleiðin er endurreiknuð: allir aðrir flipar sýna þá GRAVES-leiðina. |
 | **Röð geislans** | *0,8 s á skref · lota 4,8 s (PE1ITR 2021)* (sjálfgefið) eða *3,2 s á skref · lota 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Röðin er bundin **UTC** (PE1ITR): skrefið sem lýst er núna er reiknað út 
 
 Slóð heyrist aðeins ef geislinn lýsir hana upp á meðan hún varir:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s er dæmigerð lengd undirþéttrar slóðar á 143 MHz – fast gildi, *val forritsins* (λ²-regla SM6FHZ kvarðar lengdir milli tíðnisviða en gefur ekkert upphafsgildi).
 
 ### Væntanleg bergmál (tilraun)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 Spáin úr [Tilraunaspám](Experimental-Forecasts-is) (sem inniheldur þegar stöðvarstuðulinn K) er kvörðuð frá tíðni sinni f_fc að 143,050 MHz með reglu SM6FHZ (sami veldisvísir k), leiðrétt með hlutfalli drífustuðla leiðanna tveggja (fastinn 10 táknar stopula bakgrunninn, eins og í spánni) og margfölduð með greiningarstuðlinum. Aðeins til viðmiðunar: berðu saman við RMOB-athugendur.

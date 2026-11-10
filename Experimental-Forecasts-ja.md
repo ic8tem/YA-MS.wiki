@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · **日本語** · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · **日本語** · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # 実験的予報
 
@@ -27,17 +27,16 @@
 
 ## レーダーからアマチュアバンドへ
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**出典:** SM6FHZ、*"432 MHz Meteorscatter, Challenges and Techniques"*、45th Nordic VUSHF、2025 年 5 月 – 反射の数と強度は **λ³** に、継続時間は **λ²** に比例します (432 MHz は 144 MHz より 14–15 dB 低く、継続時間は 1/9)。**検証:** λ³ への依存は McKinley のアンダーデンスの式と同じです。k = 3 では、Collm での 1000 流星/時は **144 MHz で約 16 反射/時** になります。143.050 MHz で GRAVES を受信する RMOB 観測者は通常 **20–140 エコー/時** を数えます (RMOB 会報、2018 年 6 月): 桁は整合しており、差は局係数 K によるものです。(マニュアル式 44–45。)
+**出典:** SM6FHZ、*"432 MHz Meteorscatter, Challenges and Techniques"*、45th Nordic VUSHF、2025 年 5 月 – 反射の数と強度は **λ³** に、継続時間は **λ²** に比例します (432 MHz は 144 MHz より 14–15 dB 低く、継続時間は 1/9)。**検証:** McKinley の式で λ³ は 1 本のアンダーデンス流星痕の電力であり、流星痕の数ではありません。質量指数 2 では、一定のしきい値を超える流星痕の数はおよそ λ^1.5 に比例します (IZ5TEK; OH5IY)。プログラムは SM6FHZ の経験則である k = 3 を保ち、そのことを明記します。自局に合った k は RMOB との比較から得られます。前方散乱では継続時間も sec²φ とともに増えます (McKinley; OH5IY): Collm は後方散乱 (φ = 0) で測定しているため、予報はパスの中間点での sec²φ を掛けます (60° で ×4、70° で ×8.5、80° で ×33)。k = 3 では、Collm での 1000 流星/時は **144 MHz で約 16 反射/時** になります。143.050 MHz で GRAVES を受信する RMOB 観測者は通常 **20–140 エコー/時** を数えます (RMOB 会報、2018 年 6 月): 桁は整合しており、差は局係数 K によるものです。(マニュアル式 44–45。)
 
 ## 今後 24 時間
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **持続性:** 前日 (なければ 2 日前) の同じ時刻の換算値を、**パスの流星群指数** I (Σ ZHR × 効率、[効率の計算](Efficiency-Calculation-ja#モデル) を参照) の変化で補正します。定数 10 は散在流星のバックグラウンドを表し、指数が小さいときの補正を抑えます。*プログラム独自の選択 (マニュアル式 47)。*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **指数の当てはめ。** K = 1 として、共通時間 (3 時間以上) の RMOB/Collm 比の中央値から:
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *プログラム独自の選択 (マニュアル式 46)。* ダイアログに共通の時間数、比の中央値、k が表示されます。**はい** で k を適用し (K = 1 に設定)、**いいえ** で k = 3 のまま – その場合は同じダイアログで提案される値に K を手で合わせてください。

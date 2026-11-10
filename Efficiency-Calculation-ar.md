@@ -1,4 +1,4 @@
-[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-br) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · **العربية** · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [ไทย](Efficiency-Calculation-th) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-tw)
+[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-BR) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · **العربية** · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [ไทย](Efficiency-Calculation-th) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-TW)
 
 # حساب الكفاءة
 
@@ -49,46 +49,56 @@
 
 **1. الانعكاس المرآوي.** لا يرسل الأثر الإشارة من A إلى B إلا إذا كان مماساً لمجسم ناقصي (ellipsoid) بؤرتاه A وB (McKinley 1961). آثار الزخة الواحدة موازية لاتجاه نقطة الإشعاع ŝ (المقال؛ McKinley). لكل نقطة P من الطبقة E، مع متجهات الوحدة نحو المحطتين:
 
-```
-ê_A = (A − P)/|A − P|     ê_B = (B − P)/|B − P|     n̂ = (ê_A + ê_B)/|ê_A + ê_B|     specular condition: ŝ·n̂ = 0
-```
-
-القانون نفسه هو أساس QTFGUI لـ DJ5HG (التشتت المخروطي). يُقبل الشرط بتفاوت غاوسي σ = 0.05 rad (نحو 3°) – *اختيار خاص بالبرنامج*:
-
-```
-S_P = exp( −(ŝ·n̂)² / (2σ²) )
+```math
+\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
 ```
 
-**2. وزن كل نقطة.** قدرة الأثر منخفض الكثافة (McKinley)، φ = نصف زاوية التشتت (محدودة بـ 85°، *اختيار*):
+القانون نفسه هو أساس QTFGUI لـ DJ5HG ونصّه *"Die Geometrie von Meteorscatterverbindungen"* (2004): يشتّت الأثر على مخروط محوره الأثر نفسه، ولا يسمعه إلا مستقبِل يقع على المخروط. في الأثر المثالي يكون جدار المخروط رقيقاً جداً (مشعّ بطول آلاف الأطوال الموجية)؛ يقبل البرنامج الشرط بتفاوت غاوسي σ = 0.05 rad (نحو 3°)، يمثّل ما لا يراه المخروط المثالي: تشتّت نقاط إشعاع الزخات (0.3–1.4° وفق قياسات GMN)، والآثار التي تثنيها الرياح، وطولها المحدود – *اختيار خاص بالبرنامج*:
 
+```math
+S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 ```
-φ = ½·arccos(ê_A·ê_B)        w_P = 1 / [ R1·R2·(R1 + R2)·cos²φ ]
+
+**2. وزن كل نقطة.** قدرة الأثر منخفض الكثافة (McKinley؛ ITU-R P.843، المعادلة 3)، φ = نصف زاوية التشتت (محدودة بـ 85°، *اختيار*)، β = الزاوية بين الأثر ومستوى الانتشار A-P-B، p̂ = متجه الوحدة العمودي على ذلك المستوى:
+
+```math
+\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
 ```
+
+**خيار "الزاوية β بين الأثر والمسار (McKinley الكامل)"** (مفعّل افتراضياً، الإعداد الحذر). عند تفعيله: الآثار التي تعبر مستوى الانتشار أضعف بـ 10–15 dB من تلك الواقعة فيه، فلا يُبالَغ في تقدير أي أثر. عند تعطيله: يوزن كل أثر كأنه يقع في المستوى (β = 0، الوزن مع cos²φ)، كما حتى الإصدار 1.6. *التحقق:* على مسار طوله 1000 km، ومن دون β، يكون أفضل سمت لنقطة الإشعاع على بعد 15°–90° من المسار بحسب ارتفاع نقطة الإشعاع (30° عندما تكون نقطة الإشعاع على ارتفاع 30°، وعمودياً على المسار عندما تكون على 60°)، وتبلغ قيمة نقطة الإشعاع العمودية على المسار 67 % عند ارتفاع 30°؛ ومع β تكون أفضل نقطة إشعاع دائماً على امتداد المسار وتنخفض العمودية إلى 15 %. مع β تضيع قاعدة أفضل اتجاه لـ SM6FHZ / DH9GCD؛ تبقى β خياراً، مفعّلاً افتراضياً لأنه يعطي القيم الأكثر حذراً، وتعطيله يعيد القاعدة.
 
 عدد الشهب التي تصل إلى نقطة ما يتناسب مع جيب زاوية ارتفاع نقطة الإشعاع عندها (ŝ·û_P)، وهو التصحيح نفسه الذي يستخدمه IMO لـ ZHR.
 
+**خيار "آثار أطول مع نقطة إشعاع منخفضة (DJ5HG)"** (مربع اختيار فوق المخطط، معطّل افتراضياً، مع تلميح): يلاحظ DJ5HG أنه مع نقطة إشعاع منخفضة يسقط عدد أقل من الشهب لكل km²، لكن الآثار تكون أطول (حتى 100 km مفيدة) وتحقق قانون الانعكاس أكثر. عند تفعيل الخيار يصبح الوزن min(sin El, 15/100): سُمك الطبقة المفيد، 15 km، مقسوماً على جيب زاوية الارتفاع يعطي طول الأثر، بحد أقصى 100 km. فوق نحو 9° يلغي التأثيران أحدهما الآخر. عند تعطيله يبقى الحساب حذراً.
+
+**إعداد الحساب** (في الصف نفسه، أزرار اختيار): **حذر** (الافتراضي، القيم الأكثر حذراً: ارتفاع الآثار من الرادار، آثار عادية، β مفعّلة)، **مثل DJ5HG** (102 km، آثار أطول، β) و**مخصّص**، الذي يُختار تلقائياً عندما تغيّر يدوياً الارتفاع أو مربع *من الرادار* أو خيار الآثار الأطول أو β.
+
 **3. المجموع والنسبة المئوية.** نقاط كل 15 km عند ارتفاع الآثار، فقط حيث تراها المحطتان كلتاهما فوق زاوية ارتفاع الفص (*اختيار*). القيمة 100 % هي أنسب موضع لنقطة الإشعاع لذلك المسار:
 
-```
-F(ŝ) = Σ_P w_P · S_P · max(0, ŝ·û_P)          η(ŝ) = 100 · F(ŝ) / max F   %
+```math
+F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
 ```
 
 تُحسب F مرة واحدة لكل مسار على شبكة من الاتجاهات (السمت كل 5°، وزاوية الارتفاع كل 2.5°) ثم تُستكمل بالاستيفاء.
 
+**الكفاءة بالـ dB (مرجع DJ5HG).** النسبة المئوية نسبية فقط إلى أفضل موضع لنقطة الإشعاع لذلك المسار. لمقارنة مسارات مختلفة يعطي البرنامج أيضاً الكفاءة بالـ dB بالنسبة إلى المرجع الثابت لـ DJ5HG: ‏0 dB هو الحد الأقصى لمسار شمال–جنوب طوله 1000 km يعبر خط الاستواء، مع نقطة الإشعاع على خط الاستواء السماوي في الاعتدال، محسوباً بالارتفاع نفسه والأوزان نفسها. ويذكر DJ5HG أن دقة قيمه أفضل من 6 dB.
+
 **4. الجانب والمؤشر.**
 
-```
-f_A = Σ_{P∈A} w_P·S_P·(ŝ·û_P) / Σ_P w_P·S_P·(ŝ·û_P)          I(t) = Σ_showers ZHR(t)·η(t) / 100
+```math
+f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
 ```
 
 الحرف في الجدول هو الجانب ذو الحصة الأكبر. *اختيارات خاصة بالبرنامج (المعادلتان 32–33 في الدليل).*
 
 ## المقارنة مع DH9GCD
 
-تحقق مستقل: صيغة أفضل اتجاه لـ **DH9GCD**، كما نقلها **DF5HC** (مؤتمر DARC، يناير 2018)، حيث El وAz زاوية ارتفاع نقطة الإشعاع وسمتها كما يُريان من محطتك، وP سمت المحطة المقابلة:
+المصادر الأولية لأفضل اتجاه هي Eshleman & Mlodnosky وMeeks & James ‏(Proc. IRE، 1957)، وHines ‏(1955) والتحقق التجريبي منه على يد Forsyth وHines وVogan ‏(1955): لا تفيد إلا نقاط الإشعاع الواقعة على نصف دائرة السماء العمودية على منصّف زاوية التشتت، ويزداد عدد الآثار مع sin El، وقرب نقطة المنتصف تقع الآثار المفيدة على بعد نحو H·tan El جانباً، في الجهة المقابلة لنقطة الإشعاع. ويضيف DJ5HG تحفّظاً: مع نقطة إشعاع **منخفضة** على امتداد المسار تماماً تعطي صيغة McKinley إشارات قوية (هامبورغ–نارفيك، الربعيات، نحو 19 UTC)، لذا فإن "نقطة إشعاع على خط المسار = صفر تقريباً" لا تصحّ إلا لنقطة إشعاع مرتفعة؛ ويبقى البرنامج حذراً ويعرض التنبيه *نقطة إشعاع منخفضة على امتداد المسار*.
 
-```
-E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · cos El · |sin(P − Az)|
+تحقق مستقل: صيغة أفضل اتجاه لـ **DH9GCD**، كما نقلها **DF5HC** (مؤتمر DARC، يناير 2018) – وليس لها مصدر أولي منشور – حيث El وAz زاوية ارتفاع نقطة الإشعاع وسمتها كما يُريان من محطتك، وP سمت المحطة المقابلة:
+
+```math
+E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
 ```
 
 تبلغ قيمتها القصوى عندما تكون نقطة الإشعاع على 45° ومتعامدة مع المسار. يعتبر DF5HC نقطة الإشعاع منخفضة جداً دون 20° و**مرتفعة جداً فوق 70°**: تُعلَّم هذه الساعات بـ ↑ في الجدول ويظهر تنبيه في [القبة السماوية](Sky-View-ar#التنبيهات). تتجاهل الصيغة المسافة والارتفاعات، لكنها مرجع جيد.
@@ -99,6 +109,7 @@ E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · c
 |---|---|
 | قاعدة SM6FHZ (VUSHF 2025): أفضل مسار متعامد مع سمت نقطة الإشعاع، التوجيه = سمت نقطة الإشعاع ±90°، التفاوت ±40–50° | يعيد النموذج إنتاجها؛ ومع نقطة إشعاع على امتداد المسار ومرتفعة في السماء تكون الكفاءة شبه معدومة |
 | QTFGUI لـ DJ5HG، هامبورغ JO53IM – برشلونة، الربعيات، 4 يناير (مثال من دليله) | QTFGUI: ‏07:00 توجيه 252°، −8 dB؛ 08:00 لا منطقة انعكاس؛ 09:00 توجيه 168°، −4 dB. ‏YA-MS (ارتفاع 102 km كما في QTFGUI): ‏07:00 ‏241°، −5.4 dB؛ 08:00 ‏0.6 % (−22 dB)؛ 09:00 ‏161°، −4.0 dB. ‏DH9GCD: ‏26 %، 2 %، 32 %. الطرق الثلاث كلها ترى الفجوة عند 08:00، ونقطة الإشعاع تكاد تكون في السمت الرأسي |
+| منحنيات DJ5HG ‏(*Die Geometrie…*، Bild 8–9: من هامبورغ وميونخ، الربعيات، 4 يناير؛ مقروءة من الرسم، نحو ±0.5 dB و±15 دقيقة) مقابل الاختبار الآلي `--prova-dj5hg` (قيمة واحدة لكل ساعة) | التوقيت: تقع الفجوة التي تكون فيها نقطة الإشعاع قرب السمت في الساعات نفسها (برشلونة 07:30–08:30 مقابل 07–09؛ صوفيا 06:36–07:48 مقابل 07–08؛ نارفيك 07–08:30 مقابل 07–09)؛ موسكو مغلقة 03–10 في الحالتين، ومفتوحة من هامبورغ حتى نحو 02:30 ومن ميونخ حتى نحو 00:30، كما يكتب DJ5HG. الاتجاهات: فرق 2–10°. المستويات والشكل عند 102 km (متوسط الفرق عن المنحنيات وقيمته RMS): دون β ودون آثار أطول −1.6 / 4.0 dB؛ آثار أطول +1.1 / 4.6 dB؛ β −5.4 / 6.2 dB لكن بأفضل شكل (3.0 dB بعد طرح المتوسط، مقابل 3.6): تظهر قيم الحد الأدنى العميقة مع نقطة إشعاع منخفضة (برشلونة −15.6 dB عند 17 مقابل −16 dB عند 19:36؛ صوفيا −18.5 dB عند 20 مقابل −14 dB). β مع آثار أطول (*مثل DJ5HG*) −2.2 / 4.7 dB؛ والإعداد الحذر (ارتفاع الرادار 89.5 km، β مفعّلة، دون آثار أطول) −6.9 / 7.6 dB، والشكل 3.3 dB. دون β لا يكاد YA-MS يُظهر الحد الأدنى عندما تكون نقطة الإشعاع منخفضة وشبه محاذية للمسار (−8.6 و−10.4 dB): هذا هو تحفّظ DJ5HG نفسه، ومن هنا التنبيه |
 | أخذ العينات كل 5 km بدلاً من 15 km | تتغير النسب المئوية بأقل من 0.3 نقطة |
 
-> المقياس الذي يستخدمه OH5IY وMCG_MS غير معروف بالتفصيل (أدلة MS-Soft غير متاحة): قارن النسب المئوية مع تلك البرامج قبل اعتبارها متكافئة. لا يأخذ النموذج في الحسبان إلا الآثار منخفضة الكثافة، مع هوائيات متناحية؛ الومضات عالية الكثافة وخلفية الشهب المتفرقة ليست ضمن الكفاءة (خلفية الشهب المتفرقة يمثّلها تدفق الرادار).
+> تعرّف وثائق MS-Soft 5.2 كفاءة OH5IY بأنها مؤشر نسبي للآثار منخفضة الكثافة فقط، بعاملين (ارتفاع نقطة الإشعاع، والأفضل نحو 45°، والزاوية مع المسار، والأفضل 90°) وحدّ أدنى رُفع يدوياً إلى 20 % للآثار عالية الكثافة؛ والصيغة غير منشورة. يحسبها MCG_MS لأربعة اتجاهات ثابتة، ومع محدِّد موقع المحطة المقابلة للمسار الحقيقي. لا يأخذ النموذج في الحسبان إلا الآثار منخفضة الكثافة، مع هوائيات متناحية؛ الومضات عالية الكثافة وخلفية الشهب المتفرقة ليست ضمن الكفاءة (خلفية الشهب المتفرقة يمثّلها تدفق الرادار).

@@ -1,4 +1,4 @@
-**English** · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+**English** · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Getting started
 
@@ -26,14 +26,15 @@ Above the tabs there are three rows of controls, valid for all tabs. The **Contr
 | **Trail height km** + **from radar** | Height of the meteor trails (default 90 km). With *from radar* ticked, the most frequent height (mode) measured by the Collm radar is used; see [Radar flux](Radar-Flux). |
 | **Lobe elevation °** | Lowest elevation of your antenna lobe (0° = horizon). Only points of the E layer that both stations see above this elevation are used. |
 | **Yagi antenna: boom m** | Boom length of your Yagi. The program shows the length in λ, the gain (DL6WU curve) and the −3 dB lobe, horizontal and vertical; see [Geometry and path loss](Geometry-and-Path-Loss#antenna-gain-and-lobe). Below 2 λ the estimate is rough. |
-| **Hot spot from midpoint km** | Distance of Hot A and Hot B from the midpoint, 30–400 km (default 150 km, as AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot from midpoint km** + **auto (AMS)** | Distance of Hot A and Hot B from the midpoint. With *auto (AMS)* ticked (default) it follows the antenna-offset table by J. Richardson (AMS) quoted by DJ5HG: 13° at 1000 km, 11° at 1250 km, 10° at 1500 and 2000 km (about 115, 121, 132 and 176 km from the midpoint). Untick it to enter 30–400 km by hand (MSHV uses 150 km). |
 
 **Row 3 – time**
 
 | Control | What it does |
 |---|---|
 | **Time** | UTC clock. |
-| **Sky dome time (±36 h)** | Moves the [Sky dome](Sky-View) and the [GRAVES radar](GRAVES-Radar) tab up to 36 hours back or forward, in 15-minute steps. |
+| **Calculation date (UTC)** | The day of the calculation for [Forecast calculation](Sky-View) and [GRAVES radar](GRAVES-Radar) (today by default), at the current time of day. |
+| **Hours (−12 to +36 h)** | Moves the moment of the calculation from 12 hours before to 36 hours after that time, in 15-minute steps. Next to it: *Calculation for: now* or *Calculation for: dd/mm hh:mm UTC*. |
 | **Real time** | Back to now. |
 | **Day for the 24 h table (UTC)** | The day shown in [Efficiency calculation](Efficiency-Calculation) and in the GRAVES timeline. |
 

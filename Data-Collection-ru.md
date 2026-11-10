@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · **Русский** · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · **Русский** · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # Сбор данных
 
@@ -6,18 +6,19 @@
 
 [![Сбор данных](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-1_4.png)
 
-## Три подключения к кластерам
+## Четыре источника
 
-Вкладка собирает **споты метеорного рассеяния** из трёх telnet-подключений, каждое на своей подвкладке:
+Вкладка собирает **споты метеорного рассеяния** из трёх telnet-подключений и из потока PSKReporter MQTT, каждый на своей подвкладке:
 
 | Подвкладка | По умолчанию | Примечания |
 |---|---|---|
 | **1. DX-кластер** | on0dxk.dyndns.org : 8000 | Кластер по вашему выбору. На ON0DXK диапазоны УКВ отфильтрованы: включите их командой `set/filter dxbm/pass 6` (затем 4, 2…). |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY, 7001 = FT8). Скиммеры редко декодируют режимы MS. |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | Кластер DM4X, передающий споты **PSKReporter**: сюда приходят декодирования MSK144 из WSJT-X и MSHV. |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | Споты PSKReporter в реальном времени через **MQTT** (сервис M0LTE): без входа, каждый спот уже содержит локаторы передающей и принимающей станции. Темы по умолчанию: MSK144 на 6 m, 4 m, 2 m, 1,25 m, 70 cm и FSK441 на 2 m (`pskr/filter/v2/band/mode/#`); кнопка *Темы по умолчанию* восстанавливает их. |
 | **Собранные споты MS** | – | Таблица принятых спотов, новые вверху. |
 
-Для каждого подключения есть хост, порт, команды, отправляемые после входа, *Переподключить*, *Подключаться при запуске*, консоль и строка для отправки команд. Вверху укажите **позывной для входа**. Полоса состояния показывает состояние трёх сессий (зелёная точка = подключено). Сессии остаются открытыми при смене языка или цветовой схемы.
+Для каждого подключения есть хост, порт, команды, отправляемые после входа, *Переподключить*, *Подключаться при запуске*, консоль и строка для отправки команд. Вверху укажите **позывной для входа**. У источника MQTT есть хост, порт, темы (по одной в строке или через `;`), *Переподключить* и *Подключаться при запуске* (по умолчанию выключено) и консоль с принятыми спотами; его споты проходят через тот же фильтр. Полоса состояния показывает состояние четырёх источников (зелёная точка = подключено). Сессии остаются открытыми при смене языка или цветовой схемы.
 
 ## Фильтр (40 % окна)
 

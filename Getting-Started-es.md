@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · **Español** · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · **Español** · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Primeros pasos
 
@@ -26,14 +26,15 @@ Encima de las pestañas hay tres filas de controles, válidas para todas las pes
 | **Altura estelas km** + **del radar** | Altura de las estelas meteóricas (por defecto 90 km). Con *del radar* marcado se usa la altura más frecuente (moda) medida por el radar de Collm; ver [Flujo radar](Radar-Flux-es). |
 | **Elevación lóbulo °** | Elevación mínima del lóbulo de tu antena (0° = horizonte). Solo se usan los puntos de la capa E que ambas estaciones ven por encima de esta elevación. |
 | **Antena Yagi: boom m** | Longitud del boom de tu Yagi. El programa muestra la longitud en λ, la ganancia (curva DL6WU) y el lóbulo a −3 dB, horizontal y vertical; ver [Geometría y atenuación](Geometry-and-Path-Loss-es#ganancia-y-lóbulo-de-la-antena). Por debajo de 2 λ la estimación es poco precisa. |
-| **Hot spot desde punto medio km** | Distancia de Hot A y Hot B al punto medio, 30–400 km (por defecto 150 km, como AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot desde punto medio km** + **auto (AMS)** | Distancia de Hot A y Hot B al punto medio. Con *auto (AMS)* marcado (por defecto) sigue la tabla de desplazamiento de antena de J. Richardson (AMS) citada por DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 y 2000 km (unos 115, 121, 132 y 176 km del punto medio). Desmárcalo para introducir a mano 30–400 km (MSHV usa 150 km). |
 
 **Fila 3 – hora**
 
 | Control | Qué hace |
 |---|---|
 | **Hora** | Reloj UTC. |
-| **Hora de la bóveda celeste (±36 h)** | Desplaza la [Bóveda celeste](Sky-View-es) y la pestaña [Radar GRAVES](GRAVES-Radar-es) hasta 36 horas atrás o adelante, en pasos de 15 minutos. |
+| **Fecha del cálculo (UTC)** | El día del cálculo para [Cálculo de previsión](Sky-View-es) y [Radar GRAVES](GRAVES-Radar-es) (hoy por defecto), a la hora actual del día. |
+| **Horas (de −12 a +36 h)** | Desplaza el momento del cálculo desde 12 horas antes hasta 36 horas después de esa hora, en pasos de 15 minutos. Al lado: *Cálculo para: ahora* o *Cálculo para: dd/mm hh:mm UTC*. |
 | **Tiempo real** | Vuelve al momento actual. |
 | **Día para la tabla 24 h (UTC)** | El día mostrado en [Cálculo de la eficiencia](Efficiency-Calculation-es) y en la cronología de GRAVES. |
 

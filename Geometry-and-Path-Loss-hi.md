@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · **हिन्दी** · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · **हिन्दी** · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # ज्यामिति और क्षीणन
 
@@ -39,8 +39,8 @@
 
 **स्रोत:** Cerrotta–Sartori लेख का सूत्र (चित्र 7), जहाँ x = d/r, d परावर्तन बिंदु तक भूमि दूरी, H ट्रेल ऊँचाई और h स्टेशन की ऊँचाई है [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **जाँच:** यह सटीक गोलीय ज्यामिति से 0.03° के भीतर मेल खाता है। प्रोग्राम दो-तर्क वाले arctangent का उपयोग करता है, जो क्षितिज से परे ऋणात्मक मान देता है और लेख में बताई गई आवर्तिता की समस्या से बचाता है। मध्य बिंदु की ओर ऋणात्मक उन्नयन का अर्थ है *पथ एकल हॉप की ज्यामितीय पहुँच से परे*।
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 वह भूमि दूरी जिस पर उन्नयन e वाली किरण ऊँचाई H तक पहुँचती है (ऊपर के सूत्र का ज्यामितीय व्युत्क्रम) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **जाँच:** H = 89.5 km, e = 0° → **1062 km**। लेख के उदाहरण (JN44BB–IO53RT) में चित्र क्षितिज-प्रतिच्छेदों को स्टेशनों से लगभग 870 km पर रखता है, जो लगभग 2° उठे हुए लोब (865 km) के अनुरूप है।
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **स्रोत:** लेख उन वक्रों के प्रतिच्छेद बताता है जहाँ प्रत्येक स्टेशन का क्षितिज E परत से मिलता है: A और B पर केंद्रित, कोणीय त्रिज्या ρ = d_H/r वाले दो वृत्तों के प्रतिच्छेद [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 यदि 1 − |p0|² < 0 हो, तो पथ 2·d_H से लंबा है और स्टेशन **E परत का कोई साझा क्षेत्र नहीं** देखते।
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A और Hot B
 
-**स्रोत:** परावर्तन **मध्य बिंदु के दोनों ओर लगभग 50–150 km** पर दो क्षेत्रों ("हॉट स्पॉट") में केंद्रित होते हैं। यह AMS Bulletin No. 203 की ऐंटेना-विचलन तालिका का आधार है, जिसे W8WN ने अपनाया (1500 और 1800 km पथों के लिए 10° विचलन); LZ2HV का MSHV भी यही मानदंड उपयोग करता है।
+**स्रोत:** छिटपुट उल्काओं के परावर्तन मध्य बिंदु के दोनों ओर दो क्षेत्रों ("हॉट स्पॉट") में केंद्रित होते हैं। J. Richardson (AMS), DJ5HG द्वारा उद्धृत तालिका में (*Die Geometrie von Meteorscatterverbindungen*, 2004), सीधी दिशा से ऐंटेना विचलन देते हैं: **1000 km पर 13°, 1250 km पर 11°, 1500 और 2000 km पर 10°**। W8WN द्वारा अपनाया गया AMS Bulletin No. 203, 1500 और 1800 km पर 10° देता है।
 
-**चयन:** Hot A और Hot B मध्य बिंदु M से दूरी s पर, पथ के लंबवत बिंदु हैं (s = 150 km, 30–400 km में समायोज्य); अपने स्टेशन से DX की ओर देखते हुए A बाईं ओर, B दाईं ओर [21]। स्टेशन से देखा गया विचलन लगभग है [22]:
+**चयन:** Hot A और Hot B मध्य बिंदु M से दूरी s पर, पथ के लंबवत बिंदु हैं। *auto (AMS)* चुना हो (डिफ़ॉल्ट) तो s, Richardson की तालिका के विचलन से रैखिक अंतर्वेशन द्वारा निकलता है (1000 km से कम पर 13°, 2000 km से अधिक पर 10°): s = (D/2)·tan(विचलन)। न चुना हो तो s हाथ से दर्ज किया जाता है, 30–400 km (MSHV 150 km उपयोग करता है); अपने स्टेशन से DX की ओर देखते हुए A बाईं ओर, B दाईं ओर [21]। स्टेशन से देखा गया विचलन लगभग है [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**जाँच:** JN70CN–IN78UO, D = 1710 km: s = 100 km पर 6.7°, **s = 150 km पर 10.0°** (MSHV और AMS/W8WN के समान), s = 200 km पर 13.2°।
+**जाँच:** AMS तालिका से, 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km। JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, यानी वही 150 km जो पहले और MSHV में उपयोग होते थे; छोटे पथों पर तालिका हॉट स्पॉट को मध्य बिंदु के निकट ले आती है।
 
 ## अल्प-घनत्व पथ क्षीणन
 
-**स्रोत:** अल्प-घनत्व ट्रेलों के लिए McKinley का समीकरण (β = 0, sin α = 1), ऐंटेना गेन शामिल नहीं; q = रैखिक इलेक्ट्रॉन घनत्व, r_e = शास्त्रीय इलेक्ट्रॉन त्रिज्या = 2.818·10⁻¹⁵ m, R1, R2 ट्रेल से दूरियाँ, φ प्रकीर्णन कोण का आधा [36]:
+**स्रोत:** अल्प-घनत्व ट्रेलों के लिए McKinley का समीकरण और ITU-R सिफ़ारिश P.843 (sin α = 1), ऐंटेना गेन शामिल नहीं; q = रैखिक इलेक्ट्रॉन घनत्व, r_e = शास्त्रीय इलेक्ट्रॉन त्रिज्या = 2.818·10⁻¹⁵ m, R1, R2 ट्रेल से दूरियाँ, φ प्रकीर्णन कोण का आधा, β ट्रेल और पथ तल के बीच का कोण, a₁ प्रारंभिक त्रिज्या गुणक, r₀ m में और h km में (P.843, समी. 4 और 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**जाँच:** 144 MHz पर q = 10¹⁴ इलेक्ट्रॉन/m के साथ: 600 और 2200 km के बीच **181–192 dB**, जो 144 MHz पर लेख के संदर्भों के अनुरूप है: **न्यूनतम 182 dB** (GM8JBJ, Kaiser & Closs 1952 से) और **औसत 200 dB** (OH5IY)।
+**चयन:** लिंक बजट और क्षीणन तालिका β = 90° का उपयोग करते हैं (ट्रेल पथ तल को पार करता है, सबसे प्रतिकूल स्थिति: सतर्क मान) और बजट सबसे अच्छी स्थिति, β = 0, भी दिखाता है। r₀ आवृत्ति की औसत प्रतिध्वनि ऊँचाई पर लिया जाता है, h = 124 − 17 log f (P.843, समी. 15): 50 MHz के लिए 95 km पर 0.76 m, 144 MHz के लिए 87 km पर 0.40 m, 432 MHz के लिए 79 km पर 0.21 m। 1000 km पर a₁ 50 MHz पर 0.2 dB, 144 MHz पर 0.6 dB और 432 MHz पर 1.4 dB है (600 km पर 2.9 dB); DJ5HG की स्थिर 102 km ऊँचाई पर यह 432 MHz पर लगभग 70 dB होता, यानी कोई प्रतिध्वनि नहीं।
+
+**जाँच:** 144 MHz पर q = 10¹⁴ इलेक्ट्रॉन/m, 89.5 km पर ट्रेल और β = 0 के साथ: 600 और 2100 km के बीच **182–192 dB** (1000 km पर 185 dB), जो John Worsnop **G4BAO** द्वारा अपने PhD शोध-प्रबंध में गणना की गई **172–190 dB** की सीमा के भीतर है, जैसा GM8JBJ बताते हैं। β = 90° पर क्षीणन 600 km पर 10 dB, 1000 km पर 13 dB और 2100 km पर 16 dB बढ़ जाता है; OH5IY का **औसत 200 dB** दोनों स्थितियों के बीच है। GM8JBJ की तालिका के 182 dB कोई पुष्टि नहीं हैं: तालिका कोई आवृत्ति नहीं बताती, प्रति खंड उसके 86.4 dB 1 MHz पर 500 km का मुक्त-आकाश क्षीणन हैं (20 log f पद गायब है: 144 MHz पर 129.6 dB) और उसकी मदों का योग 163.8 dB है, 182 नहीं; पृष्ठ न "न्यूनतम" कहता है न "144 MHz"।
 
 ## लिंक बजट
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]। गेन dBi में दर्ज किए जाते हैं और dBd (dBi − 2.15) में उपयोग होते हैं। रिपोर्ट **OH5IY के औसत पथ क्षीणन** (144 MHz पर 200 dB, λ³ के साथ चुने गए बैंड पर स्केल) के साथ मार्जिन भी देती है। लेख का संदर्भ: लगभग **70 dBm EIRP** चाहिए (−130 dBm + 200 dB, उदा. 14 dBi में लगभग 400 W)।
+[37–38]। गेन dBi में दर्ज किए जाते हैं और dBi में ही उपयोग होते हैं: McKinley का क्षीणन समदैशिक (isotropic) ऐंटेना के लिए है, इसलिए डाइपोल का 2.15 dB सुधार नहीं घटाया जाता (EIRP = पावर + गेन)। रिपोर्ट **OH5IY के औसत पथ क्षीणन** (144 MHz पर 200 dB, λ³ के साथ चुने गए बैंड पर स्केल) के साथ मार्जिन भी देती है। लेख का संदर्भ: लगभग **70 dBm EIRP** चाहिए (−130 dBm + 200 dB, उदा. 14 dBi में लगभग 400 W)।
 
 ## ऐंटेना गेन और लोब
 
 **गेन – स्रोत:** लंबे यागी के लिए बूम लंबाई L के फलन के रूप में Günter Hoch **DL6WU** का वक्र, W8IO द्वारा उद्धृत (लगभग 2 λ से मान्य) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **432 MHz पर L.B. Cebik W4RNL के NEC मॉडलों से जाँच** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **लोब – स्रोत:** Kraus नियम, वृत्ताकार लोब θE = θH = θK के साथ [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **जाँच:** DL6WU यागी के W4RNL के NEC मॉडल Kraus से **5–10 % संकरा क्षैतिज लोब** देते हैं: 12, 19 और 26 एलिमेंट के लिए 33.8° / 26.4° / 22.6°, जबकि Kraus 37.3° / 28.0° / 23.9° देता है। सरल सूत्र आगे के साइड लोब को अनदेखा करते हैं (W4RNL, *Long-Boom Yagi Rules of Thumb*)। लंबे बूम पर ऊर्ध्व लोब क्षैतिज से थोड़ा चौड़ा होता है (14 λ: 18.4° / 18.8°)।
 
 **चयन** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 उदाहरण: 432 MHz पर 14 λ यागी → 20.3 dBi, लोब 18.1° क्षैतिज और 19.5° ऊर्ध्व; W4RNL के मॉडल 20.4 dBi और 18.4° / 18.8° देते हैं। ये कुछ DL6WU ऐंटेनाओं से निकाले गए अनुमानित नियम हैं।

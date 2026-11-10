@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · **العربية** · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · **العربية** · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # الهندسة والتوهين
 
@@ -39,8 +39,8 @@
 
 **المصدر:** صيغة مقال Cerrotta–Sartori (الشكل 7)، حيث x = d/r، وd المسافة الأرضية حتى نقطة الانعكاس، وH ارتفاع الآثار، وh ارتفاع المحطة [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **التحقق:** تتطابق مع الهندسة الكروية الدقيقة في حدود 0.03°. يستخدم البرنامج دالة الظل العكسي ذات الوسيطين، التي تعطي قيماً سالبة وراء الأفق وتتجنب مشكلة الدورية المذكورة في المقال. زاوية الارتفاع السالبة نحو نقطة المنتصف تعني *المسار يتجاوز المدى الهندسي للقفزة الواحدة*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 المسافة الأرضية التي يبلغ عندها شعاعٌ زاويةُ ارتفاعه e الارتفاعَ H (المعكوس الهندسي للصيغة السابقة) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **التحقق:** H = 89.5 km، e = 0° ← **1062 km**. في مثال المقال (JN44BB–IO53RT) يضع الرسم تقاطعات الأفق على بعد نحو 870 km من المحطتين، وهو ما يقابل فصاً مرفوعاً بنحو 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **المصدر:** يحدد المقال تقاطعات المنحنيات التي يلتقي فيها أفق كل محطة بالطبقة E: أي تقاطعَي دائرتين نصف قطرهما الزاوي ρ = d_H/r ومركزاهما A وB [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 إذا كان 1 − |p0|² < 0 فالمسار أطول من 2·d_H ولا ترى المحطتان **أي منطقة مشتركة في الطبقة E**.
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A وHot B
 
-**المصدر:** تتركز الانعكاسات في منطقتين ("البقع الساخنة") على بعد نحو **50–150 km على جانبي نقطة المنتصف**. هذا هو أساس جدول إزاحة الهوائي في AMS Bulletin No. 203، الذي تبنّاه W8WN (إزاحة 10° لمسارات 1500 و1800 km)؛ ويستخدم MSHV لـ LZ2HV المعيار نفسه.
+**المصدر:** تتركز انعكاسات الشهب المتفرقة في منطقتين ("البقع الساخنة") على جانبي نقطة المنتصف. يعطي J. Richardson ‏(AMS)، في الجدول الذي يقتبسه DJ5HG ‏(*Die Geometrie von Meteorscatterverbindungen*، 2004)، إزاحة الهوائي عن الاتجاه المباشر: **13° عند 1000 km، و11° عند 1250 km، و10° عند 1500 و2000 km**. ويعطي AMS Bulletin No. 203، الذي تبنّاه W8WN، ‏10° عند 1500 و1800 km.
 
-**الاختيار:** Hot A وHot B هما النقطتان الواقعتان على مسافة s من نقطة المنتصف M، متعامدتين مع المسار (s = 150 km، قابلة للضبط 30–400 km)؛ A إلى اليسار عند النظر من محطتك نحو المحطة المقابلة، وB إلى اليمين [21]. الإزاحة كما تُرى من المحطة تساوي تقريباً [22]:
+**الاختيار:** Hot A وHot B هما النقطتان الواقعتان على مسافة s من نقطة المنتصف M، متعامدتين مع المسار. عند تحديد *auto (AMS)* (الافتراضي) تُستمد s من إزاحة جدول Richardson، باستيفاء خطي (13° دون 1000 km، و10° فوق 2000 km): s = (D/2)·tan(الإزاحة). وعند إلغاء التحديد تُدخل s يدوياً، 30–400 km ‏(يستخدم MSHV ‏150 km)؛ A إلى اليسار عند النظر من محطتك نحو المحطة المقابلة، وB إلى اليمين [21]. الإزاحة كما تُرى من المحطة تساوي تقريباً [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**التحقق:** JN70CN–IN78UO، D = 1710 km: ‏6.7° مع s = 100 km، و**10.0° مع s = 150 km** (كما في MSHV وAMS/W8WN)، و13.2° مع s = 200 km.
+**التحقق:** مع جدول AMS: ‏1000 km ← 13°، s ≈ 115 km؛ 1250 km ← 11°، s ≈ 121 km؛ 1500 km ← 10°، s ≈ 132 km؛ 2000 km ← 10°، s ≈ 176 km. ‏JN70CN–IN78UO ‏(1710 km) ← 10°، s ≈ 151 km، وهي نفس الـ 150 km المستخدمة سابقاً وفي MSHV؛ وفي المسارات القصيرة يقرّب الجدول البقع الساخنة من نقطة المنتصف.
 
 ## توهين المسار للأثر منخفض الكثافة
 
-**المصدر:** معادلة McKinley للآثار منخفضة الكثافة (β = 0، sin α = 1)، دون احتساب كسب الهوائيات؛ q = الكثافة الخطية للإلكترونات، r_e = نصف القطر الكلاسيكي للإلكترون = 2.818·10⁻¹⁵ m، R1 وR2 المسافتان عن الأثر، φ نصف زاوية التشتت [36]:
+**المصدر:** معادلة McKinley وتوصية ITU-R P.843 للآثار منخفضة الكثافة (sin α = 1)، دون احتساب كسب الهوائيات؛ q = الكثافة الخطية للإلكترونات، r_e = نصف القطر الكلاسيكي للإلكترون = 2.818·10⁻¹⁵ m، R1 وR2 المسافتان عن الأثر، φ نصف زاوية التشتت، β الزاوية بين الأثر ومستوى المسار، a₁ عامل نصف القطر الابتدائي مع r₀ بـ m وh بـ km (P.843، المعادلتان 4 و7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**التحقق:** مع q = 10¹⁴ إلكترون/m عند 144 MHz: **181–192 dB** بين 600 و2200 km، بما يتفق مع مراجع المقال عند 144 MHz: **182 dB كحد أدنى** (GM8JBJ، عن Kaiser & Closs 1952) و**200 dB كمتوسط** (OH5IY).
+**الاختيار:** تستخدم ميزانية الوصلة وجدول التوهين β = 90° (أثر يعبر مستوى المسار، الحالة الأقل ملاءمة: قيمة حذرة)، وتعرض الميزانية أيضاً أفضل حالة، β = 0. يؤخذ r₀ عند متوسط ارتفاع الصدى للتردد، h = 124 − 17 log f (P.843، المعادلة 15): 0.76 m عند 95 km لـ 50 MHz، و0.40 m عند 87 km لـ 144 MHz، و0.21 m عند 79 km لـ 432 MHz. على 1000 km يبلغ a₁ مقدار 0.2 dB عند 50 MHz و0.6 dB عند 144 MHz و1.4 dB عند 432 MHz (2.9 dB عند 600 km)؛ وعند الارتفاع الثابت 102 km الذي يستخدمه DJ5HG سيكون نحو 70 dB عند 432 MHz، أي لا صدى إطلاقاً.
+
+**التحقق:** مع q = 10¹⁴ إلكترون/m وآثار على 89.5 km وβ = 0، عند 144 MHz: **182–192 dB** بين 600 و2100 km (185 dB عند 1000 km)، ضمن المجال **172–190 dB** الذي حسبه John Worsnop **G4BAO** في أطروحة الدكتوراه، كما ينقله GM8JBJ. مع β = 90° يزداد التوهين بـ 10 dB عند 600 km و13 dB عند 1000 km و16 dB عند 2100 km؛ ويقع **المتوسط 200 dB** لـ OH5IY بين الحالتين. قيمة 182 dB في جدول GM8JBJ ليست تأكيداً: فالجدول لا يذكر أي تردد، وقيمته 86.4 dB لكل ساق هي توهين الفضاء الحر على 500 km عند 1 MHz (الحد 20 log f مفقود: 129.6 dB عند 144 MHz)، ومجموع بنوده 163.8 dB لا 182؛ والصفحة لا تقول "حد أدنى" ولا "144 MHz".
 
 ## ميزانية الوصلة
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. يُدخَل الكسب بوحدة dBi ويُستخدم بوحدة dBd (dBi − 2.15). يعطي التقرير أيضاً الهامش مع **متوسط توهين المسار لـ OH5IY** (200 dB عند 144 MHz، محوَّلاً بقاعدة λ³ إلى النطاق المختار). مرجع المقال: يلزم نحو **70 dBm EIRP** (−130 dBm + 200 dB، أي مثلاً نحو 400 W في هوائي 14 dBi).
+[37–38]. يُدخَل الكسب ويُستخدم بوحدة dBi: توهين McKinley يخص هوائيات متناحية (isotropic)، لذا لا يُطرح تصحيح ثنائي القطب البالغ 2.15 dB (EIRP = القدرة + الكسب). يعطي التقرير أيضاً الهامش مع **متوسط توهين المسار لـ OH5IY** (200 dB عند 144 MHz، محوَّلاً بقاعدة λ³ إلى النطاق المختار). مرجع المقال: يلزم نحو **70 dBm EIRP** (−130 dBm + 200 dB، أي مثلاً نحو 400 W في هوائي 14 dBi).
 
 ## كسب الهوائي وفصه
 
 **الكسب – المصدر:** منحنى Günter Hoch **DL6WU** لهوائيات Yagi الطويلة بدلالة طول الذراع L، كما نقله W8IO (صالح ابتداءً من نحو 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **التحقق مقابل نماذج NEC لـ L.B. Cebik W4RNL عند 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*؛ *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **الفص – المصدر:** قاعدة Kraus، مع فص دائري θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **التحقق:** تعطي نماذج NEC لـ W4RNL لهوائيات DL6WU **فصاً أفقياً أضيق بنسبة 5–10 %** من Kraus: ‏33.8° / 26.4° / 22.6° لـ 12 و19 و26 عنصراً، مقابل 37.3° / 28.0° / 23.9°. تتجاهل الصيغ البسيطة الفصوص الجانبية الأمامية (W4RNL، *Long-Boom Yagi Rules of Thumb*). في الأذرع الطويلة يكون الفص الرأسي أعرض قليلاً من الأفقي (14 λ: ‏18.4° / 18.8°).
 
 **الاختيار** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 مثال: Yagi بطول 14 λ عند 432 MHz ← 20.3 dBi، فص 18.1° أفقياً و19.5° رأسياً؛ وتعطي نماذج W4RNL ‏20.4 dBi و18.4° / 18.8°. هذه قواعد تقريبية مستمدة من بضعة هوائيات DL6WU.

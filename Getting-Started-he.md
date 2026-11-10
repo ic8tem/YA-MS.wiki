@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · **עברית** · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · **עברית** · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # צעדים ראשונים
 
@@ -26,14 +26,15 @@
 | **גובה שובלים km** + **מהמכ״ם** | גובה השובלים המטאוריים (ברירת מחדל 90 km). כאשר *מהמכ״ם* מסומן, משתמשים בגובה השכיח ביותר (השכיח) שנמדד במכ״ם Collm; ראו [שטף מכ״ם](Radar-Flux-he). |
 | **הגבהת אונה °** | ההגבהה הנמוכה ביותר של אונת האנטנה שלך (0° = אופק). משתמשים רק בנקודות של שכבת E ששתי התחנות רואות מעל הגבהה זו. |
 | **אנטנת יאגי: בום m** | אורך הבום של היאגי שלך. התוכנה מציגה את האורך ב-λ, את ההגבר (עקומת DL6WU) ואת האונה ב-‎−3 dB, אופקית ואנכית; ראו [גאומטריה והנחתה](Geometry-and-Path-Loss-he#הגבר-האנטנה-והאונה). מתחת ל-2 λ ההערכה גסה. |
-| **נקודה חמה מנקודת האמצע km** | המרחק של Hot A ו-Hot B מנקודת האמצע, 30–400 km (ברירת מחדל 150 km, כמו ב-AMS Bulletin 203 / W8WN / MSHV). |
+| **נקודה חמה מנקודת האמצע km** + **auto (AMS)** | המרחק של Hot A ו-Hot B מנקודת האמצע. כאשר *auto (AMS)* מסומן (ברירת מחדל), הוא נקבע לפי טבלת היסט האנטנה של J. Richardson ‏(AMS) ש-DJ5HG מצטט: 13° ב-1000 km, ‏11° ב-1250 km, ‏10° ב-1500 וב-2000 km (כ-115, 121, 132 ו-176 km מנקודת האמצע). בטלו את הסימון כדי להזין 30–400 km ידנית (MSHV משתמשת ב-150 km). |
 
 **שורה 3 – זמן**
 
 | פקד | מה הוא עושה |
 |---|---|
 | **שעה** | שעון UTC. |
-| **זמן כיפת השמיים (±36 h)** | מזיז את [כיפת השמיים](Sky-View-he) ואת הלשונית [מכ״ם GRAVES](GRAVES-Radar-he) עד 36 שעות אחורה או קדימה, בצעדים של 15 דקות. |
+| **תאריך החישוב (UTC)** | יום החישוב עבור [חישוב תחזית](Sky-View-he) ו-[מכ״ם GRAVES](GRAVES-Radar-he) (היום כברירת מחדל), בשעה הנוכחית ביממה. |
+| **שעות (−12 עד +36 h)** | מזיז את רגע החישוב מ-12 שעות לפני ועד 36 שעות אחרי אותה שעה, בצעדים של 15 דקות. לידו: *חישוב עבור: עכשיו* או *חישוב עבור: dd/mm hh:mm UTC*. |
 | **זמן אמת** | חזרה לעכשיו. |
 | **יום לטבלת 24 h (UTC)** | היום המוצג ב[חישוב היעילות](Efficiency-Calculation-he) ובציר הזמן של GRAVES. |
 

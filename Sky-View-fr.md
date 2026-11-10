@@ -1,4 +1,4 @@
-[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · **Français** · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-br) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [ไทย](Sky-View-th) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-tw)
+[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · **Français** · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-BR) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [ไทย](Sky-View-th) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-TW)
 
 # Voûte céleste
 
@@ -6,7 +6,9 @@
 
 [![Voûte céleste](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)
 
-Ce sous-onglet (la voûte céleste des versions précédentes) réunit sur un seul écran **où** se trouvent en ce moment les traînées utiles et **où pointer**. À gauche, la **vue en plan** du trajet ; à droite, la liste des essaims, une petite voûte céleste avec les radiants, le texte du calcul et la **coupe** vue depuis votre antenne. Tout se rapporte à l'heure du curseur *Heure de la voûte céleste* (temps réel par défaut ; ±36 h par pas de 15 minutes).
+Ce sous-onglet (la voûte céleste des versions précédentes) réunit sur un seul écran **où** se trouvent en ce moment les traînées utiles et **où pointer**. À gauche, la **vue en plan** du trajet ; à droite, la liste des essaims, une petite voûte céleste avec les radiants, le texte du calcul et la **coupe** vue depuis votre antenne. Tout se rapporte à l'instant choisi avec *Date du calcul (UTC)* et le curseur *Heures (de −12 à +36 h)* (temps réel par défaut, par pas de 15 minutes).
+
+Un **bandeau au-dessus de la vue en plan** résume le calcul pour cet instant : date et heure (*maintenant* ou nombre d'heures par rapport à maintenant), l'**indice du trajet Σ ZHR×η**, l'**essaim le plus utile** avec son ZHR et son efficacité (aussi en dB par rapport à la référence DJ5HG, voir [Calcul de l'efficacité](Efficiency-Calculation-fr)), le nombre d'essaims au-dessus de l'horizon et le **Hot conseillé** avec son azimut.
 
 Dans la petite voûte céleste, une **ligne orange** passant par le zénith donne toujours les **bonnes directions d'antenne**, orthogonales au déplacement de l'essaim sélectionné (ou du plus favorable) : azimut du radiant ±90°, avec l'étiquette *antenne NNN°* aux deux extrémités et la tolérance de ±45° en traits fins. De petits traits orange sur le bord indiquent les directions orthogonales des autres essaims utiles.
 
@@ -17,7 +19,7 @@ Une carte de l'Europe vue de dessus (**E à droite**) avec une graduation en deg
 | Élément | Représentation |
 |---|---|
 | Trajet / DX | Ligne verte de votre station au correspondant (toujours le trajet orthodromique réel entre les locators) |
-| **Hot A / Hot B** | Points à 150 km (réglable) de part et d'autre du point milieu, perpendiculairement au trajet. **Rouge = conseillé**, **rose = hors du lobe de l'antenne**, **gris = dans le lobe** (avec un avertissement) |
+| **Hot A / Hot B** | Points de part et d'autre du point milieu, perpendiculairement au trajet, à la distance donnée par le tableau des décalages AMS (ou saisie à la main). **Rouge = conseillé**, **rose = hors du lobe de l'antenne**, **gris = dans le lobe** (avec un avertissement) |
 | Lobe de l'antenne | Le lobe horizontal à −3 dB autour de l'azimut de l'antenne (antenne toujours pointée vers le correspondant), étiqueté *lobe …°* |
 | Limites de la zone commune | Points pâles *lim. A* / *lim. B* et les deux cercles où l'horizon de chaque station rencontre la couche E (voir [Géométrie](Geometry-and-Path-Loss-fr#limites-de-la-zone-commune)) |
 | Déplacement de l'essaim | **Ligne jaune** : direction dans laquelle l'essaim sélectionné (ou le plus favorable) balaie le ciel, c'est-à-dire l'azimut du radiant |
@@ -34,8 +36,8 @@ Options au-dessus de la liste des essaims : **Directions Hot A / Hot B**, **Cart
 
 Pour l'heure affichée, le programme additionne sur tous les essaims au-dessus de l'horizon le poids ZHR × efficacité, réparti entre le côté A (fraction f_A) et le côté B. Le côté dont le poids est le plus grand donne le Hot conseillé, dessiné en rouge :
 
-```
-W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        recommended = side with larger W
+```math
+W_A = \sum \frac{ZHR\,\eta}{100}\,f_A,\qquad W_B = \sum \frac{ZHR\,\eta}{100}\,(1-f_A),\qquad \mathrm{Hot} = \arg\max(W_A,\ W_B)
 ```
 
 *Choix du programme (manuel, éq. 23).* Origine de l'idée : DJ5HG, rapporté par DF5HC (conférence DARC 2018) – selon la position du radiant, l'un des deux points, HOT-A ou HOT-B, est plus favorable. Tourner de 10–30° vers ce côté (side-scatter) vient de l'article Cerrotta–Sartori.
@@ -44,8 +46,8 @@ W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        re
 
 Pour chaque point P de la couche E, on additionne les contributions à l'efficacité de tous les essaims actifs (même condition spéculaire que pour l'[efficacité](Efficiency-Calculation-fr#le-modèle)), pondérées par le ZHR. Les points qui atteignent au moins 3 % du maximum forment les zones PREV ; chacune est dessinée comme une ellipse dont le centre est la moyenne pondérée des points et dont les axes valent deux fois leur dispersion.
 
-```
-W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F      PREV: W_P ≥ 0.03 · max W
+```math
+W_P = \sum ZHR\; c_P(\hat{s}),\qquad c_P = 100\,\frac{w_P S_P \max(0,\ \hat{s}\cdot\hat{u}_P)}{\max F},\qquad PREV:\ W_P \ge 0{.}03\,\max W
 ```
 
 *Choix du programme (manuel, éq. 34).* C'est la règle pratique : si l'essaim balaie du nord au sud, les traînées utiles tombent à l'est et à l'ouest.
@@ -81,8 +83,8 @@ Les radiants sur une voûte céleste vue de votre station, avec leur **code IMO*
 
 *COUPE – les traînées les plus probables vues de l'antenne vers le correspondant.* En abscisse, l'**azimut par rapport au correspondant** (← A à gauche, B → à droite), en ordonnée l'**élévation**. Pour chaque essaim, on retient les 14 points de réflexion les plus forts ; chaque traînée est un segment orienté vers le radiant, de 10 km au-dessus à 10 km au-dessous de l'altitude des traînées (60 km au plus de chaque côté), d'autant plus épais qu'elle est probable. Sont aussi dessinés : le lobe de l'antenne (cercle à −3 dB autour de l'élévation du lobe), le correspondant et Hot A / Hot B.
 
-```
-Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
+```math
+Q = P \pm t_{1/2}\,\hat{s},\qquad t_{1/2} = \min\left(60\ \mathrm{km},\ \frac{10\ \mathrm{km}}{\max(0{.}17,\ |\hat{s}\cdot\hat{u}_P|)}\right)
 ```
 
 *Choix du programme (manuel, éq. 35).*
@@ -93,6 +95,8 @@ Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
 |---|---|
 | **ATTENTION : Hot A (et/ou Hot B) est dans le lobe de l'antenne …** | Le hot spot se trouve à ±θ/2 de l'azimut de l'antenne (θ = lobe horizontal à −3 dB) : avec ce pointage, il est déjà couvert. Affiché en gris sur la carte. Le Hot conseillé reste rouge. |
 | **RADIANT TROP HAUT (au-dessus de 70°)** | Un radiant utile est à plus de 70° vu de votre station : les traînées descendent presque verticalement et réfléchissent peu vers le trajet (DF5HC, DH9GCD). Les mêmes heures sont marquées ↑ dans le [tableau horaire](Efficiency-Calculation-fr#tableau-horaire). |
+| **RADIANT BAS LE LONG DU TRAJET** | Un radiant actif est sous 20° et à moins de 30° de la direction du trajet. L'efficacité calculée reste faible (prudente), mais DJ5HG s'attend à des réflexions rares et fortes de traînées rasantes alignées avec le trajet (Hambourg–Narvik, Quadrantides, vers 19 UTC) : cela vaut la peine d'écouter. |
+| **TRAJET AU-DELÀ DE L'HORIZON DES TRAÎNÉES** | À l'altitude des traînées, le milieu du trajet est sous l'horizon des deux stations (environ 2120 km avec des traînées à 90 km). L'avertissement indique l'altitude minimale des traînées nécessaire (environ 96 km pour 2200 km, 105 km pour 2300 km) : la liaison n'est possible qu'avec les traînées les plus hautes, et efficacités et affaiblissements sont à la limite du modèle. |
 | *Aucune zone commune de la couche E* | Le trajet est plus long que deux fois la portée à l'altitude des traînées : les deux stations ne voient aucune partie commune de la couche E (bond unique impossible). |
 | *Aucun Hot conseillé* | Presque aucun essaim actif à cette heure. |
 

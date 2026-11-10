@@ -1,4 +1,4 @@
-[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-br) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · **Русский** · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · [বাংলা](Radar-Flux-bn) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [ไทย](Radar-Flux-th) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-tw)
+[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-BR) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · **Русский** · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · [বাংলা](Radar-Flux-bn) · [ไทย](Radar-Flux-th) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-TW)
 
 # Поток по радару
 
@@ -35,8 +35,8 @@
 2. **считывает подписи** верхнего деления и нуля, сравнивая каждый символ с матричным шрифтом графика;
 3. для каждого часа i (0–47, вчера и сегодня) берёт центральный столбец пикселей и первый сверху голубой пиксель, y:
 
-```
-x_i = 101 + (i + 0.5)·(676 − 101)/48        N = (y0 − y)·N_top / (y0 − y_top)   meteors/hour
+```math
+x_i = 101 + (i+0{.}5)\,\frac{676-101}{48},\qquad N = (y_0-y)\,\frac{N_{top}}{y_0-y_{top}}
 ```
 
 y_top и y0 – строки верхнего деления и нуля, N_top – значение, прочитанное на верхней подписи (×1000). Разрешение: около 7–8 метеоров/час на пиксель. *Выбор программы (руководство, ур. 42).*
@@ -47,8 +47,8 @@ y_top и y0 – строки верхнего деления и нуля, N_top 
 
 По гистограмме высот (n_k метеоров в километре k, средняя высота h_k):
 
-```
-h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sqrt( Σ n_k·(h_k − mean)² / Σ n_k )
+```math
+\hat{h} = h_{k^*},\ k^* = \arg\max_k n_k,\qquad \bar{h} = \frac{\sum_k n_k h_k}{\sum_k n_k},\qquad s = \sqrt{\frac{\sum_k n_k (h_k-\bar{h})^2}{\sum_k n_k}}
 ```
 
 *Руководство, ур. 43.* При отмеченном **по радару** (ряд 2 элементов управления) **мода** становится высотой следов во всех расчётах. Проверка: график от 5/11/2026 – мода 89,5 km, среднее 88,6 km, стандартное отклонение 6,8 km, что подтверждает ~90 km из статьи Cerrotta–Sartori (среднее по SKiYMET).
@@ -57,11 +57,11 @@ h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sq
 
 ## Оценка для вашего диапазона
 
-```
-meteors/hour at f = Collm(36.2 MHz) · (36.2 / f)^k          ping duration · (36.2 / f)²          k = 3
+```math
+N(f) = N_{Collm}(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k},\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}
 ```
 
-Экспериментальные правила **SM6FHZ** (VUSHF 2025): число и интенсивность отражений масштабируются как λ³, длительность – как λ²; зависимость λ³ та же, что и в уравнении McKinley для ненасыщенных следов. Показывается также максимальная длительность пинга по IARU Region 1 (1000 ms на 50 MHz, 500 ms на 70 MHz, 100 ms на 144 MHz, 13 ms на 432 MHz). Значения ориентировочные, для сравнения с опытом работы в эфире. Коэффициент станции K и сравнение с RMOB – в [Экспериментальном прогнозе](Experimental-Forecasts-ru).
+Экспериментальные правила **SM6FHZ** (VUSHF 2025): число и интенсивность отражений масштабируются как λ³, длительность – как λ² (у McKinley λ³ – это мощность одного следа; число следов масштабируется примерно как λ^1,5, а при прямом рассеянии длительности к тому же растут как sec²φ: см. [Экспериментальный прогноз](Experimental-Forecasts-ru)). Показывается также максимальная длительность пинга по IARU Region 1 (1000 ms на 50 MHz, 500 ms на 70 MHz, 100 ms на 144 MHz, 13 ms на 432 MHz). Значения ориентировочные, для сравнения с опытом работы в эфире. Коэффициент станции K и сравнение с RMOB – в [Экспериментальном прогнозе](Experimental-Forecasts-ru).
 
 ## Без сети
 

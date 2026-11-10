@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · **Lietuvių** · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · **Lietuvių** · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Pradžia
 
@@ -26,14 +26,15 @@ Virš kortelių yra trys valdymo eilutės, galiojančios visoms kortelėms. Mygt
 | **Pėdsakų aukštis km** + **iš radaro** | Meteorų pėdsakų aukštis (numatytasis 90 km). Pažymėjus *iš radaro*, naudojamas dažniausias Collm radaro išmatuotas aukštis (moda); žr. [Radaro srautas](Radar-Flux-lt). |
 | **Lapelio elevacija °** | Žemiausia jūsų antenos lapelio elevacija (0° = horizontas). Naudojami tik tie E sluoksnio taškai, kuriuos abi stotys mato virš šios elevacijos. |
 | **Yagi antena: strėlė m** | Jūsų Yagi strėlės ilgis. Programa rodo ilgį λ, stiprinimą (DL6WU kreivė) ir −3 dB lapelį horizontalioje ir vertikalioje plokštumoje; žr. [Geometrija ir slopinimas](Geometry-and-Path-Loss-lt#antenos-stiprinimas-ir-lapelis). Žemiau 2 λ įvertis apytikslis. |
-| **Hot spot nuo vidurio taško km** | Hot A ir Hot B atstumas nuo vidurio taško, 30–400 km (numatytasis 150 km, kaip AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot nuo vidurio taško km** + **auto (AMS)** | Hot A ir Hot B atstumas nuo vidurio taško. Pažymėjus *auto (AMS)* (numatytasis), jis atitinka J. Richardson (AMS) antenos nuokrypių lentelę, kurią cituoja DJ5HG: 13° ties 1000 km, 11° ties 1250 km, 10° ties 1500 ir 2000 km (maždaug 115, 121, 132 ir 176 km nuo vidurio taško). Nuimkite žymę, kad įvestumėte 30–400 km ranka (MSHV naudoja 150 km). |
 
 **3 eilutė – laikas**
 
 | Valdiklis | Ką daro |
 |---|---|
 | **Laikas** | UTC laikrodis. |
-| **Dangaus skliauto laikas (±36 h)** | Perkelia [Dangaus skliautą](Sky-View-lt) ir kortelę [GRAVES radaras](GRAVES-Radar-lt) iki 36 valandų atgal arba į priekį, 15 minučių žingsniais. |
+| **Skaičiavimo data (UTC)** | Skaičiavimo diena kortelėms [Prognozės skaičiavimas](Sky-View-lt) ir [GRAVES radaras](GRAVES-Radar-lt) (pagal nutylėjimą šiandien), esamu paros laiku. |
+| **Valandos (nuo −12 iki +36 h)** | Perkelia skaičiavimo momentą nuo 12 valandų prieš iki 36 valandų po to laiko, 15 minučių žingsniais. Šalia: *Skaičiavimas: dabar* arba *Skaičiavimas: dd/mm hh:mm UTC*. |
 | **Realus laikas** | Grįžti į dabartį. |
 | **24 h lentelės diena (UTC)** | Diena, rodoma kortelėje [Efektyvumo skaičiavimas](Efficiency-Calculation-lt) ir GRAVES laiko juostoje. |
 

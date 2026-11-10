@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · **Українська** · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · **Українська** · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Експериментальні прогнози
 
@@ -27,17 +27,16 @@
 
 ## Від радара до аматорського діапазону
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Джерело:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, травень 2025 — кількість та інтенсивність відбиттів масштабуються як **λ³**, тривалість — як **λ²** (432 MHz на 14–15 dB нижче за 144 MHz і триває 1/9). **Перевірка:** залежність λ³ та сама, що й у рівнянні McKinley для недощільних слідів. При k = 3 1000 метеорів/год у Collm дають приблизно **16 відбиттів/год на 144 MHz**; спостерігачі RMOB, що слухають GRAVES на 143,050 MHz, зазвичай нараховують **від 20 до 140 відлунь/год** (бюлетень RMOB, червень 2018): порядок величини сумісний, а різниця — це коефіцієнт станції K. (Рівн. 44–45 посібника.)
+**Джерело:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, травень 2025 — кількість та інтенсивність відбиттів масштабуються як **λ³**, тривалість — як **λ²** (432 MHz на 14–15 dB нижче за 144 MHz і триває 1/9). **Перевірка:** у рівнянні McKinley λ³ — це потужність одного недощільного сліду, а не кількість слідів; при масовому індексі 2 кількість слідів понад фіксований поріг масштабується приблизно як λ^1,5 (IZ5TEK; OH5IY). Програма зберігає k = 3, експериментальне правило SM6FHZ, і прямо про це каже; правильне k для вашої станції дає порівняння з RMOB. При прямому розсіюванні тривалість до того ж зростає як sec²φ (McKinley; OH5IY): Collm вимірює у зворотному розсіюванні (φ = 0), тому прогноз множиться на sec²φ у середній точці траси (×4 при 60°, ×8,5 при 70°, ×33 при 80°). При k = 3 1000 метеорів/год у Collm дають приблизно **16 відбиттів/год на 144 MHz**; спостерігачі RMOB, що слухають GRAVES на 143,050 MHz, зазвичай нараховують **від 20 до 140 відлунь/год** (бюлетень RMOB, червень 2018): порядок величини сумісний, а різниця — це коефіцієнт станції K. (Рівн. 44–45 посібника.)
 
 ## Наступні 24 години
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Персистентність:** перераховане значення тієї самої години попереднього дня (або позаминулого, якщо його немає), скориговане на зміну **індексу потоків траси** I (Σ ZHR × ефективність, див. [Розрахунок ефективності](Efficiency-Calculation-uk#модель)). Константа 10 відображає спорадичний фон і обмежує поправку, коли індекс малий. *Рішення програми (рівн. 47 посібника).*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **Підбір показника.** При K = 1, з медіани відношень RMOB/Collm за спільні години (щонайменше 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Рішення програми (рівн. 46 посібника).* Діалог показує спільні години, медіану відношення і k; **Так** застосовує k (і встановлює K = 1), **Ні** зберігає k = 3 – тоді вручну встановіть K на значення, запропоноване в тому самому діалозі.

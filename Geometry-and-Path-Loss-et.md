@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · **Eesti** · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · **Eesti** · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Geomeetria ja sumbumine
 
@@ -39,8 +39,8 @@ Lokaator (4, 6 või 8 märki; ruudu keskpunkt, IARU Maidenheadi süsteem) [14]. 
 
 **Allikas:** Cerrotta–Sartori artikli valem (joonis 7), kus x = d/r, d on maapealne kaugus peegelduspunktini, H jälgede kõrgus ja h jaama kõrgus [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Kontroll:** tulemus ühtib täpse sfäärilise geomeetriaga 0,03° piires. Programm kasutab kaheargumendilist arkustangensit, mis annab horisondi taga negatiivsed väärtused ja väldib artiklis mainitud perioodilisuse probleemi. Negatiivne elevatsioon keskpunkti suunas tähendab *trass on ühe hüppe geomeetrilisest ulatusest kaugemal*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Maapealne kaugus, mille juures elevatsiooniga e kiir jõuab kõrgusele H (ülaltoodud valemi geomeetriline pöördvalem) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Kontroll:** H = 89,5 km, e = 0° → **1062 km**. Artikli näites (JN44BB–IO53RT) asetab joonis horisondi lõikepunktid jaamadest umbes 870 km kaugusele, mis vastab umbes 2° võrra tõstetud peaharule (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Allikas:** artikkel määrab kõverate lõikepunktid, kus kummagi jaama horisont kohtub E-kihiga: kahe A ja B keskmega ringi, nurkraadiusega ρ = d_H/r, lõikepunktid [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Kui 1 − |p0|² < 0, on trass pikem kui 2·d_H ja jaamad **ei näe E-kihi ühisala**.
@@ -70,40 +69,42 @@ Kui 1 − |p0|² < 0, on trass pikem kui 2·d_H ja jaamad **ei näe E-kihi ühis
 
 ## Hot A ja Hot B
 
-**Allikas:** peegeldused koonduvad kahte alasse ("hot spotid") umbes **50–150 km kaugusel mõlemal pool keskpunkti**. See on AMS Bulletin No. 203 antennisuuna nihete tabeli alus, mille võttis üle W8WN (10° nihe 1500 ja 1800 km trassidel); LZ2HV MSHV kasutab sama kriteeriumi.
+**Allikas:** sporaadiliste meteooride peegeldused koonduvad kahte alasse ("hot spotid") mõlemal pool keskpunkti. J. Richardson (AMS) annab DJ5HG tsiteeritud tabelis (*Die Geometrie von Meteorscatterverbindungen*, 2004) antennisuuna nihke otsesuuna suhtes: **13° 1000 km juures, 11° 1250 km juures, 10° 1500 ja 2000 km juures**. AMS Bulletin No. 203, mille võttis üle W8WN, annab 10° 1500 ja 1800 km juures.
 
-**Valik:** Hot A ja Hot B on punktid kaugusel s keskpunktist M, trassiga risti (s = 150 km, reguleeritav 30–400 km); A vasakul, vaadates oma jaamast korrespondendi poole, B paremal [21]. Jaamast nähtav nihe on ligikaudu [22]:
+**Valik:** Hot A ja Hot B on punktid kaugusel s keskpunktist M, trassiga risti. Kui *auto (AMS)* on märgitud (vaikimisi), tuleneb s Richardsoni tabeli nihkest, lineaarselt interpoleerituna (13° alla 1000 km, 10° üle 2000 km): s = (D/2)·tan(nihe). Märkimata sisestatakse s käsitsi, 30–400 km (MSHV kasutab 150 km); A vasakul, vaadates oma jaamast korrespondendi poole, B paremal [21]. Jaamast nähtav nihe on ligikaudu [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Kontroll:** JN70CN–IN78UO, D = 1710 km: 6,7° kui s = 100 km, **10,0° kui s = 150 km** (sama mis MSHV ja AMS/W8WN), 13,2° kui s = 200 km.
+**Kontroll:** AMS-i tabeliga 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, sama mis varem ja MSHV kasutatud 150 km; lühikestel trassidel toob tabel hot spotid keskpunktile lähemale.
 
 ## Alatiheda jälje sumbumine
 
-**Allikas:** McKinley võrrand alatihedate jälgede jaoks (β = 0, sin α = 1), antennivõimendused välja arvatud; q = elektronide joontihedus, r_e = elektroni klassikaline raadius = 2,818·10⁻¹⁵ m, R1, R2 kaugused jäljest, φ pool hajumisnurgast [36]:
+**Allikas:** McKinley võrrand ja ITU-R soovitus P.843 alatihedate jälgede jaoks (sin α = 1), antennivõimendused välja arvatud; q = elektronide joontihedus, r_e = elektroni klassikaline raadius = 2,818·10⁻¹⁵ m, R1, R2 kaugused jäljest, φ pool hajumisnurgast, β nurk jälje ja trassi tasandi vahel, a₁ algraadiuse tegur, kus r₀ on meetrites ja h kilomeetrites (P.843, võrrandid 4 ja 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Kontroll:** q = 10¹⁴ elektroni/m korral sagedusel 144 MHz: **181–192 dB** vahemikus 600 kuni 2200 km, kooskõlas artikli viidetega 144 MHz kohta: **182 dB minimaalne** (GM8JBJ, Kaiser & Closs 1952 järgi) ja **200 dB keskmine** (OH5IY).
+**Valik:** lingi eelarve ja sumbumiste tabel kasutavad β = 90° (jälg ristub trassi tasandiga, kõige ebasoodsam juhtum: ettevaatlik väärtus) ning eelarve näitab ka parimat juhtumit, β = 0. r₀ võetakse sageduse keskmisel kajakõrgusel, h = 124 − 17 log f (P.843, võrrand 15): 0,76 m 95 km juures 50 MHz jaoks, 0,40 m 87 km juures 144 MHz jaoks, 0,21 m 79 km juures 432 MHz jaoks. 1000 km trassil on a₁ 0,2 dB sagedusel 50 MHz, 0,6 dB sagedusel 144 MHz ja 1,4 dB sagedusel 432 MHz (2,9 dB 600 km juures); DJ5HG fikseeritud 102 km juures oleks see sagedusel 432 MHz umbes 70 dB, st kaja ei oleks üldse.
+
+**Kontroll:** q = 10¹⁴ elektroni/m, jäljed 89,5 km kõrgusel ja β = 0 korral sagedusel 144 MHz: **182–192 dB** vahemikus 600 kuni 2100 km (185 dB 1000 km juures), John Worsnopi **G4BAO** doktoritöös arvutatud vahemikus **172–190 dB**, nagu vahendab GM8JBJ. β = 90° korral kasvab sumbumine 10 dB võrra 600 km juures, 13 dB võrra 1000 km juures ja 16 dB võrra 2100 km juures; OH5IY **200 dB keskmine** jääb kahe juhtumi vahele. GM8JBJ tabeli 182 dB ei ole kinnitus: tabel ei anna sagedust, selle 86,4 dB lõigu kohta on vaba ruumi sumbumine 500 km peal sagedusel 1 MHz (liige 20 log f puudub: 129,6 dB sagedusel 144 MHz) ja selle read annavad kokku 163,8 dB, mitte 182; leht ei ütle ei „minimaalne“ ega „144 MHz“.
 
 ## Lingi eelarve
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Võimendused sisestatakse dBi-des ja kasutatakse dBd-des (dBi − 2,15). Aruanne annab ka varu **OH5IY keskmise sumbumisega** (200 dB sagedusel 144 MHz, skaleeritud λ³ järgi valitud sagedusalale). Artikli viide: vaja on umbes **70 dBm EIRP-d** (−130 dBm + 200 dB, nt umbes 400 W 14 dBi antenni).
+[37–38]. Võimendused sisestatakse ja neid kasutatakse dBi-des: McKinley sumbumine kehtib isotroopsete antennide kohta, seega 2,15 dB dipoolparandust ei lahutata (EIRP = võimsus + võimendus). Aruanne annab ka varu **OH5IY keskmise sumbumisega** (200 dB sagedusel 144 MHz, skaleeritud λ³ järgi valitud sagedusalale). Artikli viide: vaja on umbes **70 dBm EIRP-d** (−130 dBm + 200 dB, nt umbes 400 W 14 dBi antenni).
 
 ## Antenni võimendus ja peaharu
 
 **Võimendus – allikas:** Günter Hoch **DL6WU** kõver pikkade Yagide jaoks poomi pikkuse L funktsioonina, vahendanud W8IO (kehtib alates umbes 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Kontroll L.B. Cebik W4RNL-i NEC-mudelitega sagedusel 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Erinevus ei ületa kunagi **0,1 dB**: võimendus sõltub rohkem poomi pikkusest 
 
 **Peaharu – allikas:** Krausi reegel ümmarguse peaharuga θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Kontroll:** W4RNL-i NEC-mudelid DL6WU Yagide kohta annavad Krausist **5–10 % kitsama horisontaalse peaharu**: 33,8° / 26,4° / 22,6° 12, 19 ja 26 elemendi korral, võrreldes 37,3° / 28,0° / 23,9°. Lihtsad valemid ignoreerivad eesmisi kõrvalharusid (W4RNL, *Long-Boom Yagi Rules of Thumb*). Pikkade poomide korral on vertikaalne peaharu horisontaalsest veidi laiem (14 λ: 18,4° / 18,8°).
 
 **Valik** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Näide: 14 λ Yagi sagedusel 432 MHz → 20,3 dBi, peaharu 18,1° horisontaalselt ja 19,5° vertikaalselt; W4RNL-i mudelid annavad 20,4 dBi ja 18,4° / 18,8°. Need on ligikaudsed reeglid, mis on tuletatud mõnest DL6WU antennist.

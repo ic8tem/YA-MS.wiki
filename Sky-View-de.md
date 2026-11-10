@@ -1,4 +1,4 @@
-[English](Sky-View) · [Italiano](Sky-View-it) · **Deutsch** · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-br) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [ไทย](Sky-View-th) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-tw)
+[English](Sky-View) · [Italiano](Sky-View-it) · **Deutsch** · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-BR) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [ไทย](Sky-View-th) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-TW)
 
 # Himmelsansicht
 
@@ -6,7 +6,9 @@
 
 [![Himmelsansicht](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/de-2_1.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/de-2_1.png)
 
-Dieser Unterreiter (die Himmelsansicht früherer Versionen) zeigt auf einem Bildschirm, **wo** die nutzbaren Spuren jetzt liegen und **wohin** du die Antenne richten sollst. Links die **Draufsicht** der Strecke; rechts die Liste der Ströme, eine kleine Himmelsansicht mit den Radianten, der Text der Berechnung und der **Schnitt** von deiner Antenne aus gesehen. Alles bezieht sich auf die Zeit des Schiebereglers *Zeit der Himmelsansicht* (standardmäßig Echtzeit; ±36 h in Schritten von 15 Minuten).
+Dieser Unterreiter (die Himmelsansicht früherer Versionen) zeigt auf einem Bildschirm, **wo** die nutzbaren Spuren jetzt liegen und **wohin** du die Antenne richten sollst. Links die **Draufsicht** der Strecke; rechts die Liste der Ströme, eine kleine Himmelsansicht mit den Radianten, der Text der Berechnung und der **Schnitt** von deiner Antenne aus gesehen. Alles bezieht sich auf den mit *Berechnungsdatum (UTC)* und dem Schieberegler *Stunden (−12 bis +36 h)* gewählten Zeitpunkt (standardmäßig Echtzeit, in Schritten von 15 Minuten).
+
+Eine **Leiste über der Draufsicht** fasst die Berechnung für diesen Zeitpunkt zusammen: Datum und Uhrzeit (*jetzt* oder Stunden ab jetzt), den **Streckenindex Σ ZHR×η**, den **nützlichsten Strom** mit seiner ZHR und Effektivität (auch in dB bezogen auf die Referenz von DJ5HG, siehe [Effektivitätsberechnung](Efficiency-Calculation-de)), die Zahl der Ströme über dem Horizont und den **empfohlenen Hot** mit seinem Azimut.
 
 In der kleinen Himmelsansicht zeigt eine **orange Linie** durch den Zenit immer die **richtigen Antennenrichtungen**, senkrecht zum Zug des gewählten (oder des günstigsten) Stroms: Radiant-Azimut ±90°, an beiden Enden mit *Antenne NNN°* beschriftet, die Toleranz von ±45° als dünne Linien. Kurze orange Striche am Rand geben die senkrechten Richtungen der anderen nutzbaren Ströme an.
 
@@ -17,7 +19,7 @@ Eine Europakarte von oben gesehen (**O rechts**) mit einer Gradskala ringsum. Di
 | Element | Darstellung |
 |---|---|
 | Strecke / DX | Grüne Linie von deiner Station zur Gegenstation (immer die tatsächliche Großkreisstrecke zwischen den Locatoren) |
-| **Hot A / Hot B** | Punkte 150 km (einstellbar) beiderseits des Mittelpunkts, senkrecht zur Strecke. **Rot = empfohlen**, **rosa = außerhalb der Antennenkeule**, **grau = in der Keule** (mit Warnung) |
+| **Hot A / Hot B** | Punkte beiderseits des Mittelpunkts, senkrecht zur Strecke, im Abstand nach der AMS-Ablagetabelle (oder von Hand eingegeben). **Rot = empfohlen**, **rosa = außerhalb der Antennenkeule**, **grau = in der Keule** (mit Warnung) |
 | Antennenkeule | Die horizontale −3-dB-Keule um den Antennenazimut (Antenne immer auf die Gegenstation gerichtet), beschriftet mit *Keule …°* |
 | Grenzen gem. Zone | Blasse Punkte *Gr. A* / *Gr. B* und die beiden Kreise, an denen der Horizont jeder Station die E-Schicht trifft (siehe [Geometrie](Geometry-and-Path-Loss-de#grenzen-der-gemeinsamen-zone)) |
 | Zug des Stroms | **Gelbe Linie**: Richtung, in der der gewählte (oder der günstigste) Strom über den Himmel zieht, d. h. der Radiant-Azimut |
@@ -34,8 +36,8 @@ Optionen über der Liste der Ströme: **Richtungen Hot A / Hot B**, **Europakart
 
 Für die angezeigte Zeit summiert das Programm über alle Ströme über dem Horizont das Gewicht ZHR × Effektivität, aufgeteilt auf Seite A (Anteil f_A) und Seite B. Die Seite mit dem größeren Gewicht ergibt den empfohlenen Hot, rot gezeichnet:
 
-```
-W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        recommended = side with larger W
+```math
+W_A = \sum \frac{ZHR\,\eta}{100}\,f_A,\qquad W_B = \sum \frac{ZHR\,\eta}{100}\,(1-f_A),\qquad \mathrm{Hot} = \arg\max(W_A,\ W_B)
 ```
 
 *Entscheidung des Programms (Handbuch Gl. 23).* Quelle der Idee: DJ5HG, wiedergegeben von DF5HC (DARC-Vortrag 2018) – je nach Lage des Radianten ist einer der beiden Punkte, HOT-A oder HOT-B, günstiger. Das Drehen um 10–30° zu dieser Seite (Side-Scatter) stammt aus dem Artikel Cerrotta–Sartori.
@@ -44,8 +46,8 @@ W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        re
 
 Für jeden Punkt P der E-Schicht werden die Beiträge aller aktiven Ströme zur Effektivität (gleiche Spiegelbedingung wie bei der [Effektivität](Efficiency-Calculation-de#das-modell)) addiert, gewichtet mit der ZHR. Punkte mit mindestens 3 % des Maximums bilden die PREV-Zonen; jede wird als Ellipse gezeichnet, mit Mittelpunkt = gewichtetes Mittel der Punkte und Achsen = doppelte Streuung.
 
-```
-W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F      PREV: W_P ≥ 0.03 · max W
+```math
+W_P = \sum ZHR\; c_P(\hat{s}),\qquad c_P = 100\,\frac{w_P S_P \max(0,\ \hat{s}\cdot\hat{u}_P)}{\max F},\qquad PREV:\ W_P \ge 0{.}03\,\max W
 ```
 
 *Entscheidung des Programms (Handbuch Gl. 34).* Das ist die praktische Regel: Zieht der Strom von Nord nach Süd, liegen die nutzbaren Spuren im Osten und Westen.
@@ -81,8 +83,8 @@ Daneben der Text der Berechnung: Länge und Azimut der Strecke, Mittelpunkt und 
 
 *SCHNITT - die wahrscheinlichsten Spuren, von der Antenne Richtung Gegenstation gesehen.* Waagerecht der **Azimut bezogen auf Gegenstation** (← A links, B → rechts), senkrecht die **Elevation**. Für jeden Strom werden die 14 stärksten Reflexionspunkte genommen; jede Spur ist ein zum Radianten ausgerichtetes Segment, von 10 km über bis 10 km unter der Spurhöhe (höchstens 60 km pro Seite), dicker, wenn sie wahrscheinlicher ist. Ebenfalls gezeichnet: die Antennenkeule (−3-dB-Kreis um die Keulenelevation), die Gegenstation und Hot A / Hot B.
 
-```
-Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
+```math
+Q = P \pm t_{1/2}\,\hat{s},\qquad t_{1/2} = \min\left(60\ \mathrm{km},\ \frac{10\ \mathrm{km}}{\max(0{.}17,\ |\hat{s}\cdot\hat{u}_P|)}\right)
 ```
 
 *Entscheidung des Programms (Handbuch Gl. 35).*
@@ -93,6 +95,8 @@ Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
 |---|---|
 | **ACHTUNG: Hot A (und/oder Hot B) liegt in der Antennenkeule …** | Der Hot-Spot liegt innerhalb von ±θ/2 um den Antennenazimut (θ = horizontaler Öffnungswinkel bei −3 dB): mit dieser Ausrichtung bereits abgedeckt. Auf der Karte grau markiert. Der empfohlene Hot bleibt rot. |
 | **RADIANT ZU HOCH (über 70°)** | Ein nutzbarer Radiant steht an deiner Station höher als 70°: Die Spuren verlaufen fast senkrecht und reflektieren wenig in Richtung der Strecke (DF5HC, DH9GCD). Dieselben Stunden sind in der [Stundentabelle](Efficiency-Calculation-de#stundentabelle) mit ↑ markiert. |
+| **NIEDRIGER RADIANT ENTLANG DER STRECKE** | Ein aktiver Radiant steht unter 20° und weniger als 30° von der Streckenrichtung entfernt. Die berechnete Effektivität bleibt niedrig (vorsichtig), aber DJ5HG erwartet seltene, starke Reflexionen von streifenden Spuren in Streckenrichtung (Hamburg–Narvik, Quadrantiden, etwa 19 UTC): Zuhören lohnt sich. |
+| **STRECKE JENSEITS DES SPURHORIZONTS** | In Spurhöhe liegt der Streckenmittelpunkt unter dem Horizont beider Stationen (etwa 2120 km bei Spuren in 90 km). Die Warnung nennt die nötige Mindesthöhe der Spuren (etwa 96 km für 2200 km, 105 km für 2300 km): Die Verbindung ist nur mit den höchsten Spuren möglich, und Effektivitäten und Dämpfungen liegen an der Grenze des Modells. |
 | *Keine gemeinsame Zone der E-Schicht* | Die Strecke ist länger als die doppelte Reichweite in Spurhöhe: Die beiden Stationen sehen keinen gemeinsamen Teil der E-Schicht (Einzelsprung unmöglich). |
 | *Kein Hot empfohlen* | Derzeit kaum aktive Ströme. |
 

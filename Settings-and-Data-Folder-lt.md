@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · **Lietuvių** · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · **Lietuvių** · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Nustatymai ir duomenų aplankas
 
@@ -16,7 +16,7 @@ Pakeitus kalbą ar temą, nustatymai išsaugomi, o **langas perkuriamas** toje p
 
 ## Kalba
 
-36 sąsajos kalbos:
+36 sąsajos kalbos, tos pačios kaip YAEC ir E-LAYER ANALYZER (su YAEC bendri terminai išversti vienodai):
 
 | Kalba | Kodas | Failas |
 |---|---|---|
@@ -25,8 +25,8 @@ Pakeitus kalbą ar temą, nustatymai išsaugomi, o **langas perkuriamas** toje p
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ Pakeitus kalbą ar temą, nustatymai išsaugomi, o **langas perkuriamas** toje p
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Pirmą kartą paleista YA-MS naudoja **sistemos kalbą**, jei ji yra viena iš šių, kitu atveju – italų. Skaičiai ir datos atitinka pasirinktą kalbą (pvz., dešimtainis taškas anglų, kablelis italų ir vokiečių kalbomis). Jei vertimo faile teksto trūksta, jis rodomas itališkai. Linux sistemoje japonų kalbai reikia tinkamų šriftų: žr. [Trikčių šalinimas](Troubleshooting-FAQ-lt#linux-japoniškas-tekstas-rodomas-kvadratėliais).
+Pirmą kartą paleista YA-MS naudoja **sistemos kalbą**, jei ji yra viena iš šių, kitu atveju – italų. Skaičiai ir datos atitinka pasirinktą kalbą (pvz., dešimtainis taškas anglų, kablelis italų ir vokiečių kalbomis). Jei vertimo faile teksto trūksta, jis rodomas itališkai. Linux sistemoje kinų, japonų, korėjiečių, arabų, hebrajų, urdu, hindi ir bengalų kalboms reikia tinkamų šriftų (pvz., Noto šeimų): žr. [Trikčių šalinimas](Troubleshooting-FAQ-lt#linux-japoniškas-tekstas-rodomas-kvadratėliais).
 
-Dokumentas [Efektyvumas - paaiškinimas](Efficiency-Explanation-lt) ir skaičiavimų vadovas yra italų kalba.
+Dokumentas [Efektyvumas - paaiškinimas](Efficiency-Explanation-lt) rodomas sąsajos kalba; skaičiavimų vadovas yra `doc/` (italų kalba) ir `doc/manuali/` (kitomis 35 kalbomis).
 
 ## Spalvų schemos
 
@@ -130,7 +130,7 @@ Paprastas tekstas, po vieną `key=value` eilutėje (eilutės, prasidedančios `#
 | `elevazione_lobo_gradi` | 0 | Lapelio elevacija (°) |
 | `boom_m` | 4.6 | Yagi strėlės ilgis (m) |
 | `hot_spot_km` | 150 | Hot A / Hot B atstumas nuo vidurio taško (30–400 km) |
-| `lingua` | sistemos / `it` | Kalbos kodas (`it`, `en`, `de`, `lt`, … – 36 kodai, žr. [Kalba](#kalba)) |
+| `lingua` | sistemos / `it` | Kalbos kodas (vienas iš 36 aukščiau nurodytų kodų, pvz., `it`, `en`, `de`) |
 | `tema` | `chiaro` | Spalvų schema: `chiaro` (Šviesi), `scuro` (Naktis), `nero` (Juoda), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteoro pėdsakas) |
 | `carattere_pct` | 100 | Šrifto dydis (100–300 %) |
 | `comandi_visibili` | 1 | 1 = valdymo eilutės rodomos, 0 = suskleistos |

@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · **Nederlands** · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · **Nederlands** · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Zwermen
 
@@ -22,7 +22,8 @@ De zwermcatalogus die alle berekeningen gebruiken: **45 zwermen** uit de **IMO M
 | v km/s, r | Geocentrische snelheid en populatie-index |
 | ZHR | ZHR op het maximum (*var.* = variabel) |
 | Type | *visueel* of *radio, overdag* |
-| Vandaag actief | *ja* als de zwerm nu actief is |
+
+De zwermen die **vandaag (UTC) actief** zijn, worden gemarkeerd met een gele waas en vetgedrukte tekst.
 
 ## Volgend maximum
 
@@ -38,9 +39,8 @@ De catalogus bevat de **kleine zwermen** uit de IMO-lijst – bijvoorbeeld de Ok
 
 ## Activiteitsprofiel en verschuiving van de radiant
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 en λ_max uit de IMO-kalender; de hellingen B (verschillend voor en na het maximum) en de dagelijkse verschuivingen dα/dλ, dδ/dλ zijn **werkwaarden** die in `data/sciami.csv` staan (de IMO-tabel met radiantverschuivingen is nog niet ingevoerd). *Vgl. 9 en 13 van de handleiding.* De positie van de Antihelion-bron wordt lineair geïnterpoleerd tussen de data van IMO-tabel 6 (`data/ant_radiante.csv`; actief van 10 december tot 20 september, ZHR ongeveer 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 en λ_max uit de IMO-kalender; de hellingen B (verschillend vo
 
 `data/sciami.csv` is een gewoon tekstbestand (scheidingsteken `;`) dat je kunt bewerken: code, naam, begin en einde (MM-DD), λ max, R.K., Decl., verschuivingen, v, r, ZHR, B voor/na, type (V visueel, R radio overdag). Als een regel fout is, toont het programma bij het opstarten een melding en negeert de regel.
 
-Bronnen: International Meteor Organization – Meteor Shower Calendar 2026 en 2027, [www.imo.net](https://www.imo.net) (tabellen 5, 6 en 7); Philip G0ISW (maximale radio-uurtellingen); Rossano IZ5TEK (scattertek).
+Bronnen: International Meteor Organization – Meteor Shower Calendar 2026 en 2027, [www.imo.net](https://www.imo.net) (tabellen 5, 6 en 7); Rossano IZ5TEK (scattertek).

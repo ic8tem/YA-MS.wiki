@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · **Eesti** · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · **Eesti** · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Alustamine
 
@@ -26,14 +26,15 @@ Sakkide kohal on kolm juhtnuppude rida, mis kehtivad kõigil sakkidel. Paremal �
 | **Jälgede kõrgus km** + **radarilt** | Meteoorijälgede kõrgus (vaikimisi 90 km). Kui *radarilt* on märgitud, kasutatakse Collmi radari mõõdetud sagedaseimat kõrgust (moodi); vt [Radari voog](Radar-Flux-et). |
 | **Peaharu elevatsioon °** | Sinu antenni peaharu madalaim elevatsioon (0° = horisont). Kasutatakse ainult neid E-kihi punkte, mida mõlemad jaamad näevad sellest elevatsioonist kõrgemal. |
 | **Yagi antenn: poom m** | Sinu Yagi poomi pikkus. Programm näitab pikkust λ-des, võimendust (DL6WU kõver) ja −3 dB peaharu horisontaalselt ja vertikaalselt; vt [Geomeetria ja sumbumine](Geometry-and-Path-Loss-et#antenni-võimendus-ja-peaharu). Alla 2 λ on hinnang ebatäpne. |
-| **Hot spot keskpunktist km** | Hot A ja Hot B kaugus keskpunktist, 30–400 km (vaikimisi 150 km, nagu AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot keskpunktist km** + **auto (AMS)** | Hot A ja Hot B kaugus keskpunktist. Kui *auto (AMS)* on märgitud (vaikimisi), järgib see J. Richardsoni (AMS) antennisuuna nihete tabelit, mida tsiteerib DJ5HG: 13° 1000 km juures, 11° 1250 km juures, 10° 1500 ja 2000 km juures (umbes 115, 121, 132 ja 176 km keskpunktist). Eemalda märge, et sisestada 30–400 km käsitsi (MSHV kasutab 150 km). |
 
 **Rida 3 – aeg**
 
 | Juhtnupp | Mida see teeb |
 |---|---|
 | **Aeg** | UTC kell. |
-| **Taevavõlvi aeg (±36 h)** | Nihutab [Taevavõlvi](Sky-View-et) ja saki [GRAVESi radar](GRAVES-Radar-et) kuni 36 tundi tagasi või edasi, 15-minutiliste sammudega. |
+| **Arvutuse kuupäev (UTC)** | Päev, mille kohta tehakse arvutus sakkidel [Prognoosarvutus](Sky-View-et) ja [GRAVESi radar](GRAVES-Radar-et) (vaikimisi tänane), praegusel kellaajal. |
+| **Tunnid (−12 kuni +36 h)** | Nihutab arvutuse hetke vahemikus 12 tundi enne kuni 36 tundi pärast seda kellaaega, 15-minutiliste sammudega. Kõrval: *Arvutus ajale: praegu* või *Arvutus ajale: dd/mm hh:mm UTC*. |
 | **Reaalaeg** | Tagasi praegusesse hetke. |
 | **Päev 24 h tabeli jaoks (UTC)** | Päev, mida näidatakse sakil [Efektiivsuse arvutus](Efficiency-Calculation-et) ja GRAVESi ajateljel. |
 

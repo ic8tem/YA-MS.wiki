@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · **Eesti** · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · **Eesti** · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Seaded ja andmekaust
 
@@ -16,7 +16,7 @@ Keele või teema vahetamine salvestab seaded ja **ehitab akna uuesti üles** sam
 
 ## Keel
 
-36 kasutajaliidese keelt:
+36 kasutajaliidese keelt, samad mis YAEC-is ja E-LAYER ANALYZER-is (YAEC-iga ühised terminid on tõlgitud samamoodi):
 
 | Keel | Kood | Fail |
 |---|---|---|
@@ -25,8 +25,8 @@ Keele või teema vahetamine salvestab seaded ja **ehitab akna uuesti üles** sam
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ Keele või teema vahetamine salvestab seaded ja **ehitab akna uuesti üles** sam
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Esimesel käivitusel kasutab YA-MS **süsteemi keelt**, kui see on üks neist, muidu itaalia keelt. Numbrid ja kuupäevad järgivad valitud keelt (nt inglise keeles kümnendpunkt, itaalia ja saksa keeles koma). Tõlkefailist puuduv tekst kuvatakse itaalia keeles. Linuxis vajab jaapani keel sobivaid fonte: vt [Tõrkeotsing](Troubleshooting-FAQ-et#linux-jaapani-tekst-kuvatakse-kastikestena).
+Esimesel käivitusel kasutab YA-MS **süsteemi keelt**, kui see on üks neist, muidu itaalia keelt. Numbrid ja kuupäevad järgivad valitud keelt (nt inglise keeles kümnendpunkt, itaalia ja saksa keeles koma). Tõlkefailist puuduv tekst kuvatakse itaalia keeles. Linuxis vajavad hiina, jaapani, korea, araabia, heebrea, urdu, hindi ja bengali keel sobivaid fonte (nt Noto perekonnad): vt [Tõrkeotsing](Troubleshooting-FAQ-et#linux-jaapani-tekst-kuvatakse-kastikestena).
 
-Dokument [Efektiivsus - selgitus](Efficiency-Explanation-et) ja arvutusjuhend on itaalia keeles.
+Dokument [Efektiivsus - selgitus](Efficiency-Explanation-et) järgib kasutajaliidese keelt; arvutusjuhend on kaustas `doc/` (itaalia keeles) ja `doc/manuali/` (ülejäänud 35 keeles).
 
 ## Värviskeemid
 
@@ -130,7 +130,7 @@ Lihttekst, üks `key=value` rea kohta (märgiga `#` või `;` algavad read on kom
 | `elevazione_lobo_gradi` | 0 | Peaharu elevatsioon (°) |
 | `boom_m` | 4.6 | Yagi poomi pikkus (m) |
 | `hot_spot_km` | 150 | Hot A / Hot B kaugus keskpunktist (30–400 km) |
-| `lingua` | süsteem / `it` | Keele kood (`it`, `en`, `de`, `et`, … – 36 koodi, vt [Keel](#keel)) |
+| `lingua` | süsteem / `it` | Keele kood (üks ülaltoodud 36 koodist, nt `it`, `en`, `de`) |
 | `tema` | `chiaro` | Värviskeem: `chiaro` (Hele), `scuro` (Öö), `nero` (Must), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Meteoorijälg) |
 | `carattere_pct` | 100 | Fondi suurus (100–300 %) |
 | `comandi_visibili` | 1 | 1 = juhtnuppude read nähtaval, 0 = peidetud |

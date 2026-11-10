@@ -1,4 +1,4 @@
-[English](Installation) · [Italiano](Installation-it) · [Deutsch](Installation-de) · [Nederlands](Installation-nl) · [Français](Installation-fr) · [Español](Installation-es) · [Português](Installation-pt) · [Português (Brasil)](Installation-pt-br) · [Dansk](Installation-da) · **Norsk** · [Svenska](Installation-sv) · [Íslenska](Installation-is) · [Eesti](Installation-et) · [Lietuvių](Installation-lt) · [Latviešu](Installation-lv) · [Polski](Installation-pl) · [Čeština](Installation-cs) · [Magyar](Installation-hu) · [Română](Installation-ro) · [Ελληνικά](Installation-el) · [Русский](Installation-ru) · [Українська](Installation-uk) · [Türkçe](Installation-tr) · [Afrikaans](Installation-af) · [العربية](Installation-ar) · [עברית](Installation-he) · [اردو](Installation-ur) · [हिन्दी](Installation-hi) · [বাংলা](Installation-bn) · [Bahasa Indonesia](Installation-id) · [Tagalog](Installation-tl) · [ไทย](Installation-th) · [日本語](Installation-ja) · [한국어](Installation-ko) · [中文](Installation-zh) · [中文 (繁體)](Installation-zh-tw)
+[English](Installation) · [Italiano](Installation-it) · [Deutsch](Installation-de) · [Nederlands](Installation-nl) · [Français](Installation-fr) · [Español](Installation-es) · [Português](Installation-pt) · [Português (Brasil)](Installation-pt-BR) · [Dansk](Installation-da) · **Norsk** · [Svenska](Installation-sv) · [Íslenska](Installation-is) · [Eesti](Installation-et) · [Lietuvių](Installation-lt) · [Latviešu](Installation-lv) · [Polski](Installation-pl) · [Čeština](Installation-cs) · [Magyar](Installation-hu) · [Română](Installation-ro) · [Ελληνικά](Installation-el) · [Русский](Installation-ru) · [Українська](Installation-uk) · [Türkçe](Installation-tr) · [Afrikaans](Installation-af) · [العربية](Installation-ar) · [עברית](Installation-he) · [اردو](Installation-ur) · [हिन्दी](Installation-hi) · [বাংলা](Installation-bn) · [ไทย](Installation-th) · [Bahasa Indonesia](Installation-id) · [Tagalog](Installation-tl) · [日本語](Installation-ja) · [한국어](Installation-ko) · [中文](Installation-zh) · [中文 (繁體)](Installation-zh-TW)
 
 # Installasjon
 
@@ -9,11 +9,14 @@ Alle pakkene ligger på siden **[Releases](https://github.com/ic8tem/YA-MS/relea
 | Windows (64-bit) | `YA-MS-x.y.z-windows-x64-setup.exe` (installasjonsprogram) | `C:\YA-MS` |
 | Windows (64-bit), portabel | `YA-MS-x.y.z-windows-x64-portatile.zip` | en hvilken som helst mappe der du har skrivetilgang |
 | Windows (32-bit, Windows 10/11) | `YA-MS-x.y.z-windows-x86-setup.exe` eller `...-windows-x86-portatile.zip` | `C:\YA-MS` |
-| Linux (64-bit) | `YA-MS-x.y.z-linux-x64.tar.gz` | `~/YA-MS` |
+| Linux (64-bit): Debian, Ubuntu, Mint | `ya-ms_x.y.z_amd64.deb` | `~/YA-MS` (kopieres dit ved første oppstart) |
+| Linux (64-bit), alle distribusjoner | `YA-MS-x.y.z-linux-x64.tar.gz` (portabel eller med `./installa.sh`) | `~/YA-MS` eller en hvilken som helst mappe |
 | Raspberry Pi 3/4/5, 400/500 (Raspberry Pi OS 64-bit) | `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` | `~/YA-MS` |
 | Raspberry Pi 2/3/4 (Raspberry Pi OS 32-bit) | `YA-MS-x.y.z-raspberry-pi-32bit.tar.gz` | `~/YA-MS` |
+| Raspberry Pi, Debian-pakke | `ya-ms_x.y.z_arm64.deb` (64-bit) eller `ya-ms_x.y.z_armhf.deb` (32-bit) | `~/YA-MS` (kopieres dit ved første oppstart) |
 | macOS, Apple silicon (M1/M2/M3/M4) | `YA-MS-x.y.z-mac-apple-silicon.dmg` | `~/YA-MS` |
 | macOS, Intel | `YA-MS-x.y.z-mac-intel.dmg` | `~/YA-MS` |
+| macOS, bare programmet | `YA-MS-x.y.z-mac-apple-silicon-app.zip` eller `...-mac-intel-app.zip` | mappen der du pakker ut `YA-MS.app` |
 
 **Programmet og `data`-mappen hører alltid sammen** i YA-MS-mappen: alle data og innstillinger ligger der (ingen AppData, ingen systemmapper). Se [Innstillinger og datamappe](Settings-and-Data-Folder-nb).
 
@@ -36,6 +39,16 @@ Pakk ut `YA-MS-x.y.z-windows-x64-portatile.zip` der du vil (en mappe med skrivet
    ```
 3. Skriptet kopierer YA-MS til **`~/YA-MS`** (root trengs ikke) og legger **YA-MS** til i programmenyen (kategori *HamRadio*). Du kan også starte det med `~/YA-MS/YA-MS`.
 
+### Debian-pakke (.deb)
+På Debian, Ubuntu, Mint og Raspberry Pi OS kan du i stedet installere `ya-ms_x.y.z_amd64.deb` (`_arm64.deb` / `_armhf.deb` på Raspberry Pi):
+```sh
+sudo apt install ./ya-ms_x.y.z_amd64.deb
+```
+Pakken legger programmet i `/opt/ya-ms` og legger **YA-MS** til i menyen. Ved første oppstart (og etter hver nye versjon) kopierer det seg selv til **`~/YA-MS`** og kjører derfra, slik at mappen `data` blir liggende ved siden av programmet og innstillingene dine beholdes.
+
+### Portabel
+`.tar.gz`-filen fungerer også uten installasjon: pakk den ut et sted der du har skrivetilgang, og kjør `./YA-MS` fra den mappen.
+
 For japansk tekst kan du trenge Noto CJK-skriftene: se [Feilsøking](Troubleshooting-FAQ-nb#linux-japansk-tekst-vises-som-firkanter).
 
 ## Raspberry Pi
@@ -51,6 +64,8 @@ Samme framgangsmåte som for Linux: pakk ut `YA-MS-x.y.z-raspberry-pi-64bit.tar.
 1. Velg riktig fil: `-mac-apple-silicon.dmg` for M1/M2/M3/M4-prosessorer, `-mac-intel.dmg` for Intel-Macer.
 2. Åpne `.dmg`-filen, **høyreklikk på «Installa YA-MS.command» → Åpne** og bekreft.
 3. Skriptet kopierer `YA-MS.app` til **`~/YA-MS`** og åpner det.
+
+Alternativt inneholder `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` bare `YA-MS.app`: pakk den ut i en mappe du velger selv (med skrivetilgang); mappen `data` opprettes ved siden av `YA-MS.app`. Første gang: høyreklikk → **Åpne**.
 
 Programmet er ikke signert av Apple, så første gang ber macOS om bekreftelse; se [Feilsøking](Troubleshooting-FAQ-nb#macos-kan-ikke-åpnes-fordi-det-er-fra-en-ukjent-utvikler).
 
@@ -72,6 +87,6 @@ Installasjonspakkene lages av GitHub Actions (`.github/workflows/build.yml`) ved
 dotnet publish YA-MS.csproj -c Release -r win-x64 --self-contained true     # eller linux-x64, linux-arm64, linux-arm, osx-arm64
 ```
 
-Dokumentene genereres på nytt med `tools/build_spiegazione.py data` og `node tools/build_manuale.js doc/YA-MS_manuale_calcoli.docx`.
+Dokumentene (alle språk) genereres på nytt med `tools/build_documenti.sh`.
 
 Neste: [Komme i gang](Getting-Started-nb).

@@ -1,4 +1,4 @@
-[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-br) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · **Lietuvių** · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [ไทย](Credits-and-Thanks-th) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-tw)
+[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-BR) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · **Lietuvių** · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [ไทย](Credits-and-Thanks-th) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · [中文](Credits-and-Thanks-zh) · [中文 (繁體)](Credits-and-Thanks-zh-TW)
 
 # Autorystė ir padėkos
 
@@ -24,10 +24,9 @@ YA-MS remiasi daugelio radijo mėgėjų, mokslininkų ir institucijų darbu. Duo
 | **VK5DJ** John Drew | Yagi Calculator |
 | **W8WN** Shelby | Optimali elevacija ir antenos nuokrypiai (AMS Bulletin 203 lentelė) |
 | **LZ2HV** | MSHV: Hot A / Hot B atskaitos taškas |
-| **GM8JBJ** John | Meteor scatter slopinimas (182 dB mažiausias) |
+| **GM8JBJ** John | Meteor scatter slopinimas; nurodo **G4BAO** John Worsnop apskaičiuotus 172–190 dB |
 | **PE1ITR** Rob Hardenberg | GRAVES radaras: sektoriai, žingsniai ir pluošto laikas (DUBUS 4/2007, atnaujinimas 2021) |
 | **DL1DBC** | Swan Meteor Skyview, dangaus skliauto grafikos pavyzdys |
-| **G0ISW** Philip | Didžiausi radijo valandiniai dažniai |
 | **IZ5TEK** Rossano | Srautų duomenys (scattertek) |
 | G3WZT, DH8BQA, WB2FKO, IU6GIR | Kiti straipsnio šaltiniai |
 

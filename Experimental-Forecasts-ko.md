@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · **한국어** · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · **한국어** · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # 예보 실험 적용
 
@@ -27,17 +27,16 @@
 
 ## 레이더에서 아마추어 밴드로
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**출처:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, 2025년 5월 – 반사의 수와 세기는 **λ³**, 지속 시간은 **λ²**에 비례합니다(432 MHz는 144 MHz보다 14–15 dB 낮고 지속 시간은 1/9). **검증:** λ³ 의존성은 McKinley의 저밀도 흔적 식과 같습니다. k = 3이면 Collm의 1000 유성/시간은 **144 MHz에서 약 16 반사/시간**이 됩니다. 143.050 MHz로 GRAVES를 듣는 RMOB 관측자는 보통 **시간당 20–140 에코**를 셉니다(RMOB 회보, 2018년 6월): 자릿수는 맞으며, 그 차이가 국 계수 K입니다. (매뉴얼 식 44–45.)
+**출처:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, 2025년 5월 – 반사의 수와 세기는 **λ³**, 지속 시간은 **λ²**에 비례합니다(432 MHz는 144 MHz보다 14–15 dB 낮고 지속 시간은 1/9). **검증:** McKinley의 식에서 λ³은 저밀도 흔적 하나의 전력이지 흔적의 수가 아닙니다. 질량 지수 2에서 고정 임계값을 넘는 흔적의 수는 대략 λ^1.5에 비례합니다(IZ5TEK; OH5IY). 프로그램은 SM6FHZ의 경험 규칙인 k = 3을 유지하며 이를 밝힙니다. 내 국에 맞는 k는 RMOB와의 비교에서 얻습니다. 전방 산란에서는 지속 시간도 sec²φ에 따라 늘어납니다(McKinley; OH5IY): Collm은 후방 산란(φ = 0)으로 측정하므로, 예보는 경로 중간점에서의 sec²φ를 곱합니다(60°에서 ×4, 70°에서 ×8.5, 80°에서 ×33). k = 3이면 Collm의 1000 유성/시간은 **144 MHz에서 약 16 반사/시간**이 됩니다. 143.050 MHz로 GRAVES를 듣는 RMOB 관측자는 보통 **시간당 20–140 에코**를 셉니다(RMOB 회보, 2018년 6월): 자릿수는 맞으며, 그 차이가 국 계수 K입니다. (매뉴얼 식 44–45.)
 
 ## 향후 24시간
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **지속성(persistence):** 전날(없으면 이틀 전) 같은 시각의 환산값을 **경로 유성우 지수** I(Σ ZHR × 효율, [효율 계산](Efficiency-Calculation-ko#모델) 참조)의 변화로 보정합니다. 상수 10은 산발 배경을 나타내며 지수가 작을 때 보정을 제한합니다. *프로그램의 선택 (매뉴얼 식 47).*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **지수 맞추기.** K = 1로 두고, 공통 시간(최소 3시간)에 대한 RMOB/Collm 비의 중앙값으로부터:
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *프로그램의 선택 (매뉴얼 식 46).* 대화 상자에 공통 시간, 비의 중앙값, k가 표시됩니다. **예**를 누르면 k를 적용(하고 K = 1로 설정)하고, **아니오**를 누르면 k = 3을 유지합니다. 이 경우 같은 대화 상자에 제시된 값으로 K를 직접 조정하세요.

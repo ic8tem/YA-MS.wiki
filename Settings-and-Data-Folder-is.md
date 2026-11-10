@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · **Íslenska** · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · **Íslenska** · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Stillingar og gagnamappa
 
@@ -16,7 +16,7 @@ Hægra megin á flipastikunni, frá hægri til vinstri:
 
 ## Tungumál
 
-36 viðmótstungumál:
+36 viðmótstungumál, þau sömu og í YAEC og E-LAYER ANALYZER (hugtök sem eru sameiginleg með YAEC eru þýdd á sama hátt):
 
 | Tungumál | Kóði | Skrá |
 |---|---|---|
@@ -25,8 +25,8 @@ Hægra megin á flipastikunni, frá hægri til vinstri:
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ Hægra megin á flipastikunni, frá hægri til vinstri:
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Við fyrstu ræsingu notar YA-MS **tungumál kerfisins** ef það er eitt af þessum, annars ítölsku. Tölur og dagsetningar fylgja völdu tungumáli (t.d. tugapunktur á ensku, tugakomma á ítölsku og þýsku). Texti sem vantar í þýðingarskrá birtist á ítölsku. Á Linux þarf japanska viðeigandi letur: sjá [Úrræðaleit](Troubleshooting-FAQ-is#linux-japanskur-texti-birtist-sem-kassar).
+Við fyrstu ræsingu notar YA-MS **tungumál kerfisins** ef það er eitt af þessum, annars ítölsku. Tölur og dagsetningar fylgja völdu tungumáli (t.d. tugapunktur á ensku, tugakomma á ítölsku og þýsku). Texti sem vantar í þýðingarskrá birtist á ítölsku. Á Linux þurfa kínverska, japanska, kóreska, arabíska, hebreska, úrdú, hindí og bengalska viðeigandi letur (t.d. Noto-fjölskyldurnar): sjá [Úrræðaleit](Troubleshooting-FAQ-is#linux-japanskur-texti-birtist-sem-kassar).
 
-Skjalið [Nýtni - skýringar](Efficiency-Explanation-is) og reiknihandbókin eru á ítölsku.
+Skjalið [Nýtni - skýringar](Efficiency-Explanation-is) fylgir tungumáli viðmótsins; reiknihandbókin er í `doc/` (ítalska) og `doc/manuali/` (hin 35 tungumálin).
 
 ## Litaþemu
 
@@ -130,7 +130,7 @@ Venjulegur texti, eitt `lykill=gildi` á hverja línu (línur sem byrja á `#` e
 | `elevazione_lobo_gradi` | 0 | Hæðarhorn geisla (°) |
 | `boom_m` | 4.6 | Lengd bómu Yagi-loftnetsins (m) |
 | `hot_spot_km` | 150 | Fjarlægð Hot A / Hot B frá miðpunkti (30–400 km) |
-| `lingua` | kerfi / `it` | Tungumálakóði (`it`, `en`, `de`, `is`, … – 36 kóðar, sjá [Tungumál](#tungumál)) |
+| `lingua` | kerfi / `it` | Tungumálakóði (einn af 36 kóðunum hér að ofan, t.d. `it`, `en`, `de`) |
 | `tema` | `chiaro` | Litaþema: `chiaro` (Ljóst), `scuro` (Nótt), `nero` (Svart), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Loftsteinaslóð) |
 | `carattere_pct` | 100 | Leturstærð (100–300 %) |
 | `comandi_visibili` | 1 | 1 = raðir stýringa sýndar, 0 = samanfelldar |

@@ -1,4 +1,4 @@
-[English](Showers) · **Italiano** · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · **Italiano** · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Sciami
 
@@ -22,7 +22,8 @@ Il catalogo degli sciami usato da tutti i calcoli: **45 sciami** dall'**IMO Mete
 | v km/s, r | Velocità geocentrica e indice di popolazione |
 | ZHR | ZHR al massimo (*var.* = variabile) |
 | Tipo | *visuale* oppure *radio, diurno* |
-| Attivo oggi | *sì* quando lo sciame è attivo adesso |
+
+Gli sciami **attivi oggi (UTC)** sono evidenziati con un velo giallo e testo in grassetto.
 
 ## Prossimo massimo
 
@@ -38,9 +39,8 @@ Il catalogo comprende gli **sciami minori** dell'elenco IMO – per esempio le C
 
 ## Profilo di attività e spostamento del radiante
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 e λ_max dal calendario IMO; le pendenze B (diverse prima e dopo il massimo) e gli spostamenti giornalieri dα/dλ, dδ/dλ sono **valori di lavoro** scritti in `data/sciami.csv` (la tabella degli spostamenti dell'IMO non è ancora stata inserita). *Eq. 9 e 13 del manuale.* La posizione della Sorgente Antielio è interpolata linearmente tra le date della tabella 6 dell'IMO (`data/ant_radiante.csv`; attiva dal 10 dicembre al 20 settembre, ZHR circa 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 e λ_max dal calendario IMO; le pendenze B (diverse prima e do
 
 `data/sciami.csv` è un semplice file di testo (separatore `;`) che puoi modificare: sigla, nome, inizio e fine (MM-GG), λ max, A.R., Decl., spostamenti, v, r, ZHR, B prima/dopo, tipo (V visuale, R radio diurno). Se una riga è sbagliata il programma mostra un messaggio all'avvio e la ignora.
 
-Fonti: International Meteor Organization – Meteor Shower Calendar 2026 e 2027, [www.imo.net](https://www.imo.net) (tabelle 5, 6 e 7); Philip G0ISW (tassi orari radio massimi); Rossano IZ5TEK (scattertek).
+Fonti: International Meteor Organization – Meteor Shower Calendar 2026 e 2027, [www.imo.net](https://www.imo.net) (tabelle 5, 6 e 7); Rossano IZ5TEK (scattertek).

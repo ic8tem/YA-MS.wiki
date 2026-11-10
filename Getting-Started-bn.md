@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · **বাংলা** · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · **বাংলা** · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # শুরু করা
 
@@ -26,14 +26,15 @@
 | **উল্কা-রেখার উচ্চতা km** + **রাডার থেকে** | উল্কা-রেখার উচ্চতা (ডিফল্ট 90 km)। *রাডার থেকে* টিক দেওয়া থাকলে Collm রাডারে মাপা সর্বাধিক ঘটিত উচ্চতা (মোড) ব্যবহৃত হয়; দেখুন [রাডার ফ্লাক্স](Radar-Flux-bn)। |
 | **লোবের এলিভেশন °** | আপনার অ্যান্টেনা-লোবের সর্বনিম্ন এলিভেশন (0° = দিগন্ত)। E স্তরের কেবল সেই বিন্দুগুলো ব্যবহৃত হয় যেগুলো দুই স্টেশনই এই এলিভেশনের ওপরে দেখে। |
 | **ইয়াগি অ্যান্টেনা: বুম m** | আপনার ইয়াগির বুমের দৈর্ঘ্য। প্রোগ্রামটি দৈর্ঘ্য λ-এ, গেইন (DL6WU বক্ররেখা) এবং অনুভূমিক ও উল্লম্ব −3 dB লোব দেখায়; দেখুন [জ্যামিতি ও পথ ক্ষয়](Geometry-and-Path-Loss-bn#অ্যান্টেনার-গেইন-ও-লোব)। 2 λ-এর নিচে অনুমানটি মোটামুটি। |
-| **মধ্যবিন্দু থেকে হট স্পট km** | মধ্যবিন্দু থেকে Hot A ও Hot B-র দূরত্ব, 30–400 km (ডিফল্ট 150 km, AMS Bulletin 203 / W8WN / MSHV-এর মতো)। |
+| **মধ্যবিন্দু থেকে হট স্পট km** + **auto (AMS)** | মধ্যবিন্দু থেকে Hot A ও Hot B-র দূরত্ব। *auto (AMS)* টিক দেওয়া থাকলে (ডিফল্ট) এটি DJ5HG-এর উদ্ধৃত J. Richardson (AMS)-এর অ্যান্টেনা-বিচ্যুতি টেবিল অনুসরণ করে: 1000 km-এ 13°, 1250 km-এ 11°, 1500 ও 2000 km-এ 10° (মধ্যবিন্দু থেকে প্রায় 115, 121, 132 ও 176 km)। হাতে 30–400 km দিতে টিক তুলে দিন (MSHV 150 km ব্যবহার করে)। |
 
 **সারি 3 – সময়**
 
 | নিয়ন্ত্রণ | কী করে |
 |---|---|
 | **সময়** | UTC ঘড়ি। |
-| **আকাশ-গম্বুজের সময় (±36 h)** | [আকাশ-গম্বুজ](Sky-View-bn) ও [GRAVES রাডার](GRAVES-Radar-bn) ট্যাবকে 15 মিনিটের ধাপে সর্বোচ্চ 36 ঘণ্টা পেছনে বা সামনে সরায়। |
+| **গণনার তারিখ (UTC)** | [পূর্বাভাস গণনা](Sky-View-bn) ও [GRAVES রাডার](GRAVES-Radar-bn)-এর জন্য গণনার দিন (ডিফল্ট আজ), দিনের বর্তমান সময়ে। |
+| **ঘণ্টা (−12 থেকে +36 h)** | গণনার মুহূর্তকে 15 মিনিটের ধাপে ওই সময়ের 12 ঘণ্টা আগে থেকে 36 ঘণ্টা পর পর্যন্ত সরায়। পাশে দেখায়: *গণনার জন্য: এখন* অথবা *গণনার জন্য: dd/mm hh:mm UTC*। |
 | **প্রকৃত সময়** | বর্তমানে ফিরে আসে। |
 | **24 h টেবিলের দিন (UTC)** | [দক্ষতার হিসাব](Efficiency-Calculation-bn) ও GRAVES সময়রেখায় দেখানো দিন। |
 

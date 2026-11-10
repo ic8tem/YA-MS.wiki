@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · **日本語** · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · **日本語** · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # 出典
 
@@ -12,7 +12,7 @@
 
 | 出典 | 用途 |
 |---|---|
-| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (イタリア語の記事、第 7 版) | 約 90 km の E 層の流星痕 (SKiYMET レーダー)、地球半径 6372.7955 km、仰角の式、Hot A / Hot B、サイドスキャッター 10–30°、パス損失 182–200 dB、最小信号 −130 dBm、IARU のピング継続時間、06 UTC の散在流星のピーク |
+| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (イタリア語の記事、第 7 版) | 約 90 km の E 層の流星痕 (SKiYMET レーダー)、地球半径 6372.7955 km、仰角の式、Hot A / Hot B、サイドスキャッター 10–30°、パス損失、最小信号 −130 dBm、IARU のピング継続時間、06 UTC の散在流星のピーク |
 
 ## 効率の計算と理論
 
@@ -22,7 +22,7 @@
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61、qsl.net/dl5mcg | 4 つの固定方向での効率 (比較用) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*、45th Nordic VUSHF、2025 年 5 月 | λ³ / λ² 則、中間点、最良方向 (放射点方位 ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*、McGraw-Hill、1961 | 鏡面反射、アンダーデンス流星痕の式 |
-| John **GM8JBJ** – Meteor scatter path loss、hamradio.engineering (Kaiser & Closs 1952 より) | 最小パス損失 182 dB |
+| John **GM8JBJ** – Meteor scatter path loss、hamradio.engineering (Kaiser & Closs 1952 より) | John Worsnop **G4BAO** が計算した 172–190 dB のパス損失 (博士論文)。パスに沿った流星痕では約 6 dB 少ない。そのページ自体の 182 dB の表は使っていません ([幾何と損失](Geometry-and-Path-Loss-ja) を参照) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (AMS Bulletin 203 の偏差表) | 最適な仰角とオフセット、50–150 km のホットスポット |
 | **LZ2HV** – MSHV | Hot A / Hot B (比較用; マニュアル内) |
 | Klaus von der Heide **DJ5HG** – QTFGUI と "QTFGUI Help" マニュアル (2007) | 円錐散乱則; モデルの検証に使ったしぶんぎ座流星群でのハンブルク – バルセロナの試験例 |
@@ -38,7 +38,6 @@
 | 出典 | 用途 |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (および 2027)、www.imo.net、表 5、6、7 | 放射点、λ max、v、r、ZHR、反太陽源、極大の日時 |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | 電波観測の最大時間流星数 |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | 流星群データ |
 
 ## リアルタイム レーダーデータ

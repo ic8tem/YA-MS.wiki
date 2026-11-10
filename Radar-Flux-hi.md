@@ -1,4 +1,4 @@
-[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-br) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · **हिन्दी** · [বাংলা](Radar-Flux-bn) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [ไทย](Radar-Flux-th) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-tw)
+[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-BR) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · [العربية](Radar-Flux-ar) · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · **हिन्दी** · [বাংলা](Radar-Flux-bn) · [ไทย](Radar-Flux-th) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-TW)
 
 # रडार फ्लक्स
 
@@ -35,8 +35,8 @@ Collm ग्राफ़ (720 × 720 पिक्सेल, शुद्ध र�
 2. हर अक्षर की तुलना ग्राफ़ के डॉट-मैट्रिक्स फ़ॉन्ट से करके सबसे ऊँचे टिक और शून्य के **लेबल पढ़ता है**;
 3. हर घंटे i (0–47, कल और आज) के लिए केंद्र स्तंभ लेता है और ऊपर से पहला सियान पिक्सेल, y:
 
-```
-x_i = 101 + (i + 0.5)·(676 − 101)/48        N = (y0 − y)·N_top / (y0 − y_top)   meteors/hour
+```math
+x_i = 101 + (i+0{.}5)\,\frac{676-101}{48},\qquad N = (y_0-y)\,\frac{N_{top}}{y_0-y_{top}}
 ```
 
 y_top और y0 सबसे ऊँचे टिक और शून्य की पंक्तियाँ हैं, N_top सबसे ऊँचे लेबल पर पढ़ा गया मान (×1000)। विभेदन: प्रति पिक्सेल लगभग 7–8 उल्काएँ/घंटा। *प्रोग्राम का चयन (पुस्तिका समी. 42)।*
@@ -47,8 +47,8 @@ y_top और y0 सबसे ऊँचे टिक और शून्य क�
 
 ऊँचाई हिस्टोग्राम से (km k में n_k उल्काएँ, माध्य ऊँचाई h_k):
 
-```
-h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sqrt( Σ n_k·(h_k − mean)² / Σ n_k )
+```math
+\hat{h} = h_{k^*},\ k^* = \arg\max_k n_k,\qquad \bar{h} = \frac{\sum_k n_k h_k}{\sum_k n_k},\qquad s = \sqrt{\frac{\sum_k n_k (h_k-\bar{h})^2}{\sum_k n_k}}
 ```
 
 *पुस्तिका समी. 43।* **रडार से** चुना हो (नियंत्रणों की पंक्ति 2) तो **बहुलक** सभी गणनाओं की ट्रेल ऊँचाई बन जाता है। जाँच: 5/11/2026 का ग्राफ़ – बहुलक 89.5 km, माध्य 88.6 km, मानक विचलन 6.8 km, जो Cerrotta–Sartori लेख के ~90 km (SKiYMET माध्य) की पुष्टि करता है।
@@ -57,11 +57,11 @@ h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sq
 
 ## आपके बैंड पर अनुमान
 
-```
-meteors/hour at f = Collm(36.2 MHz) · (36.2 / f)^k          ping duration · (36.2 / f)²          k = 3
+```math
+N(f) = N_{Collm}(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k},\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}
 ```
 
-**SM6FHZ** के प्रायोगिक नियम (VUSHF 2025): परावर्तनों की संख्या और तीव्रता λ³ के साथ स्केल होती है, अवधि λ² के साथ; λ³ निर्भरता वही है जो McKinley के अल्प-घनत्व समीकरण में है। IARU Region 1 की अधिकतम पिंग अवधि भी दिखाई जाती है (50 MHz पर 1000 ms, 70 MHz पर 500 ms, 144 MHz पर 100 ms, 432 MHz पर 13 ms)। मान सांकेतिक हैं, बैंड पर अनुभव से तुलना के लिए। स्टेशन गुणांक K और RMOB से तुलना [प्रायोगिक पूर्वानुमान](Experimental-Forecasts-hi) में हैं।
+**SM6FHZ** के प्रायोगिक नियम (VUSHF 2025): परावर्तनों की संख्या और तीव्रता λ³ के साथ स्केल होती है, अवधि λ² के साथ (McKinley में λ³ एक ट्रेल की शक्ति है; ट्रेलों की संख्या लगभग λ^1.5 के अनुपात में बदलती है, और अग्र प्रकीर्णन में अवधियाँ sec²φ के साथ भी बढ़ती हैं: देखें [प्रायोगिक पूर्वानुमान](Experimental-Forecasts-hi))। IARU Region 1 की अधिकतम पिंग अवधि भी दिखाई जाती है (50 MHz पर 1000 ms, 70 MHz पर 500 ms, 144 MHz पर 100 ms, 432 MHz पर 13 ms)। मान सांकेतिक हैं, बैंड पर अनुभव से तुलना के लिए। स्टेशन गुणांक K और RMOB से तुलना [प्रायोगिक पूर्वानुमान](Experimental-Forecasts-hi) में हैं।
 
 ## ऑफ़लाइन
 

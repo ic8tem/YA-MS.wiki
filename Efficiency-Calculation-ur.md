@@ -1,4 +1,4 @@
-[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-br) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · **اردو** · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [ไทย](Efficiency-Calculation-th) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-tw)
+[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-BR) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · **اردو** · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [ไทย](Efficiency-Calculation-th) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-TW)
 
 # کارکردگی کا حساب
 
@@ -49,46 +49,56 @@
 
 **1. آئینہ نما انعکاس۔** کوئی لکیر سگنل A سے B تک صرف تب بھیجتی ہے جب وہ ایسے بیضوی جسم (ellipsoid) کی مماس ہو جس کے ماسکے A اور B ہوں (McKinley 1961)۔ کسی شہابی بارش کی لکیریں ریڈیئنٹ کی سمت ŝ کے متوازی ہوتی ہیں (مضمون؛ McKinley)۔ E تہہ کے ہر نقطے P کے لیے، اسٹیشنوں کی طرف اکائی سمتیوں کے ساتھ:
 
-```
-ê_A = (A − P)/|A − P|     ê_B = (B − P)/|B − P|     n̂ = (ê_A + ê_B)/|ê_A + ê_B|     specular condition: ŝ·n̂ = 0
-```
-
-DJ5HG کے QTFGUI (cone scattering) کی بنیاد بھی یہی قانون ہے۔ یہ شرط گاؤسی رواداری σ = 0.05 rad (تقریباً 3°) کے ساتھ قبول کی جاتی ہے – *پروگرام کا انتخاب*:
-
-```
-S_P = exp( −(ŝ·n̂)² / (2σ²) )
+```math
+\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
 ```
 
-**2. ہر نقطے کا وزن۔** کم کثافت لکیر کی طاقت (McKinley)، φ = انتشار کے زاویے کا نصف (85° تک محدود، *انتخاب*):
+DJ5HG کے QTFGUI اور ان کی تحریر *"Die Geometrie von Meteorscatterverbindungen"* (2004) کی بنیاد بھی یہی قانون ہے: لکیر ایک مخروط پر بکھیرتی ہے جس کا محور خود لکیر ہے، اور صرف مخروط پر موجود ریسیور ہی اسے سنتا ہے۔ مثالی لکیر کے لیے مخروط کی دیوار بہت باریک ہوتی ہے (ہزاروں طولِ موج لمبا ریڈی ایٹر)؛ پروگرام یہ شرط گاؤسی رواداری σ = 0.05 rad (تقریباً 3°) کے ساتھ قبول کرتا ہے، جو اس چیز کی نمائندگی کرتی ہے جو مثالی مخروط نہیں دیکھتا: شہابی بارشوں کے ریڈیئنٹس کا پھیلاؤ (GMN کی پیمائش کے مطابق 0.3–1.4°)، ہوا سے مڑی ہوئی لکیریں اور ان کی محدود لمبائی – *پروگرام کا انتخاب*:
 
+```math
+S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 ```
-φ = ½·arccos(ê_A·ê_B)        w_P = 1 / [ R1·R2·(R1 + R2)·cos²φ ]
+
+**2. ہر نقطے کا وزن۔** کم کثافت لکیر کی طاقت (McKinley؛ ITU-R P.843، مساوات 3)، φ = انتشار کے زاویے کا نصف (85° تک محدود، *انتخاب*)، β = لکیر اور پھیلاؤ کی سطح A-P-B کے درمیان زاویہ، p̂ = اس سطح کا اکائی عمود:
+
+```math
+\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
 ```
+
+**آپشن "لکیر اور راستے کے درمیان زاویہ β (مکمل McKinley)"** (پہلے سے طے شدہ طور پر آن، محتاط ترتیب)۔ آن: پھیلاؤ کی سطح کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10–15 dB کم قدر رکھتی ہیں، اس لیے کسی لکیر کو بڑھا کر نہیں آنکا جاتا۔ بند: ہر لکیر کو ایسے وزن دیا جاتا ہے جیسے وہ سطح میں ہو (β = 0، cos²φ کے ساتھ وزن)، جیسا کہ ورژن 1.6 تک تھا۔ *جانچ:* 1000 km کے راستے پر، β کے بغیر ریڈیئنٹ کا بہترین ایزیمتھ ریڈیئنٹ کے ارتفاع کے مطابق راستے سے 15°–90° دور ہوتا ہے (ریڈیئنٹ 30° پر ہو تو 30°، 60° پر ہو تو راستے کے عمودی)، اور عمودی ریڈیئنٹ کی قدر 30° ارتفاع پر 67 % ہوتی ہے؛ β کے ساتھ بہترین ریڈیئنٹ ہمیشہ راستے کے ساتھ ہوتا ہے اور عمودی والا 15 % تک گر جاتا ہے۔ β کے ساتھ SM6FHZ / DH9GCD کا بہترین سمت کا اصول کھو جاتا ہے؛ β ایک آپشن ہی رہتا ہے، پہلے سے طے شدہ طور پر آن کیونکہ یہ سب سے محتاط قدریں دیتا ہے، اور اسے بند کرنے سے اصول واپس آ جاتا ہے۔
 
 کسی نقطے تک پہنچنے والے شہابیوں کی تعداد وہاں ریڈیئنٹ کے ارتفاع کے sine (ŝ·û_P) کے متناسب ہے، وہی تصحیح جو IMO، ZHR کے لیے استعمال کرتا ہے۔
 
+**آپشن "کم ریڈیئنٹ کے ساتھ لمبی لکیریں (DJ5HG)"** (چارٹ کے اوپر چیک باکس، پہلے سے طے شدہ طور پر بند، tooltip کے ساتھ): DJ5HG بتاتے ہیں کہ کم ریڈیئنٹ کے ساتھ فی km² کم شہابیے گرتے ہیں، لیکن لکیریں لمبی ہوتی ہیں (100 km تک مفید) اور زیادہ اکثر انعکاس کے قانون پر پوری اترتی ہیں۔ آپشن آن ہو تو وزن min(sin El, 15/100) ہو جاتا ہے: مفید تہہ کی موٹائی، 15 km، کو ارتفاع کے sine سے تقسیم کرنے سے لکیر کی لمبائی ملتی ہے، جس کی حد 100 km ہے۔ تقریباً 9° سے اوپر دونوں اثرات ایک دوسرے کو زائل کر دیتے ہیں۔ بند ہو تو حساب محتاط رہتا ہے۔
+
+**حساب کی ترتیب** (اسی قطار میں، ریڈیو بٹن): **محتاط** (پہلے سے طے شدہ، سب سے محتاط قدریں: ریڈار سے لکیروں کی اونچائی، عام لکیریں، β آن)، **DJ5HG کی طرح** (102 km، لمبی لکیریں، β) اور **حسبِ ضرورت**، جو خود بخود منتخب ہو جاتا ہے جب آپ ہاتھ سے اونچائی، *ریڈار سے* خانہ، لمبی لکیروں والا آپشن یا β بدلتے ہیں۔
+
 **3. مجموعہ اور فیصد۔** لکیروں کی اونچائی پر ہر 15 km پر نقاط، صرف وہاں جہاں دونوں اسٹیشن انہیں لوب کے ارتفاع سے اوپر دیکھیں (*انتخاب*)۔ 100 % اس راستے کے لیے ریڈیئنٹ کا سب سے سازگار مقام ہے:
 
-```
-F(ŝ) = Σ_P w_P · S_P · max(0, ŝ·û_P)          η(ŝ) = 100 · F(ŝ) / max F   %
+```math
+F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
 ```
 
 F ہر راستے کے لیے ایک بار سمتوں کے ایک جال پر حساب کیا جاتا ہے (سمتیہ ہر 5°، ارتفاع ہر 2.5°) اور درمیانی قدریں نکالی جاتی ہیں (interpolation)۔
 
+**dB میں کارکردگی (DJ5HG حوالہ)۔** فیصد صرف اس راستے کے لیے ریڈیئنٹ کی بہترین پوزیشن کے نسبت سے ہے۔ مختلف راستوں کا موازنہ کرنے کے لیے پروگرام کارکردگی کو DJ5HG کے مقررہ حوالے کے نسبت dB میں بھی دیتا ہے: 0 dB خطِ استوا کو پار کرنے والے 1000 km شمال–جنوب راستے کا زیادہ سے زیادہ ہے، جب اعتدال کے وقت ریڈیئنٹ آسمانی خطِ استوا پر ہو، اسی اونچائی اور انہی اوزان کے ساتھ حساب کیا گیا۔ DJ5HG اپنی قدروں کو 6 dB سے بہتر بتاتے ہیں۔
+
 **4. جانب اور اشاریہ۔**
 
-```
-f_A = Σ_{P∈A} w_P·S_P·(ŝ·û_P) / Σ_P w_P·S_P·(ŝ·û_P)          I(t) = Σ_showers ZHR(t)·η(t) / 100
+```math
+f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
 ```
 
 جدول میں حرف بڑے تناسب والی جانب ہے۔ *پروگرام کے انتخاب (دستی کتابچے کی مساوات 32–33)۔*
 
 ## DH9GCD موازنہ
 
-ایک آزاد جانچ: **DH9GCD** کا بہترین سمت کا فارمولا، **DF5HC** کے بیان کے مطابق (DARC کانفرنس، جنوری 2018)، جہاں El اور Az آپ کے اسٹیشن سے نظر آنے والا ریڈیئنٹ کا ارتفاع اور سمتیہ ہیں اور P، DX اسٹیشن کا سمتیہ:
+بہترین سمت کے بنیادی ماخذ Eshleman & Mlodnosky اور Meeks & James (Proc. IRE, 1957)، Hines (1955) اور Forsyth, Hines & Vogan (1955) کی اس کی تجرباتی جانچ ہیں: صرف وہ ریڈیئنٹس مفید ہیں جو آسمان کے اس نصف دائرے پر ہوں جو انتشار کے زاویے کے ناصف پر عمودی ہے، لکیروں کی تعداد sin El کے ساتھ بڑھتی ہے، اور وسطی نقطے کے قریب مفید لکیریں ریڈیئنٹ کے مخالف طرف، تقریباً H·tan El پہلو میں گرتی ہیں۔ DJ5HG ایک تحفظ شامل کرتے ہیں: جب **کم** ریڈیئنٹ بالکل راستے کے ساتھ ہو تو McKinley کا فارمولا مضبوط سگنل دیتا ہے (ہیمبرگ–نارویک، Quadrantids، تقریباً 19 UTC)، اس لیے "راستے کی سیدھ میں ریڈیئنٹ = تقریباً صفر" صرف بلند ریڈیئنٹ پر لاگو ہوتا ہے؛ پروگرام محتاط رہتا ہے اور انتباہ *راستے کے ساتھ کم ریڈیئنٹ* دکھاتا ہے۔
 
-```
-E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · cos El · |sin(P − Az)|
+ایک آزاد جانچ: **DH9GCD** کا بہترین سمت کا فارمولا، **DF5HC** کے بیان کے مطابق (DARC کانفرنس، جنوری 2018) – اس کا کوئی شائع شدہ بنیادی ماخذ نہیں – جہاں El اور Az آپ کے اسٹیشن سے نظر آنے والا ریڈیئنٹ کا ارتفاع اور سمتیہ ہیں اور P، DX اسٹیشن کا سمتیہ:
+
+```math
+E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
 ```
 
 یہ زیادہ سے زیادہ ہوتا ہے جب ریڈیئنٹ 45° پر اور راستے کے پہلو میں ہو۔ DF5HC ریڈیئنٹ کو 20° سے کم پر بہت نیچا اور **70° سے اوپر بہت بلند** سمجھتے ہیں: ان گھنٹوں کو جدول میں ↑ اور [آسمانی گنبد](Sky-View-ur#انتباہات) پر انتباہ ملتا ہے۔ فارمولا فاصلے اور اونچائیوں کو نظرانداز کرتا ہے، لیکن ایک اچھا حوالہ ہے۔
@@ -99,6 +109,7 @@ E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · c
 |---|---|
 | SM6FHZ اصول (VUSHF 2025): بہترین راستہ ریڈیئنٹ سمتیہ پر عمودی، رخ = ریڈیئنٹ az ±90°، رواداری ±40–50° | ماڈل میں دہرایا گیا؛ ریڈیئنٹ راستے کی سیدھ میں اور آسمان میں بلند ہو تو کارکردگی تقریباً صفر |
 | DJ5HG کا QTFGUI، Hamburg JO53IM – Barcelona، کواڈرانٹڈز، 4 جنوری (اس کے دستی کتابچے کی مثال) | QTFGUI: 07:00 رخ 252°، −8 dB؛ 08:00 کوئی انعکاسی زون نہیں؛ 09:00 رخ 168°، −4 dB۔ YA-MS (اونچائی 102 km، QTFGUI کی طرح): 07:00 241°، −5.4 dB؛ 08:00 0.6 % (−22 dB)؛ 09:00 161°، −4.0 dB۔ DH9GCD: 26 %، 2 %، 32 %۔ تینوں طریقے 08:00 کا خلا دیکھتے ہیں، جب ریڈیئنٹ تقریباً سمت الراس پر ہوتا ہے |
+| DJ5HG کے منحنیات (*Die Geometrie…*، Bild 8–9: ہیمبرگ اور میونخ سے، Quadrantids، 4 جنوری؛ چارٹ سے پڑھے گئے، تقریباً ±0.5 dB اور ±15 منٹ) بمقابلہ خودکار ٹیسٹ `--prova-dj5hg` (فی گھنٹہ ایک قدر) | اوقات: ریڈیئنٹ کے سمت الراس کے قریب ہونے والا خلا انہی گھنٹوں میں آتا ہے (بارسلونا 07:30–08:30 بمقابلہ 07–09؛ صوفیہ 06:36–07:48 بمقابلہ 07–08؛ نارویک 07–08:30 بمقابلہ 07–09)؛ ماسکو دونوں میں 03–10 بند ہے، ہیمبرگ سے تقریباً 02:30 تک اور میونخ سے تقریباً 00:30 تک کھلا، جیسا کہ DJ5HG لکھتے ہیں۔ سمتیں: 2–10° کا فرق۔ 102 km پر سطحیں اور شکل (منحنیات سے اوسط اور RMS فرق): β نہیں، لمبی لکیریں نہیں −1.6 / 4.0 dB؛ لمبی لکیریں +1.1 / 4.6 dB؛ β −5.4 / 6.2 dB لیکن بہترین شکل کے ساتھ (اوسط نکالنے کے بعد 3.0 dB، بمقابلہ 3.6): کم ریڈیئنٹ کے ساتھ گہری کم ترین قدریں ظاہر ہوتی ہیں (بارسلونا 17 بجے −15.6 dB بمقابلہ 19:36 پر −16 dB؛ صوفیہ 20 بجے −18.5 dB بمقابلہ −14 dB)۔ β اور لمبی لکیریں (*DJ5HG کی طرح*) −2.2 / 4.7 dB؛ محتاط ترتیب (ریڈار کی اونچائی 89.5 km، β آن، لمبی لکیریں نہیں) −6.9 / 7.6 dB، شکل 3.3 dB۔ β کے بغیر، جب ریڈیئنٹ نیچا اور تقریباً راستے کی سیدھ میں ہو، YA-MS کم ترین قدر کو بمشکل دکھاتا ہے (−8.6 اور −10.4 dB): یہ خود DJ5HG کا تحفظ ہے، اسی لیے انتباہ ہے |
 | 15 km کے بجائے ہر 5 km پر نمونہ | فیصد 0.3 پوائنٹ سے کم بدلتے ہیں |
 
-> OH5IY اور MCG_MS کا استعمال کردہ پیمانہ تفصیل سے معلوم نہیں (MS-Soft کے دستی کتابچے دستیاب نہیں): فیصد کو مساوی سمجھنے سے پہلے ان پروگراموں سے موازنہ کریں۔ ماڈل صرف کم کثافت لکیروں کو، isotropic اینٹیناؤں کے ساتھ، مدِنظر رکھتا ہے؛ زیادہ کثافت والے burst اور منتشر پس منظر کارکردگی میں شامل نہیں (منتشر پس منظر کی نمائندگی ریڈار فلکس کرتا ہے)۔
+> MS-Soft 5.2 کی دستاویزات OH5IY کی کارکردگی کو صرف کم کثافت لکیروں کے لیے ایک نسبتی اشاریہ قرار دیتی ہیں، دو عوامل کے ساتھ (ریڈیئنٹ کا ارتفاع، بہترین تقریباً 45°، اور راستے سے زاویہ، بہترین 90°) اور زیادہ کثافت لکیروں کے لیے ہاتھ سے 20 % تک بڑھائی گئی کم از کم قدر کے ساتھ؛ فارمولا شائع نہیں ہوا۔ MCG_MS اسے چار مقررہ سمتوں کے لیے، اور DX لوکیٹر کے ساتھ اصل راستے کے لیے، حساب کرتا ہے۔ ماڈل صرف کم کثافت لکیروں کو، isotropic اینٹیناؤں کے ساتھ، مدِنظر رکھتا ہے؛ زیادہ کثافت والے burst اور منتشر پس منظر کارکردگی میں شامل نہیں (منتشر پس منظر کی نمائندگی ریڈار فلکس کرتا ہے)۔

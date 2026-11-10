@@ -1,4 +1,4 @@
-[English](Installation) · **Italiano** · [Deutsch](Installation-de) · [Nederlands](Installation-nl) · [Français](Installation-fr) · [Español](Installation-es) · [Português](Installation-pt) · [Português (Brasil)](Installation-pt-br) · [Dansk](Installation-da) · [Norsk](Installation-nb) · [Svenska](Installation-sv) · [Íslenska](Installation-is) · [Eesti](Installation-et) · [Lietuvių](Installation-lt) · [Latviešu](Installation-lv) · [Polski](Installation-pl) · [Čeština](Installation-cs) · [Magyar](Installation-hu) · [Română](Installation-ro) · [Ελληνικά](Installation-el) · [Русский](Installation-ru) · [Українська](Installation-uk) · [Türkçe](Installation-tr) · [Afrikaans](Installation-af) · [العربية](Installation-ar) · [עברית](Installation-he) · [اردو](Installation-ur) · [हिन्दी](Installation-hi) · [বাংলা](Installation-bn) · [Bahasa Indonesia](Installation-id) · [Tagalog](Installation-tl) · [ไทย](Installation-th) · [日本語](Installation-ja) · [한국어](Installation-ko) · [中文](Installation-zh) · [中文 (繁體)](Installation-zh-tw)
+[English](Installation) · **Italiano** · [Deutsch](Installation-de) · [Nederlands](Installation-nl) · [Français](Installation-fr) · [Español](Installation-es) · [Português](Installation-pt) · [Português (Brasil)](Installation-pt-BR) · [Dansk](Installation-da) · [Norsk](Installation-nb) · [Svenska](Installation-sv) · [Íslenska](Installation-is) · [Eesti](Installation-et) · [Lietuvių](Installation-lt) · [Latviešu](Installation-lv) · [Polski](Installation-pl) · [Čeština](Installation-cs) · [Magyar](Installation-hu) · [Română](Installation-ro) · [Ελληνικά](Installation-el) · [Русский](Installation-ru) · [Українська](Installation-uk) · [Türkçe](Installation-tr) · [Afrikaans](Installation-af) · [العربية](Installation-ar) · [עברית](Installation-he) · [اردو](Installation-ur) · [हिन्दी](Installation-hi) · [বাংলা](Installation-bn) · [ไทย](Installation-th) · [Bahasa Indonesia](Installation-id) · [Tagalog](Installation-tl) · [日本語](Installation-ja) · [한국어](Installation-ko) · [中文](Installation-zh) · [中文 (繁體)](Installation-zh-TW)
 
 # Installazione
 
@@ -9,11 +9,14 @@ Tutti i pacchetti sono nella pagina **[Releases](https://github.com/ic8tem/YA-MS
 | Windows (64 bit) | `YA-MS-x.y.z-windows-x64-setup.exe` (installatore) | `C:\YA-MS` |
 | Windows (64 bit), portatile | `YA-MS-x.y.z-windows-x64-portatile.zip` | qualsiasi cartella in cui puoi scrivere |
 | Windows (32 bit, Windows 10/11) | `YA-MS-x.y.z-windows-x86-setup.exe` oppure `...-windows-x86-portatile.zip` | `C:\YA-MS` |
-| Linux (64 bit) | `YA-MS-x.y.z-linux-x64.tar.gz` | `~/YA-MS` |
+| Linux (64 bit): Debian, Ubuntu, Mint | `ya-ms_x.y.z_amd64.deb` | `~/YA-MS` (copiato lì al primo avvio) |
+| Linux (64 bit), qualsiasi distribuzione | `YA-MS-x.y.z-linux-x64.tar.gz` (portatile o con `./installa.sh`) | `~/YA-MS` o qualsiasi cartella |
 | Raspberry Pi 3/4/5, 400/500 (Raspberry Pi OS 64 bit) | `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` | `~/YA-MS` |
 | Raspberry Pi 2/3/4 (Raspberry Pi OS 32 bit) | `YA-MS-x.y.z-raspberry-pi-32bit.tar.gz` | `~/YA-MS` |
+| Raspberry Pi, pacchetto Debian | `ya-ms_x.y.z_arm64.deb` (64 bit) oppure `ya-ms_x.y.z_armhf.deb` (32 bit) | `~/YA-MS` (copiato lì al primo avvio) |
 | macOS, Apple silicon (M1/M2/M3/M4) | `YA-MS-x.y.z-mac-apple-silicon.dmg` | `~/YA-MS` |
 | macOS, Intel | `YA-MS-x.y.z-mac-intel.dmg` | `~/YA-MS` |
+| macOS, solo applicazione | `YA-MS-x.y.z-mac-apple-silicon-app.zip` oppure `...-mac-intel-app.zip` | la cartella in cui estrai `YA-MS.app` |
 
 **Il programma e la sua cartella `data` stanno sempre insieme** nella cartella YA-MS: lì ci sono tutti i dati e le impostazioni (niente AppData, niente cartelle di sistema). Vedi [Impostazioni e cartella dei dati](Settings-and-Data-Folder-it).
 
@@ -36,6 +39,16 @@ Estrai `YA-MS-x.y.z-windows-x64-portatile.zip` dove preferisci (in una cartella 
    ```
 3. Lo script copia YA-MS in **`~/YA-MS`** (non servono i permessi di root) e aggiunge **YA-MS** al menu delle applicazioni (categoria *HamRadio*). Puoi anche avviarlo con `~/YA-MS/YA-MS`.
 
+### Pacchetto Debian (.deb)
+Su Debian, Ubuntu, Mint e Raspberry Pi OS puoi invece installare `ya-ms_x.y.z_amd64.deb` (`_arm64.deb` / `_armhf.deb` sul Raspberry Pi):
+```sh
+sudo apt install ./ya-ms_x.y.z_amd64.deb
+```
+Il pacchetto mette il programma in `/opt/ya-ms` e aggiunge **YA-MS** al menu. Al primo avvio (e dopo ogni nuova versione) si copia in **`~/YA-MS`** e parte da lì, così la cartella `data` resta accanto al programma e le tue impostazioni vengono conservate.
+
+### Portatile
+Il `.tar.gz` funziona anche senza installazione: estrailo in una cartella qualsiasi in cui puoi scrivere ed esegui `./YA-MS` da quella cartella.
+
 Per il testo giapponese possono servire i font Noto CJK: vedi [Problemi e domande frequenti](Troubleshooting-FAQ-it#linux-il-testo-giapponese-appare-come-quadratini).
 
 ## Raspberry Pi
@@ -51,6 +64,8 @@ Stessa procedura di Linux: estrai `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (oppur
 1. Scegli il file giusto: `-mac-apple-silicon.dmg` per i processori M1/M2/M3/M4, `-mac-intel.dmg` per i Mac Intel.
 2. Apri il `.dmg`, fai **clic destro su "Installa YA-MS.command" → Apri** e conferma.
 3. Lo script copia `YA-MS.app` in **`~/YA-MS`** e lo apre.
+
+In alternativa, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` contiene solo `YA-MS.app`: estrailo in una cartella a tua scelta (in cui puoi scrivere); la cartella `data` viene creata accanto a `YA-MS.app`. La prima volta fai clic destro → **Apri**.
 
 Il programma non è firmato da Apple, quindi la prima volta macOS chiede una conferma; vedi [Problemi e domande frequenti](Troubleshooting-FAQ-it#macos-non-è-possibile-aprire-perché-proviene-da-uno-sviluppatore-non-identificato).
 
@@ -72,6 +87,6 @@ Gli installatori sono prodotti da GitHub Actions (`.github/workflows/build.yml`)
 dotnet publish YA-MS.csproj -c Release -r win-x64 --self-contained true     # oppure linux-x64, linux-arm64, linux-arm, osx-arm64
 ```
 
-I documenti si rigenerano con `tools/build_spiegazione.py data` e `node tools/build_manuale.js doc/YA-MS_manuale_calcoli.docx`.
+I documenti (tutte le lingue) si rigenerano con `tools/build_documenti.sh`.
 
 Avanti: [Primi passi](Getting-Started-it).

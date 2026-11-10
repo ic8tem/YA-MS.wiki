@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · **العربية** · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · **العربية** · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # البدء
 
@@ -26,14 +26,15 @@
 | **ارتفاع الآثار km** + **من الرادار** | ارتفاع الآثار النيزكية (الافتراضي 90 km). عند تحديد *من الرادار* يُستخدم الارتفاع الأكثر تكراراً (المنوال) الذي يقيسه رادار Collm؛ انظر [تدفق الرادار](Radar-Flux-ar). |
 | **زاوية ارتفاع الفص °** | أدنى زاوية ارتفاع لفص هوائيك (0° = الأفق). لا تُستخدم إلا نقاط الطبقة E التي تراها المحطتان كلتاهما فوق هذه الزاوية. |
 | **هوائي Yagi: طول الذراع m** | طول ذراع (boom) هوائي Yagi لديك. يعرض البرنامج الطول بوحدة λ، والكسب (منحنى DL6WU)، والفص عند −3 dB أفقياً ورأسياً؛ انظر [الهندسة والتوهين](Geometry-and-Path-Loss-ar#كسب-الهوائي-وفصه). دون 2 λ يكون التقدير تقريبياً. |
-| **البقعة الساخنة من نقطة المنتصف km** | بُعد Hot A وHot B عن نقطة المنتصف، 30–400 km (الافتراضي 150 km، كما في AMS Bulletin 203 / W8WN / MSHV). |
+| **البقعة الساخنة من نقطة المنتصف km** + **auto (AMS)** | بُعد Hot A وHot B عن نقطة المنتصف. عند تحديد *auto (AMS)* (الافتراضي) يتبع جدول إزاحة الهوائي لـ J. Richardson ‏(AMS) الذي يقتبسه DJ5HG: ‏13° عند 1000 km، و11° عند 1250 km، و10° عند 1500 و2000 km (نحو 115 و121 و132 و176 km من نقطة المنتصف). ألغِ التحديد لإدخال 30–400 km يدوياً (يستخدم MSHV ‏150 km). |
 
 **الصف 3 – الوقت**
 
 | عنصر التحكم | وظيفته |
 |---|---|
 | **الوقت** | ساعة UTC. |
-| **وقت القبة السماوية (±36 h)** | ينقل [القبة السماوية](Sky-View-ar) وعلامة التبويب [رادار GRAVES](GRAVES-Radar-ar) حتى 36 ساعة إلى الوراء أو إلى الأمام، بخطوات من 15 دقيقة. |
+| **تاريخ الحساب (UTC)** | يوم الحساب لـ[الحساب التنبؤي](Sky-View-ar) و[رادار GRAVES](GRAVES-Radar-ar) (اليوم افتراضياً)، في الوقت الحالي من اليوم. |
+| **الساعات (من −12 إلى +36 h)** | ينقل لحظة الحساب من 12 ساعة قبل ذلك الوقت إلى 36 ساعة بعده، بخطوات من 15 دقيقة. بجانبه: *الحساب لـ: الآن* أو *الحساب لـ: dd/mm hh:mm UTC*. |
 | **الوقت الحقيقي** | العودة إلى الآن. |
 | **يوم جدول الـ 24 h (UTC)** | اليوم المعروض في [حساب الكفاءة](Efficiency-Calculation-ar) وفي الخط الزمني لـ GRAVES. |
 

@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · **Українська** · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · **Українська** · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # Джерела
 
@@ -12,7 +12,7 @@
 
 | Джерело | Для чого використано |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (стаття італійською, версія 7) | Сліди в шарі E на висоті близько 90 km (радар SKiYMET), радіус Землі 6372,7955 km, формула кута місця, Hot A / Hot B, side-scatter 10–30°, загасання на трасі 182–200 dB, мінімальний сигнал −130 dBm, тривалості пінгів за IARU, максимум спорадичних о 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (стаття італійською, версія 7) | Сліди в шарі E на висоті близько 90 km (радар SKiYMET), радіус Землі 6372,7955 km, формула кута місця, Hot A / Hot B, side-scatter 10–30°, загасання на трасі, мінімальний сигнал −130 dBm, тривалості пінгів за IARU, максимум спорадичних о 06 UTC |
 
 ## ЕФЕКТИВНІСТЬ: РОЗРАХУНОК І ТЕОРІЯ
 
@@ -22,7 +22,7 @@
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61, qsl.net/dl5mcg | Ефективність для чотирьох фіксованих напрямків (порівняння) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, травень 2025 | Правила λ³ і λ², середня точка, найкращий напрямок (азимут радіанта ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | Дзеркальне відбиття, рівняння недощільного сліду |
-| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (за Kaiser & Closs 1952) | Мінімальне загасання на трасі 182 dB |
+| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (за Kaiser & Closs 1952) | Загасання на трасі 172–190 dB, розраховане John Worsnop **G4BAO** (дисертація PhD), приблизно на 6 dB менше для слідів уздовж траси; власна таблиця сторінки з 182 dB не використовується (див. [Геометрія і загасання](Geometry-and-Path-Loss-uk)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (таблиця зміщень з AMS Bulletin 203) | Оптимальні кут місця і зміщення, hot spot 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (порівняння; у посібнику) |
 | Klaus von der Heide **DJ5HG** – QTFGUI і посібник "QTFGUI Help" (2007) | Закон конусного розсіювання; тестовий випадок Гамбург – Барселона на Квадрантидах для перевірки моделі |
@@ -38,7 +38,6 @@
 | Джерело | Для чого використано |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (і 2027), www.imo.net, таблиці 5, 6 і 7 | Радіанти, λ max, v, r, ZHR, Антигеліонне джерело, дати й час максимумів |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | Максимальні радіо-погодинні числа |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | Дані потоків |
 
 ## ДАНІ РАДАРІВ У РЕАЛЬНОМУ ЧАСІ

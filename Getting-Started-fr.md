@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · **Français** · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · **Français** · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Premiers pas
 
@@ -26,14 +26,15 @@ Au-dessus des onglets se trouvent trois rangées de commandes, valables pour tou
 | **Altitude traînées km** + **du radar** | Altitude des traînées météoriques (90 km par défaut). Avec *du radar* coché, c'est l'altitude la plus fréquente (mode) mesurée par le radar de Collm qui est utilisée ; voir [Flux radar](Radar-Flux-fr). |
 | **Élévation du lobe °** | Élévation minimale du lobe de votre antenne (0° = horizon). Seuls les points de la couche E que les deux stations voient au-dessus de cette élévation sont pris en compte. |
 | **Antenne Yagi : boom m** | Longueur du boom de votre Yagi. Le programme affiche la longueur en λ, le gain (courbe DL6WU) et le lobe à −3 dB, horizontal et vertical ; voir [Géométrie et affaiblissement](Geometry-and-Path-Loss-fr#gain-et-lobe-de-lantenne). Sous 2 λ, l'estimation est grossière. |
-| **Hot spot depuis le point milieu km** | Distance de Hot A et Hot B au point milieu, 30–400 km (150 km par défaut, comme AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot depuis le point milieu km** + **auto (AMS)** | Distance de Hot A et Hot B au point milieu. Avec *auto (AMS)* coché (par défaut), elle suit le tableau des décalages d'antenne de J. Richardson (AMS) cité par DJ5HG : 13° à 1000 km, 11° à 1250 km, 10° à 1500 et 2000 km (environ 115, 121, 132 et 176 km du point milieu). Décochez-le pour saisir 30–400 km à la main (MSHV utilise 150 km). |
 
 **Rangée 3 – heure**
 
 | Commande | Rôle |
 |---|---|
 | **Heure** | Horloge UTC. |
-| **Heure de la voûte céleste (±36 h)** | Déplace la [voûte céleste](Sky-View-fr) et l'onglet [Radar GRAVES](GRAVES-Radar-fr) jusqu'à 36 heures en arrière ou en avant, par pas de 15 minutes. |
+| **Date du calcul (UTC)** | Le jour du calcul pour [Calcul prévisionnel](Sky-View-fr) et [Radar GRAVES](GRAVES-Radar-fr) (aujourd'hui par défaut), à l'heure actuelle de la journée. |
+| **Heures (de −12 à +36 h)** | Déplace l'instant du calcul de 12 heures avant à 36 heures après cette heure, par pas de 15 minutes. À côté : *Calcul pour : maintenant* ou *Calcul pour : jj/mm hh:mm UTC*. |
 | **Temps réel** | Revient à l'instant présent. |
 | **Jour pour le tableau 24 h (UTC)** | Le jour affiché dans [Calcul de l'efficacité](Efficiency-Calculation-fr) et dans la chronologie GRAVES. |
 

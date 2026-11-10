@@ -1,4 +1,4 @@
-[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-br) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [ไทย](Sky-View-th) · [日本語](Sky-View-ja) · **한국어** · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-tw)
+[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-BR) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [ไทย](Sky-View-th) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [日本語](Sky-View-ja) · **한국어** · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-TW)
 
 # 천구
 
@@ -6,7 +6,9 @@
 
 [![천구](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)
 
-이 하위 탭(이전 버전의 천구)은 지금 유효한 흔적이 **어디에** 있고 **어디로** 안테나를 향해야 하는지를 한 화면에 보여 줍니다. 왼쪽은 경로의 **평면도**, 오른쪽은 유성우 목록, 복사점이 표시된 작은 천구, 계산 내용 텍스트, 그리고 안테나에서 본 **단면**입니다. 모든 것은 *천구 시각* 슬라이더의 시각을 기준으로 합니다(기본값은 실시간; 15분 단위로 ±36 h).
+이 하위 탭(이전 버전의 천구)은 지금 유효한 흔적이 **어디에** 있고 **어디로** 안테나를 향해야 하는지를 한 화면에 보여 줍니다. 왼쪽은 경로의 **평면도**, 오른쪽은 유성우 목록, 복사점이 표시된 작은 천구, 계산 내용 텍스트, 그리고 안테나에서 본 **단면**입니다. 모든 것은 *계산 날짜 (UTC)*와 *시간 (−12 ~ +36 h)* 슬라이더로 선택한 시점을 기준으로 합니다(기본값은 실시간, 15분 단위).
+
+**평면도 위의 띠**에 그 시점의 계산 결과가 요약됩니다: 날짜와 시각(*지금* 또는 지금부터 몇 시간), **경로 지수 Σ ZHR×η**, ZHR과 효율(DJ5HG 기준에 대한 dB 값도 포함, [효율 계산](Efficiency-Calculation-ko) 참조)이 함께 표시된 **가장 유용한 유성우**, 수평선 위 유성우의 수, 방위각이 함께 표시된 **추천 Hot**.
 
 작은 천구에서는 천정을 지나는 **주황 선**이 항상 **올바른 안테나 방향**을 보여 줍니다. 이 방향은 선택한 유성우(또는 가장 유리한 유성우)의 이동 방향에 직교하며(복사점 방위 ±90°), 양 끝에 *안테나 NNN°* 레이블이 붙고 ±45° 허용 범위가 가는 선으로 표시됩니다. 테두리의 짧은 주황 눈금은 다른 유효 유성우의 직교 방향을 나타냅니다.
 
@@ -17,7 +19,7 @@
 | 요소 | 그림 |
 |---|---|
 | 경로 / DX | 내 국에서 상대국까지의 초록 선(항상 두 로케이터 사이의 실제 대권 경로) |
-| **Hot A / Hot B** | 중간점 양쪽으로 경로에 수직인 150 km(조정 가능) 지점. **빨강 = 추천**, **분홍 = 안테나 로브 밖**, **회색 = 로브 안**(경고 표시) |
+| **Hot A / Hot B** | 중간점 양쪽으로 경로에 수직이며, AMS 오프셋 표에 따른(또는 직접 입력한) 거리에 있는 지점. **빨강 = 추천**, **분홍 = 안테나 로브 밖**, **회색 = 로브 안**(경고 표시) |
 | 안테나 로브 | 안테나 방위 주위의 −3 dB 수평 로브(안테나는 항상 DX를 향함). *로브 …°* 레이블 |
 | 공통 영역 한계 | 흐린 *한계 A* / *한계 B* 점과 각 국의 수평선이 E층과 만나는 두 원([기하](Geometry-and-Path-Loss-ko#공통-영역-한계) 참조) |
 | 유성우 이동 | **노란 선**: 선택한 유성우(또는 가장 유리한 유성우)가 하늘을 쓸고 지나가는 방향, 즉 복사점 방위 |
@@ -34,8 +36,8 @@
 
 표시 중인 시각에 대해 프로그램은 수평선 위에 있는 모든 유성우의 가중치 ZHR × 효율을 A쪽(비율 f_A)과 B쪽으로 나누어 합산합니다. 가중치가 더 큰 쪽이 추천 Hot이 되며 빨간색으로 그립니다:
 
-```
-W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        recommended = side with larger W
+```math
+W_A = \sum \frac{ZHR\,\eta}{100}\,f_A,\qquad W_B = \sum \frac{ZHR\,\eta}{100}\,(1-f_A),\qquad \mathrm{Hot} = \arg\max(W_A,\ W_B)
 ```
 
 *프로그램의 선택 (매뉴얼 식 23).* 아이디어의 출처: DF5HC가 소개한 DJ5HG(DARC 컨퍼런스 2018) – 복사점 위치에 따라 HOT-A와 HOT-B 두 점 중 하나가 더 유리합니다. 그쪽으로 10–30° 돌리는 것(사이드 스캐터)은 Cerrotta–Sartori 논문에서 왔습니다.
@@ -44,8 +46,8 @@ W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        re
 
 E층의 각 점 P에 대해 활동 중인 모든 유성우가 효율에 기여하는 값([효율](Efficiency-Calculation-ko#모델)과 같은 정반사 조건)을 ZHR로 가중하여 합산합니다. 최대값의 3 % 이상인 점들이 PREV 영역을 이루며, 각 영역은 중심 = 점들의 가중 평균, 축 = 분산의 두 배인 타원으로 그립니다.
 
-```
-W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F      PREV: W_P ≥ 0.03 · max W
+```math
+W_P = \sum ZHR\; c_P(\hat{s}),\qquad c_P = 100\,\frac{w_P S_P \max(0,\ \hat{s}\cdot\hat{u}_P)}{\max F},\qquad PREV:\ W_P \ge 0{.}03\,\max W
 ```
 
 *프로그램의 선택 (매뉴얼 식 34).* 이것이 실전 규칙입니다: 유성우가 북에서 남으로 쓸고 지나가면 유효한 흔적은 동쪽과 서쪽에 떨어집니다.
@@ -81,8 +83,8 @@ W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F    
 
 *단면 – 상대국 방향 안테나에서 본 가장 가능성 높은 흔적.* 가로축은 **상대국 기준 방위**(← A 왼쪽, B → 오른쪽), 세로축은 **앙각**입니다. 각 유성우마다 가장 강한 반사점 14개를 취합니다. 각 흔적은 복사점 방향의 선분으로, 흔적 고도 위 10 km에서 아래 10 km까지(한쪽 최대 60 km) 그리며 가능성이 클수록 굵게 그립니다. 안테나 로브(로브 앙각 주위의 −3 dB 원), 상대국, Hot A / Hot B도 함께 그립니다.
 
-```
-Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
+```math
+Q = P \pm t_{1/2}\,\hat{s},\qquad t_{1/2} = \min\left(60\ \mathrm{km},\ \frac{10\ \mathrm{km}}{\max(0{.}17,\ |\hat{s}\cdot\hat{u}_P|)}\right)
 ```
 
 *프로그램의 선택 (매뉴얼 식 35).*
@@ -93,6 +95,8 @@ Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
 |---|---|
 | **주의: Hot A(또는 Hot B)가 안테나 로브 안에 들어갑니다 …** | 핫스폿이 안테나 방위의 ±θ/2 이내(θ = 수평 −3 dB 로브): 이 지향으로 이미 커버됩니다. 지도에 회색으로 표시됩니다. 추천 Hot은 빨간색으로 유지됩니다. |
 | **복사점이 너무 높음 (70° 이상)** | 유효한 복사점이 내 국에서 70° 이상: 흔적이 거의 수직으로 떨어져 경로 쪽으로 반사가 적습니다(DF5HC, DH9GCD). 같은 시간대가 [시간별 표](Efficiency-Calculation-ko#시간별-표)에 ↑로 표시됩니다. |
+| **경로를 따라 낮은 복사점** | 활동 중인 복사점이 20° 미만이고 경로 방향에서 30° 이내에 있습니다. 계산된 효율은 낮게(신중하게) 유지되지만, DJ5HG는 경로와 나란히 스치는 흔적에서 드물지만 강한 반사를 예상합니다(함부르크–나르비크, 사분의자리 유성우, 약 19 UTC): 들어볼 가치가 있습니다. |
+| **흔적 지평선 너머의 경로** | 흔적 고도에서 경로 중간점이 두 국 모두의 지평선 아래에 있습니다(흔적 고도 90 km에서 약 2120 km). 경고는 필요한 최소 흔적 고도를 알려 줍니다(2200 km는 약 96 km, 2300 km는 105 km): 가장 높은 흔적으로만 교신이 가능하며, 효율과 손실은 모델의 한계에 있습니다. |
 | *E층 공통 영역 없음* | 경로가 흔적 고도에서의 도달 거리의 두 배보다 깁니다: 두 국이 E층의 공통 부분을 볼 수 없습니다(단일 홉 불가). |
 | *추천 Hot 없음* | 현재 활동 중인 유성우가 거의 없습니다. |
 

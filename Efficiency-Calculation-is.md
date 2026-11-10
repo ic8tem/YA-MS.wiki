@@ -1,4 +1,4 @@
-[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-br) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · **Íslenska** · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [ไทย](Efficiency-Calculation-th) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-tw)
+[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-BR) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · **Íslenska** · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · [עברית](Efficiency-Calculation-he) · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [ไทย](Efficiency-Calculation-th) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-TW)
 
 # Útreikningur nýtni
 
@@ -49,46 +49,56 @@ Ein lína fyrir hverja drífu sem er virk þann dag (raðað eftir ZHR), 24 dál
 
 **1. Speglunarendurvarp.** Slóð sendir merkið frá A til B aðeins ef hún snertir sporvölu (ellipsoid) með A og B í brennipunktunum (McKinley 1961). Slóðir drífu eru samsíða stefnu geislapunktsins ŝ (greinin; McKinley). Fyrir hvern punkt P í E-laginu, með einingarvigrum í átt að stöðvunum:
 
-```
-ê_A = (A − P)/|A − P|     ê_B = (B − P)/|B − P|     n̂ = (ê_A + ê_B)/|ê_A + ê_B|     speglunarskilyrði: ŝ·n̂ = 0
-```
-
-Sama lögmál liggur að baki QTFGUI eftir DJ5HG (cone scattering). Skilyrðið er samþykkt með Gauss-vikmörkum σ = 0,05 rad (um 3°) – *val forritsins*:
-
-```
-S_P = exp( −(ŝ·n̂)² / (2σ²) )
+```math
+\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
 ```
 
-**2. Vægi hvers punkts.** Afl frá undirþéttri slóð (McKinley), φ = hálft dreifihornið (takmarkað við 85°, *val*):
+Sama lögmál liggur að baki QTFGUI eftir DJ5HG og texta hans *"Die Geometrie von Meteorscatterverbindungen"* (2004): slóðin dreifir á keilu sem hefur slóðina sem ás, og aðeins viðtæki á keilunni heyrir hana. Fyrir fullkomna slóð er keiluveggurinn mjög þunnur (geislari sem er þúsundir bylgjulengda langur); forritið samþykkir skilyrðið með Gauss-vikmörkum σ = 0,05 rad (um 3°), sem standa fyrir það sem fullkomna keilan sér ekki: dreifingu geislapunkta drífanna (0,3–1,4° samkvæmt mælingum GMN), slóðir sem vindurinn beygir og endanlega lengd þeirra – *val forritsins*:
 
+```math
+S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 ```
-φ = ½·arccos(ê_A·ê_B)        w_P = 1 / [ R1·R2·(R1 + R2)·cos²φ ]
+
+**2. Vægi hvers punkts.** Afl frá undirþéttri slóð (McKinley; ITU-R P.843, jafna 3), φ = hálft dreifihornið (takmarkað við 85°, *val*), β = hornið milli slóðarinnar og útbreiðslusléttunnar A-P-B, p̂ = einingarþverill þeirrar sléttu:
+
+```math
+\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
 ```
+
+**Valkosturinn „β-horn milli slóðar og leiðar (fullur McKinley)“** (virkur sjálfgefið, varfærin stilling). Virkur: slóðir sem skera útbreiðslusléttuna eru 10–15 dB minna virði en þær sem liggja í henni, svo engin slóð er ofmetin. Óvirkur: hver slóð er vegin eins og hún lægi í sléttunni (β = 0, vægi með cos²φ), eins og fram að útgáfu 1.6. *Prófun:* á 1000 km leið er besta stefnuhorn geislapunktsins án β 15°–90° frá leiðinni eftir hæðarhorni geislapunktsins (30° með geislapunktinn í 30°, þvert á leiðina með geislapunktinn í 60°), og þverstæði geislapunkturinn er 67 % virði í 30° hæð; með β er besti geislapunkturinn alltaf eftir leiðinni og sá þverstæði fellur niður í 15 %. Með β tapast regla SM6FHZ / DH9GCD um bestu stefnu; β er áfram valkostur, virkur sjálfgefið vegna þess að hann gefur varfærnustu gildin, og sé hann gerður óvirkur kemur reglan aftur.
 
 Fjöldi loftsteina sem nær punkti er í hlutfalli við sínus hæðarhorns geislapunktsins þar (ŝ·û_P), sama leiðrétting og IMO notar fyrir ZHR.
 
+**Valkosturinn „Lengri slóðir með lágum geislapunkti (DJ5HG)“** (gátreitur fyrir ofan grafið, óvirkur sjálfgefið, með vísbendingu): DJ5HG bendir á að með lágum geislapunkti falla færri loftsteinar á km², en slóðirnar eru lengri (allt að 100 km nýtilegar) og uppfylla endurvarpslögmálið oftar. Með valkostinn virkan verður vægið min(sin El, 15/100): nýtileg lagþykkt, 15 km, deilt með sínus hæðarhornsins gefur lengd slóðarinnar, að hámarki 100 km. Yfir um 9° jafnast áhrifin tvö út. Óvirkur heldur útreikningurinn sér varfærinn.
+
+**Stilling útreiknings** (sama röð, valhnappar): **Varfærin** (sjálfgefið, varfærnustu gildin: hæð slóða frá ratsjá, venjulegar slóðir, β virkt), **Eins og DJ5HG** (102 km, lengri slóðir, β) og **Sérsniðin**, sem er valin sjálfkrafa þegar þú breytir handvirkt hæðinni, reitnum *frá ratsjá*, valkostinum um lengri slóðir eða β.
+
 **3. Summa og prósenta.** Punktar á 15 km fresti í hæð slóðanna, aðeins þar sem báðar stöðvar sjá þá ofar hæðarhorni geislans (*val*). 100 % er hagstæðasta staða geislapunktsins fyrir þá leið:
 
-```
-F(ŝ) = Σ_P w_P · S_P · max(0, ŝ·û_P)          η(ŝ) = 100 · F(ŝ) / max F   %
+```math
+F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
 ```
 
 F er reiknað einu sinni fyrir hverja leið á neti stefna (áttarhorn á 5° fresti, hæðarhorn á 2,5° fresti) og brúað.
 
+**Nýtni í dB (viðmið DJ5HG).** Prósentan miðast aðeins við bestu stöðu geislapunktsins fyrir þá leið. Til að bera saman ólíkar leiðir gefur forritið einnig nýtnina í dB miðað við fast viðmið DJ5HG: 0 dB er hámark 1000 km norður–suður-leiðar yfir miðbaug með geislapunktinn á miðbaug himins við jafndægur, reiknað með sömu hæð og sömu vægjum. DJ5HG segir gildi sín betri en 6 dB.
+
 **4. Hlið og stuðull.**
 
-```
-f_A = Σ_{P∈A} w_P·S_P·(ŝ·û_P) / Σ_P w_P·S_P·(ŝ·û_P)          I(t) = Σ_showers ZHR(t)·η(t) / 100
+```math
+f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
 ```
 
 Stafurinn í töflunni er hliðin með stærra hlutfallið. *Val forritsins (handbók, jöfnur 32–33).*
 
 ## Samanburður við DH9GCD
 
-Óháð prófun: formúla **DH9GCD** fyrir bestu stefnu, sem **DF5HC** greindi frá (ráðstefna DARC, janúar 2018), þar sem El og Az eru hæðarhorn og áttarhorn geislapunktsins séð frá þinni stöð og P er áttarhorn mótstöðvarinnar:
+Frumheimildirnar um bestu stefnu eru Eshleman & Mlodnosky og Meeks & James (Proc. IRE, 1957), Hines (1955) og tilraunaprófun á henni eftir Forsyth, Hines & Vogan (1955): aðeins geislapunktar á hálfhringnum á himninum hornrétt á helmingalínu dreifingarhornsins eru nýtilegir, fjöldi slóða vex með sin El, og nálægt miðpunktinum falla nýtilegu slóðirnar um H·tan El til hliðar, á hliðinni gegnt geislapunktinum. DJ5HG bætir við fyrirvara: með **lágan** geislapunkt beint eftir leiðinni gefur formúla McKinleys sterk merki (Hamborg–Narvík, Quadrantítar, um 19 UTC), svo „geislapunktur í línu við leiðina = nánast núll“ gildir aðeins fyrir háan geislapunkt; forritið heldur sér varfærið og sýnir viðvörunina *LÁGUR GEISLAPUNKTUR EFTIR LEIÐINNI*.
 
-```
-E = sin El · cos El · sin(P − Az)          birt sem  E% = 200 · sin El · cos El · |sin(P − Az)|
+Óháð prófun: formúla **DH9GCD** fyrir bestu stefnu, sem **DF5HC** greindi frá (ráðstefna DARC, janúar 2018) – hún á sér enga birta frumheimild – þar sem El og Az eru hæðarhorn og áttarhorn geislapunktsins séð frá þinni stöð og P er áttarhorn mótstöðvarinnar:
+
+```math
+E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
 ```
 
 Hún er mest þegar geislapunkturinn er í 45° og þvert á leiðina. DF5HC telur geislapunktinn of lágan undir 20° og **of háan yfir 70°**: þessar klukkustundir fá ↑ í töflunni og viðvörun í [Himinhvelfingunni](Sky-View-is#viðvaranir). Formúlan hunsar fjarlægð og hæðir, en er góð viðmiðun.
@@ -99,6 +109,7 @@ Hún er mest þegar geislapunkturinn er í 45° og þvert á leiðina. DF5HC tel
 |---|---|
 | Regla SM6FHZ (VUSHF 2025): besta leið hornrétt á áttarhorn geislapunkts, stefna = az geislapunkts ±90°, vikmörk ±40–50° | Líkanið endurskapar hana; þegar geislapunkturinn er í línu við leiðina og hátt á himni er nýtnin nánast núll |
 | QTFGUI eftir DJ5HG, Hamborg JO53IM – Barcelona, Kvaðrantítar, 4. janúar (dæmi úr handbók þess) | QTFGUI: 07:00 stefna 252°, −8 dB; 08:00 ekkert endurvarpssvæði; 09:00 stefna 168°, −4 dB. YA-MS (hæð 102 km eins og QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Allar þrjár aðferðirnar sjá gatið kl. 08:00, með geislapunktinn nánast í hvirfilpunkti |
+| Ferlar DJ5HG (*Die Geometrie…*, Bild 8–9: frá Hamborg og München, Quadrantítar, 4. janúar; lesnir af grafinu, um ±0,5 dB og ±15 mín.) borið saman við sjálfvirku prófunina `--prova-dj5hg` (eitt gildi á klukkustund) | Tímasetningar: gatið þegar geislapunkturinn er nálægt hvirfilpunkti fellur á sömu klukkustundir (Barcelona 07:30–08:30 á móti 07–09; Sofía 06:36–07:48 á móti 07–08; Narvík 07–08:30 á móti 07–09); Moskva er lokuð 03–10 í báðum, opin frá Hamborg til um 02:30 og frá München til um 00:30, eins og DJ5HG skrifar. Stefnur: 2–10° munur. Styrkur og lögun við 102 km (meðalfrávik og RMS-frávik frá ferlunum): ekkert β, engar lengri slóðir −1,6 / 4,0 dB; lengri slóðir +1,1 / 4,6 dB; β −5,4 / 6,2 dB en með bestu lögunina (3,0 dB eftir að meðaltalið er fjarlægt, á móti 3,6): djúpu lágmörkin með lágum geislapunkti koma fram (Barcelona −15,6 dB kl. 17 á móti −16 dB kl. 19:36; Sofía −18,5 dB kl. 20 á móti −14 dB). β og lengri slóðir (*Eins og DJ5HG*) −2,2 / 4,7 dB; varfærna stillingin (ratsjárhæð 89,5 km, β virkt, engar lengri slóðir) −6,9 / 7,6 dB, lögun 3,3 dB. Án β sýnir YA-MS varla lágmarkið þegar geislapunkturinn er lágur og nánast í stefnu leiðarinnar (−8,6 og −10,4 dB): þetta er fyrirvari DJ5HG sjálfs, þess vegna viðvörunin |
 | Úrtak á 5 km fresti í stað 15 km | prósenturnar breytast um minna en 0,3 einingar |
 
-> Kvarðinn sem OH5IY og MCG_MS nota er ekki þekktur í smáatriðum (handbækur MS-Soft eru ekki aðgengilegar): berðu prósenturnar saman við þessi forrit áður en þú lítur á þær sem jafngildar. Líkanið tekur aðeins til undirþéttra slóða, með stefnulausum (ísótrópískum) loftnetum; yfirþéttir blossar og stopull bakgrunnur eru ekki í nýtninni (stopula bakgrunninn táknar ratsjárflæðið).
+> Skjölun MS-Soft 5.2 skilgreinir nýtni OH5IY sem afstæðan stuðul eingöngu fyrir undirþéttar slóðir, með tveimur þáttum (hæðarhorni geislapunktsins, best um 45°, og horni við leiðina, best 90°) og lágmarki sem hækkað er handvirkt í 20 % fyrir yfirþéttar slóðir; formúlan er óbirt. MCG_MS reiknar hana fyrir fjórar fastar stefnur og, með staðsetningarkóða DX-stöðvarinnar, fyrir raunverulegu leiðina. Líkanið tekur aðeins til undirþéttra slóða, með stefnulausum (ísótrópískum) loftnetum; yfirþéttir blossar og stopull bakgrunnur eru ekki í nýtninni (stopula bakgrunninn táknar ratsjárflæðið).

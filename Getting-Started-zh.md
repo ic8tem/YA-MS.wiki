@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · **中文** · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · **中文** · [中文 (繁體)](Getting-Started-zh-TW)
 
 # 入门
 
@@ -26,14 +26,15 @@
 | **余迹高度 km** + **来自雷达** | 流星余迹的高度（默认 90 km）。勾选*来自雷达*时，使用 Collm 雷达测得的最常见高度（众数）；参见[雷达流量](Radar-Flux-zh)。 |
 | **波瓣仰角 °** | 您的天线波瓣的最低仰角（0° = 地平线）。只使用两个电台都能在此仰角以上看到的 E 层点。 |
 | **八木天线：横梁 m** | 您的八木天线横梁长度。程序显示以 λ 表示的长度、增益（DL6WU 曲线）以及水平和垂直方向的 −3 dB 波瓣；参见[几何与路径损耗](Geometry-and-Path-Loss-zh#天线增益与波瓣)。低于 2 λ 时估算较粗略。 |
-| **热点距中点 km** | Hot A 和 Hot B 到中点的距离，30–400 km（默认 150 km，与 AMS Bulletin 203 / W8WN / MSHV 相同）。 |
+| **热点距中点 km** + **auto (AMS)** | Hot A 和 Hot B 到中点的距离。勾选 *auto (AMS)*（默认）时，按 DJ5HG 引用的 J. Richardson（AMS）天线偏角表确定：1000 km 为 13°，1250 km 为 11°，1500 和 2000 km 为 10°（距中点约 115、121、132 和 176 km）。取消勾选可手动输入 30–400 km（MSHV 使用 150 km）。 |
 
 **第 3 行 – 时间**
 
 | 控件 | 作用 |
 |---|---|
 | **时间** | UTC 时钟。 |
-| **天穹时间（±36 h）** | 将[天穹](Sky-View-zh)和 [GRAVES 雷达](GRAVES-Radar-zh)选项卡前后移动最多 36 小时，步长 15 分钟。 |
+| **计算日期（UTC）** | [预报计算](Sky-View-zh)和 [GRAVES 雷达](GRAVES-Radar-zh)的计算日期（默认为今天），时刻取当天的当前时间。 |
+| **小时（−12 至 +36 h）** | 将计算时刻在该时间之前 12 小时到之后 36 小时之间移动，步长 15 分钟。旁边显示*计算时间：当前*或*计算时间：dd/mm hh:mm UTC*。 |
 | **实时** | 回到当前时刻。 |
 | **24 h 表格的日期（UTC）** | [效率计算](Efficiency-Calculation-zh)和 GRAVES 时间线中显示的日期。 |
 

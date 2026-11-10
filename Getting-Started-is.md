@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · **Íslenska** · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · **Íslenska** · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Fyrstu skrefin
 
@@ -26,14 +26,15 @@ Fyrir ofan flipana eru þrjár raðir stýringa sem gilda fyrir alla flipa. Hnap
 | **Hæð slóða km** + **frá ratsjá** | Hæð loftsteinaslóðanna (sjálfgefið 90 km). Þegar hakað er við *frá ratsjá* er notuð algengasta hæðin (tíðasta gildið) sem Collm-ratsjáin mælir; sjá [Ratsjárflæði](Radar-Flux-is). |
 | **Hæðarhorn geisla °** | Lægsta hæðarhorn loftnetsgeislans (0° = sjóndeildarhringur). Aðeins punktar í E-laginu sem báðar stöðvar sjá ofar þessu hæðarhorni eru notaðir. |
 | **Yagi-loftnet: bóma m** | Lengd bómunnar á Yagi-loftnetinu þínu. Forritið sýnir lengdina í λ, mögnunina (DL6WU-ferillinn) og −3 dB geislann, láréttan og lóðréttan; sjá [Rúmfræði og deyfing](Geometry-and-Path-Loss-is#loftnetsmögnun-og-geisli). Undir 2 λ er matið gróft. |
-| **Heitur blettur frá miðpunkti km** | Fjarlægð Hot A og Hot B frá miðpunktinum, 30–400 km (sjálfgefið 150 km, eins og í AMS Bulletin 203 / W8WN / MSHV). |
+| **Heitur blettur frá miðpunkti km** + **auto (AMS)** | Fjarlægð Hot A og Hot B frá miðpunktinum. Þegar hakað er við *auto (AMS)* (sjálfgefið) fylgir hún töflu J. Richardsons (AMS) um frávik loftnets, sem DJ5HG vitnar í: 13° við 1000 km, 11° við 1250 km, 10° við 1500 og 2000 km (um 115, 121, 132 og 176 km frá miðpunktinum). Taktu hakið af til að slá inn 30–400 km handvirkt (MSHV notar 150 km). |
 
 **Röð 3 – tími**
 
 | Stýring | Hvað hún gerir |
 |---|---|
 | **Tími** | UTC-klukka. |
-| **Tími himinhvelfingar (±36 klst.)** | Færir [Himinhvelfinguna](Sky-View-is) og flipann [GRAVES-ratsjá](GRAVES-Radar-is) allt að 36 klukkustundir aftur á bak eða fram, í 15 mínútna skrefum. |
+| **Dagsetning útreiknings (UTC)** | Dagur útreikningsins fyrir [Spáreikning](Sky-View-is) og [GRAVES-ratsjá](GRAVES-Radar-is) (sjálfgefið í dag), á núverandi tíma sólarhringsins. |
+| **Klukkustundir (−12 til +36 klst.)** | Færir tíma útreikningsins frá 12 klukkustundum á undan til 36 klukkustunda á eftir þeim tíma, í 15 mínútna skrefum. Við hliðina: *Útreikningur fyrir: núna* eða *Útreikningur fyrir: dd/mm hh:mm UTC*. |
 | **Rauntími** | Aftur til líðandi stundar. |
 | **Dagur fyrir 24 klst. töfluna (UTC)** | Dagurinn sem sýndur er í [Útreikningi nýtni](Efficiency-Calculation-is) og á tímalínu GRAVES. |
 

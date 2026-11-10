@@ -1,4 +1,4 @@
-[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-br) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [ไทย](Credits-and-Thanks-th) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · **中文** · [中文 (繁體)](Credits-and-Thanks-zh-tw)
+[English](Credits-and-Thanks) · [Italiano](Credits-and-Thanks-it) · [Deutsch](Credits-and-Thanks-de) · [Nederlands](Credits-and-Thanks-nl) · [Français](Credits-and-Thanks-fr) · [Español](Credits-and-Thanks-es) · [Português](Credits-and-Thanks-pt) · [Português (Brasil)](Credits-and-Thanks-pt-BR) · [Dansk](Credits-and-Thanks-da) · [Norsk](Credits-and-Thanks-nb) · [Svenska](Credits-and-Thanks-sv) · [Íslenska](Credits-and-Thanks-is) · [Eesti](Credits-and-Thanks-et) · [Lietuvių](Credits-and-Thanks-lt) · [Latviešu](Credits-and-Thanks-lv) · [Polski](Credits-and-Thanks-pl) · [Čeština](Credits-and-Thanks-cs) · [Magyar](Credits-and-Thanks-hu) · [Română](Credits-and-Thanks-ro) · [Ελληνικά](Credits-and-Thanks-el) · [Русский](Credits-and-Thanks-ru) · [Українська](Credits-and-Thanks-uk) · [Türkçe](Credits-and-Thanks-tr) · [Afrikaans](Credits-and-Thanks-af) · [العربية](Credits-and-Thanks-ar) · [עברית](Credits-and-Thanks-he) · [اردو](Credits-and-Thanks-ur) · [हिन्दी](Credits-and-Thanks-hi) · [বাংলা](Credits-and-Thanks-bn) · [ไทย](Credits-and-Thanks-th) · [Bahasa Indonesia](Credits-and-Thanks-id) · [Tagalog](Credits-and-Thanks-tl) · [日本語](Credits-and-Thanks-ja) · [한국어](Credits-and-Thanks-ko) · **中文** · [中文 (繁體)](Credits-and-Thanks-zh-TW)
 
 # 致谢
 
@@ -24,10 +24,9 @@ YA-MS 建立在众多业余无线电爱好者、科学家和机构的工作之�
 | **VK5DJ** John Drew | Yagi Calculator |
 | **W8WN** Shelby | 最佳仰角和天线偏角（AMS Bulletin 203 表） |
 | **LZ2HV** | MSHV：Hot A / Hot B 参考 |
-| **GM8JBJ** John | 流星散射路径损耗（最小 182 dB） |
+| **GM8JBJ** John | 流星散射路径损耗；引用 **G4BAO** John Worsnop 计算的 172–190 dB |
 | **PE1ITR** Rob Hardenberg | GRAVES 雷达：扇区、步进和波束时序（DUBUS 4/2007，2021 年更新） |
 | **DL1DBC** | Swan Meteor Skyview，天穹图形的参考 |
-| **G0ISW** Philip | 无线电最大每小时数 |
 | **IZ5TEK** Rossano | 流星雨数据（scattertek） |
 | G3WZT、DH8BQA、WB2FKO、IU6GIR | 文章中的其他参考文献 |
 

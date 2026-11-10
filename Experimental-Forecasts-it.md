@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · **Italiano** · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · **Italiano** · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Attuazione sperimentale previsioni
 
@@ -27,17 +27,16 @@ La riga arancione sotto i comandi mostra la regola con i numeri attuali, per ese
 
 ## Dal radar alla banda radioamatoriale
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Fonte:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, maggio 2025 – numero e intensità delle riflessioni scalano con **λ³**, la durata con **λ²** (432 MHz sta 14–15 dB sotto 144 MHz e dura 1/9). **Verifica:** la dipendenza da λ³ è la stessa dell'equazione delle scie sottodense di McKinley. Con k = 3, 1000 meteore/ora a Collm diventano circa **16 riflessioni/ora a 144 MHz**; gli osservatori RMOB di GRAVES su 143,050 MHz contano di solito **da 20 a 140 eco/ora** (bollettino RMOB, giugno 2018): l'ordine di grandezza è compatibile e la differenza è il fattore di stazione K. (Eq. 44–45 del manuale.)
+**Fonte:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, maggio 2025 – numero e intensità delle riflessioni scalano con **λ³**, la durata con **λ²** (432 MHz sta 14–15 dB sotto 144 MHz e dura 1/9). **Verifica:** nell'equazione di McKinley λ³ è la potenza di una singola scia sottodensa, non il numero di scie; con indice di massa 2 il numero di scie sopra una soglia fissa scala circa come λ^1,5 (IZ5TEK; OH5IY). Il programma mantiene k = 3, la regola sperimentale di SM6FHZ, e lo dichiara; il k giusto per la tua stazione viene dal confronto con RMOB. In forward scatter anche la durata cresce con sec²φ (McKinley; OH5IY): Collm misura in backscatter (φ = 0), quindi la previsione moltiplica per sec²φ al punto medio della tratta (×4 a 60°, ×8,5 a 70°, ×33 a 80°). Con k = 3, 1000 meteore/ora a Collm diventano circa **16 riflessioni/ora a 144 MHz**; gli osservatori RMOB di GRAVES su 143,050 MHz contano di solito **da 20 a 140 eco/ora** (bollettino RMOB, giugno 2018): l'ordine di grandezza è compatibile e la differenza è il fattore di stazione K. (Eq. 44–45 del manuale.)
 
 ## Prossime 24 ore
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Persistenza:** il valore traslato della stessa ora del giorno prima (o di due giorni prima se manca), corretto per la variazione dell'**indice sciami della tratta** I (Σ ZHR × efficienza, vedi [Calcolo dell'efficienza](Efficiency-Calculation-it#il-modello)). La costante 10 rappresenta il fondo sporadico e limita la correzione quando l'indice è piccolo. *Scelta del programma (eq. 47 del manuale).*
@@ -65,8 +64,8 @@ Mese e anno vengono dal nome del file (`…_MMAAAArmob…`) o dall'intestazione;
 
 **Ricavare l'esponente.** Con K = 1, dalla mediana dei rapporti RMOB/Collm sulle ore in comune (almeno 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Scelta del programma (eq. 46 del manuale).* La finestra di dialogo mostra le ore in comune, il rapporto mediano e k; **Sì** applica k (e imposta K = 1), **No** mantiene k = 3 – poi regola K a mano sul valore suggerito nella stessa finestra.

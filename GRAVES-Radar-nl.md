@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · **Nederlands** · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · **Nederlands** · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # Radar GRAVES
 
@@ -16,7 +16,7 @@ Het tabblad behandelt **GRAVES → jij** als een zelfstandig meteorscatter-traje
 
 | Element | Wat het doet |
 |---|---|
-| **Nu** | Zet de tijd van de hemelkoepel terug op realtime (het tabblad volgt de schuifregelaar *Tijd hemelkoepel*). |
+| **Nu** | Zet de berekening terug op realtime: de datum van vandaag en de urenschuifregelaar op nul (het tabblad volgt *Berekeningsdatum* en *Uren*). |
 | **GRAVES als DX instellen** | Het tegenstation wordt GRAVES (JN27SI, hoogte 200 m) en het hoofdtraject wordt herberekend: alle andere tabbladen tonen dan het traject naar GRAVES. |
 | **Bundelvolgorde** | *0,8 s per stap · cyclus 4,8 s (PE1ITR 2021)* (standaard) of *3,2 s per stap · cyclus 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ De volgorde is gekoppeld aan **UTC** (PE1ITR): de stap die nu wordt belicht, wor
 
 Een spoor is alleen hoorbaar als de bundel het belicht terwijl het bestaat:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s is een typische duur van een onderdicht spoor op 143 MHz – een vaste waarde, *keuze van het programma* (de λ²-regel van SM6FHZ schaalt de duur tussen banden, maar geeft geen startwaarde).
 
 ### Verwachte echo's (experimenteel)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 De voorspelling uit [Experimentele voorspelling](Experimental-Forecasts-nl) (die de stationsfactor K al bevat) wordt met de regel van SM6FHZ (dezelfde exponent k) van haar frequentie f_fc omgerekend naar 143,050 MHz, gecorrigeerd met de verhouding van de zwermindexen van de twee trajecten (de constante 10 staat voor de sporadische achtergrond, zoals in de voorspelling) en vermenigvuldigd met de detectiefactor. Alleen indicatief: vergelijk met de RMOB-waarnemers.

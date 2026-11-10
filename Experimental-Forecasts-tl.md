@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · **Tagalog** · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · **Tagalog** · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Eksperimental na pagtataya
 
@@ -27,17 +27,16 @@ Ipinapakita ng kahel na linya sa ilalim ng mga kontrol ang tuntunin na may kasal
 
 ## Mula sa radar patungo sa amateur band
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Sanggunian:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, Mayo 2025 – ang bilang at lakas ng mga repleksiyon ay sumusunod sa **λ³**, ang tagal sa **λ²** (ang 432 MHz ay 14–15 dB na mas mababa sa 144 MHz at tumatagal nang 1/9). **Pagsusuri:** ang pagdepende sa λ³ ay kapareho ng nasa underdense na ekwasyon ni McKinley. Kapag k = 3, ang 1000 meteor/oras sa Collm ay nagiging mga **16 na repleksiyon/oras sa 144 MHz**; karaniwang nakabibilang ang mga RMOB observer ng GRAVES sa 143.050 MHz ng **20 hanggang 140 echo/oras** (bulletin ng RMOB, Hunyo 2018): magkatugma ang order of magnitude, at ang pagkakaiba ay ang station factor K. (Manwal eq. 44–45.)
+**Sanggunian:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, Mayo 2025 – ang bilang at lakas ng mga repleksiyon ay sumusunod sa **λ³**, ang tagal sa **λ²** (ang 432 MHz ay 14–15 dB na mas mababa sa 144 MHz at tumatagal nang 1/9). **Pagsusuri:** sa ekwasyon ni McKinley, ang λ³ ay ang lakas ng isang underdense na bakas, hindi ang bilang ng mga bakas; sa mass index na 2, ang bilang ng mga bakas na lampas sa isang nakapirming threshold ay sumusunod nang humigit-kumulang sa λ^1.5 (IZ5TEK; OH5IY). Pinananatili ng programa ang k = 3, ang eksperimental na tuntunin ni SM6FHZ, at sinasabi ito; ang tamang k para sa iyong istasyon ay nagmumula sa paghahambing sa RMOB. Sa forward scatter, humahaba rin ang tagal kasabay ng sec²φ (McKinley; OH5IY): sumusukat ang Collm sa backscatter (φ = 0), kaya pinararami ng pagtataya ang sec²φ sa gitnang punto ng landas (×4 sa 60°, ×8.5 sa 70°, ×33 sa 80°). Kapag k = 3, ang 1000 meteor/oras sa Collm ay nagiging mga **16 na repleksiyon/oras sa 144 MHz**; karaniwang nakabibilang ang mga RMOB observer ng GRAVES sa 143.050 MHz ng **20 hanggang 140 echo/oras** (bulletin ng RMOB, Hunyo 2018): magkatugma ang order of magnitude, at ang pagkakaiba ay ang station factor K. (Manwal eq. 44–45.)
 
 ## Susunod na 24 na oras
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Persistence:** ang iniskalang halaga ng parehong oras noong nakaraang araw (o dalawang araw bago kung nawawala), na itinama ng pagbabago ng **indeks ng mga shower sa landas** I (Σ ZHR × episyensya, tingnan ang [Kalkulasyon ng episyensya](Efficiency-Calculation-tl#ang-modelo)). Ang constant na 10 ay kumakatawan sa sporadic na background at nililimitahan ang koreksiyon kapag maliit ang indeks. *Pagpili ng programa (manwal eq. 47).*
@@ -65,8 +64,8 @@ Ang buwan at taon ay kinukuha mula sa pangalan ng file (`…_MMYYYYrmob…`) o m
 
 **Pag-aangkop ng exponent.** Kapag K = 1, mula sa median ng mga ratio na RMOB/Collm sa magkatugmang oras (hindi bababa sa 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Pagpili ng programa (manwal eq. 46).* Ipinapakita ng dialog ang magkatugmang oras, ang median na ratio at ang k; inilalapat ng **Oo** ang k (at itinatakda ang K = 1), pinananatili ng **Hindi** ang k = 3 – pagkatapos ay ayusin nang mano-mano ang K sa halagang iminumungkahi sa parehong dialog.

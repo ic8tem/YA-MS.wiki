@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · **हिन्दी** · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · **हिन्दी** · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # उल्का वर्षाएँ
 
@@ -22,7 +22,8 @@
 | v km/s, r | भूकेंद्रीय गति और जनसंख्या सूचकांक |
 | ZHR | शिखर ZHR (*परि.* = परिवर्तनशील) |
 | प्रकार | *दृश्य* या *रेडियो, दिवसकालीन* |
-| आज सक्रिय | उल्का वर्षा अभी सक्रिय हो तो *हाँ* |
+
+**आज (UTC) सक्रिय** उल्का वर्षाएँ पीले पारदर्शी आवरण और मोटे अक्षरों से हाइलाइट की जाती हैं।
 
 ## अगला शिखर
 
@@ -38,9 +39,8 @@
 
 ## गतिविधि प्रोफ़ाइल और रेडिएंट का खिसकाव
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 और λ_max IMO कैलेंडर से; ढलान B (शिखर से पहले और बाद में अलग) और दैनिक खिसकाव dα/dλ, dδ/dλ `data/sciami.csv` में लिखे **कार्यकारी मान** हैं (IMO की खिसकाव तालिका अभी दर्ज नहीं की गई है)। *पुस्तिका समी. 9 और 13।* एंटीहेलियन स्रोत की स्थिति IMO तालिका 6 की तिथियों के बीच रैखिक रूप से अंतर्वेशित होती है (`data/ant_radiante.csv`; 10 दिसंबर – 20 सितंबर सक्रिय, ZHR लगभग 4)।
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 और λ_max IMO कैलेंडर से; ढलान B
 
 `data/sciami.csv` एक सादी पाठ फ़ाइल है (विभाजक `;`) जिसे आप संपादित कर सकते हैं: कोड, नाम, आरंभ और अंत (MM-DD), λ max, विषुवांश, क्रांति, खिसकाव, v, r, ZHR, पहले/बाद का B, प्रकार (V दृश्य, R दिवसकालीन रेडियो)। यदि कोई पंक्ति गलत हो, तो प्रोग्राम शुरू होने पर संदेश दिखाता है और उसे अनदेखा करता है।
 
-स्रोत: International Meteor Organization – Meteor Shower Calendar 2026 और 2027, [www.imo.net](https://www.imo.net) (तालिकाएँ 5, 6 और 7); Philip G0ISW (अधिकतम रेडियो प्रति घंटा दरें); Rossano IZ5TEK (scattertek)।
+स्रोत: International Meteor Organization – Meteor Shower Calendar 2026 और 2027, [www.imo.net](https://www.imo.net) (तालिकाएँ 5, 6 और 7); Rossano IZ5TEK (scattertek)।

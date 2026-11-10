@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · **עברית** · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · **עברית** · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # מטרים
 
@@ -22,7 +22,8 @@
 | v km/s, ‏r | מהירות גאוצנטרית ומדד האוכלוסייה |
 | ZHR | ZHR בשיא (*משתנה* = משתנה) |
 | סוג | *חזותי* או *רדיו, יומי* |
-| פעיל היום | *כן* כשהמטר פעיל כעת |
+
+המטרים **הפעילים היום (UTC)** מסומנים בהדגשה צהובה שקופה ובגופן מודגש.
 
 ## השיא הבא
 
@@ -38,9 +39,8 @@
 
 ## פרופיל הפעילות והיסחפות הרדיאנט
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, ‏α0, ‏δ0 ו-λ_max מלוח השנה של IMO; השיפועים B (שונים לפני השיא ואחריו) וההיסחפויות היומיות dα/dλ, ‏dδ/dλ הם **ערכי עבודה** הרשומים ב-`data/sciami.csv` (טבלת ההיסחפות של IMO טרם הוזנה). *משוואות 9 ו-13 במדריך.* מיקום מקור אנטי-הליון מאונטרפל לינארית בין התאריכים של טבלה 6 של IMO ‏(`data/ant_radiante.csv`; פעיל מ-10 בדצמבר עד 20 בספטמבר, ZHR כ-4).
@@ -49,4 +49,4 @@ ZHR_max, ‏α0, ‏δ0 ו-λ_max מלוח השנה של IMO; השיפועים B
 
 `data/sciami.csv` הוא קובץ טקסט פשוט (מפריד `;`) שאפשר לערוך: קוד, שם, התחלה וסיום (MM-DD), ‏λ max, עלייה ישרה, נטייה, היסחפויות, v, ‏r, ‏ZHR, ‏B לפני/אחרי, סוג (V חזותי, R רדיו יומי). אם שורה שגויה, התוכנה מציגה הודעה בהפעלה ומתעלמת ממנה.
 
-מקורות: International Meteor Organization – Meteor Shower Calendar 2026 ו-2027, ‏[www.imo.net](https://www.imo.net) (טבלאות 5, 6 ו-7); ‏Philip G0ISW (קצבים שעתיים מרביים ברדיו); Rossano IZ5TEK ‏(scattertek).
+מקורות: International Meteor Organization – Meteor Shower Calendar 2026 ו-2027, ‏[www.imo.net](https://www.imo.net) (טבלאות 5, 6 ו-7); ‏Rossano IZ5TEK ‏(scattertek).

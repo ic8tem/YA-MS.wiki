@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · **עברית** · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · **עברית** · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # מכ״ם GRAVES
 
@@ -16,7 +16,7 @@
 
 | פקד | מה הוא עושה |
 |---|---|
-| **עכשיו** | מחזיר את זמן כיפת השמיים לזמן אמת (הלשונית עוקבת אחרי המחוון *זמן כיפת השמיים*). |
+| **עכשיו** | מחזיר את החישוב לזמן אמת: תאריך היום ומחוון השעות על אפס (הלשונית עוקבת אחרי *תאריך החישוב* ו-*שעות*). |
 | **קבע את GRAVES כ-DX** | תחנת ה-DX הופכת ל-GRAVES (‏JN27SI, גובה 200 m) והנתיב הראשי מחושב מחדש: כל שאר הלשוניות מציגות אז את נתיב GRAVES. |
 | **רצף האלומה** | *0.8 s לצעד · מחזור 4.8 s (PE1ITR 2021)* (ברירת מחדל) או *3.2 s לצעד · מחזור 19.2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@
 
 שובל נשמע רק אם האלומה מאירה אותו בזמן שהוא קיים:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 ‏0.3 s הוא משך טיפוסי של שובל תת-צפוף ב-143 MHz – ערך קבוע, *בחירה של התוכנה* (כלל ה-λ² של SM6FHZ משנה את המשכים בין פסים אך אינו נותן ערך התחלתי).
 
 ### הדים צפויים (ניסיוני)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 התחזית של [תחזיות ניסיוניות](Experimental-Forecasts-he) (שכבר כוללת את מקדם התחנה K) מותאמת מהתדר שלה f_fc ל-143.050 MHz בכלל של SM6FHZ (אותו מעריך k), מתוקנת ביחס שבין מדדי המטרים של שני הנתיבים (הקבוע 10 מייצג את רקע הספורדיים, כמו בתחזית) ומוכפלת במקדם הגילוי. משוער בלבד: השוו לצופי RMOB.

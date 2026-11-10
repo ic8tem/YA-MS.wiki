@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · **Norsk** · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · **Norsk** · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Svermer
 
@@ -22,7 +22,8 @@ Svermkatalogen som alle beregningene bruker: **45 svermer** fra **IMO Meteor Sho
 | v km/s, r | Geosentrisk hastighet og populasjonsindeks |
 | ZHR | Maksimal ZHR (*var.* = variabel) |
 | Type | *visuell* eller *radio, dagtid* |
-| Aktiv i dag | *ja* når svermen er aktiv nå |
+
+Svermene som er **aktive i dag (UTC)**, er uthevet med et gult slør og fet skrift.
 
 ## Neste maksimum
 
@@ -38,9 +39,8 @@ Katalogen inneholder de **mindre svermene** på IMO-listen – for eksempel Okto
 
 ## Aktivitetsprofil og radiantens forflytning
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 og λ_max fra IMO-kalenderen; stigningstallene B (ulike før og etter maksimum) og de daglige forflytningene dα/dλ, dδ/dλ er **arbeidsverdier** skrevet i `data/sciami.csv` (IMOs tabell over radiantforflytning er ennå ikke lagt inn). *Håndbokens likn. 9 og 13.* Posisjonen til Antihelion-kilden interpoleres lineært mellom datoene i IMOs tabell 6 (`data/ant_radiante.csv`; aktiv 10. desember – 20. september, ZHR ca. 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 og λ_max fra IMO-kalenderen; stigningstallene B (ulike før o
 
 `data/sciami.csv` er en vanlig tekstfil (skilletegn `;`) som du kan redigere: kode, navn, start og slutt (MM-DD), λ max, R.A., Dekl., forflytninger, v, r, ZHR, B før/etter, type (V visuell, R radio dagtid). Hvis en linje er feil, viser programmet en melding ved oppstart og ignorerer den.
 
-Kilder: International Meteor Organization – Meteor Shower Calendar 2026 og 2027, [www.imo.net](https://www.imo.net) (tabell 5, 6 og 7); Philip G0ISW (maksimale radio-timerater); Rossano IZ5TEK (scattertek).
+Kilder: International Meteor Organization – Meteor Shower Calendar 2026 og 2027, [www.imo.net](https://www.imo.net) (tabell 5, 6 og 7); Rossano IZ5TEK (scattertek).

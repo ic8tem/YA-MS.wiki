@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · **Latviešu** · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · **Latviešu** · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Darba sākšana
 
@@ -26,14 +26,15 @@ Virs cilnēm ir trīs vadības rindas, kas attiecas uz visām cilnēm. Poga **Va
 | **Sliežu augstums km** + **no radara** | Meteoru sliežu augstums (noklusējumā 90 km). Ja atzīmēts *no radara*, tiek izmantots biežākais augstums (moda), ko izmērījis Collm radars; sk. [Radara meteoru skaits](Radar-Flux-lv). |
 | **Ziedlapiņas elevācija °** | Tavas antenas ziedlapiņas zemākā elevācija (0° = horizonts). Tiek izmantoti tikai tie E slāņa punkti, ko abas stacijas redz virs šīs elevācijas. |
 | **Yagi antena: traverse m** | Tavas Yagi antenas traverses garums. Programma rāda garumu λ, pastiprinājumu (DL6WU līkne) un −3 dB ziedlapiņu horizontāli un vertikāli; sk. [Ģeometrija un vājinājums](Geometry-and-Path-Loss-lv#antenas-pastiprinājums-un-ziedlapiņa). Zem 2 λ novērtējums ir neprecīzs. |
-| **Hot spot no viduspunkta km** | Hot A un Hot B attālums no viduspunkta, 30–400 km (noklusējumā 150 km, kā AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot no viduspunkta km** + **auto (AMS)** | Hot A un Hot B attālums no viduspunkta. Ja atzīmēts *auto (AMS)* (noklusējums), tas seko J. Richardson (AMS) antenas nobīžu tabulai, ko citē DJ5HG: 13° pie 1000 km, 11° pie 1250 km, 10° pie 1500 un 2000 km (aptuveni 115, 121, 132 un 176 km no viduspunkta). Noņem atzīmi, lai ievadītu 30–400 km ar roku (MSHV izmanto 150 km). |
 
 **3. rinda – laiks**
 
 | Vadīkla | Ko tā dara |
 |---|---|
 | **Laiks** | UTC pulkstenis. |
-| **Debess velves laiks (±36 h)** | Pārvieto [debess velvi](Sky-View-lv) un cilni [GRAVES radars](GRAVES-Radar-lv) līdz 36 stundām atpakaļ vai uz priekšu ar 15 minūšu soli. |
+| **Aprēķina datums (UTC)** | Aprēķina diena cilnēm [Prognozes aprēķins](Sky-View-lv) un [GRAVES radars](GRAVES-Radar-lv) (noklusējumā šodiena) pašreizējā diennakts laikā. |
+| **Stundas (no −12 līdz +36 h)** | Pārvieto aprēķina brīdi no 12 stundām pirms līdz 36 stundām pēc šī laika ar 15 minūšu soli. Blakus: *Aprēķins uz: tagad* vai *Aprēķins uz: dd/mm hh:mm UTC*. |
 | **Reālais laiks** | Atpakaļ uz tagadni. |
 | **Diena 24 h tabulai (UTC)** | Diena, kas tiek rādīta cilnē [Efektivitātes aprēķins](Efficiency-Calculation-lv) un GRAVES hronoloģijā. |
 

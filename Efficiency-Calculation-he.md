@@ -1,4 +1,4 @@
-[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-br) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · **עברית** · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [ไทย](Efficiency-Calculation-th) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-tw)
+[English](Efficiency-Calculation) · [Italiano](Efficiency-Calculation-it) · [Deutsch](Efficiency-Calculation-de) · [Nederlands](Efficiency-Calculation-nl) · [Français](Efficiency-Calculation-fr) · [Español](Efficiency-Calculation-es) · [Português](Efficiency-Calculation-pt) · [Português (Brasil)](Efficiency-Calculation-pt-BR) · [Dansk](Efficiency-Calculation-da) · [Norsk](Efficiency-Calculation-nb) · [Svenska](Efficiency-Calculation-sv) · [Íslenska](Efficiency-Calculation-is) · [Eesti](Efficiency-Calculation-et) · [Lietuvių](Efficiency-Calculation-lt) · [Latviešu](Efficiency-Calculation-lv) · [Polski](Efficiency-Calculation-pl) · [Čeština](Efficiency-Calculation-cs) · [Magyar](Efficiency-Calculation-hu) · [Română](Efficiency-Calculation-ro) · [Ελληνικά](Efficiency-Calculation-el) · [Русский](Efficiency-Calculation-ru) · [Українська](Efficiency-Calculation-uk) · [Türkçe](Efficiency-Calculation-tr) · [Afrikaans](Efficiency-Calculation-af) · [العربية](Efficiency-Calculation-ar) · **עברית** · [اردو](Efficiency-Calculation-ur) · [हिन्दी](Efficiency-Calculation-hi) · [বাংলা](Efficiency-Calculation-bn) · [ไทย](Efficiency-Calculation-th) · [Bahasa Indonesia](Efficiency-Calculation-id) · [Tagalog](Efficiency-Calculation-tl) · [日本語](Efficiency-Calculation-ja) · [한국어](Efficiency-Calculation-ko) · [中文](Efficiency-Calculation-zh) · [中文 (繁體)](Efficiency-Calculation-zh-TW)
 
 # חישוב היעילות
 
@@ -49,46 +49,56 @@
 
 **1. החזרה ספקולרית.** שובל שולח את האות מ-A ל-B רק אם הוא משיק לאליפסואיד שמוקדיו A ו-B ‏(McKinley 1961). השובלים של מטר מקבילים לכיוון הרדיאנט ŝ (המאמר; McKinley). עבור כל נקודה P בשכבת E, עם וקטורי יחידה לעבר התחנות:
 
-```
-ê_A = (A − P)/|A − P|     ê_B = (B − P)/|B − P|     n̂ = (ê_A + ê_B)/|ê_A + ê_B|     specular condition: ŝ·n̂ = 0
-```
-
-אותו חוק עומד בבסיס QTFGUI של DJ5HG (פיזור חרוטי). התנאי מתקבל עם סובלנות גאוסית σ = 0.05 rad (כ-3°) – *בחירה של התוכנה*:
-
-```
-S_P = exp( −(ŝ·n̂)² / (2σ²) )
+```math
+\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
 ```
 
-**2. משקל כל נקודה.** הספק של שובל תת-צפוף (McKinley), ‏φ = מחצית זווית הפיזור (מוגבלת ל-85°, *בחירה*):
+אותו חוק עומד בבסיס QTFGUI של DJ5HG ובבסיס הטקסט שלו *"Die Geometrie von Meteorscatterverbindungen"* (2004): השובל מפזר על חרוט שצירו הוא השובל, ורק מקלט הנמצא על החרוט שומע אותו. בשובל אידאלי דופן החרוט דקה מאוד (מקרן באורך אלפי אורכי גל); התוכנה מקבלת את התנאי עם סובלנות גאוסית σ = 0.05 rad (כ-3°), המייצגת את מה שהחרוט האידאלי אינו רואה: פיזור הרדיאנטים של המטרים (0.3–1.4° לפי מדידות GMN), שובלים שהרוח מכופפת ואורכם הסופי – *בחירה של התוכנה*:
 
+```math
+S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 ```
-φ = ½·arccos(ê_A·ê_B)        w_P = 1 / [ R1·R2·(R1 + R2)·cos²φ ]
+
+**2. משקל כל נקודה.** הספק של שובל תת-צפוף (McKinley; ‏ITU-R P.843, משוואה 3), ‏φ = מחצית זווית הפיזור (מוגבלת ל-85°, *בחירה*), ‏β = הזווית בין השובל למישור ההתפשטות A-P-B, ‏p̂ = וקטור היחידה הניצב למישור זה:
+
+```math
+\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
 ```
+
+**האפשרות "זווית β בין השובל לנתיב (McKinley מלא)"** (פעילה כברירת מחדל, ההגדרה הזהירה). פעילה: שובלים שחוצים את מישור ההתפשטות שווים 10–15 dB פחות מאלה שנמצאים בו, כך ששום שובל אינו מוערך יתר על המידה. כבויה: כל שובל נשקל כאילו הוא נמצא במישור (β = 0, משקל עם cos²φ), כמו עד גרסה 1.6. *בדיקה:* בנתיב של 1000 km, ללא β האזימוט הטוב ביותר של הרדיאנט נמצא 15°–90° מהנתיב, בהתאם להגבהת הרדיאנט (30° כשהרדיאנט ב-30°, ניצב לנתיב כשהרדיאנט ב-60°), והרדיאנט הניצב שווה 67 % בהגבהה של 30°; עם β הרדיאנט הטוב ביותר תמיד לאורך הנתיב והניצב יורד ל-15 %. עם β הולך לאיבוד כלל הכיוון הטוב ביותר של SM6FHZ / DH9GCD; β נשארת אפשרות, פעילה כברירת מחדל כי היא נותנת את הערכים הזהירים ביותר, וכיבויה מחזיר את הכלל.
 
 מספר המטאורים המגיעים לנקודה פרופורציונלי לסינוס הגבהת הרדיאנט שם (ŝ·û_P), אותו תיקון שבו משתמש IMO עבור ZHR.
 
+**האפשרות "שובלים ארוכים יותר עם רדיאנט נמוך (DJ5HG)"** (תיבת סימון מעל התרשים, כבויה כברירת מחדל, עם חלונית עזרה): DJ5HG מציין שעם רדיאנט נמוך נופלים פחות מטאורים לכל km², אבל השובלים ארוכים יותר (עד 100 km שימושיים) ומקיימים את חוק ההחזרה לעתים קרובות יותר. כשהאפשרות פעילה המשקל הופך ל-min(sin El, 15/100): עובי השכבה השימושי, 15 km, חלקי הסינוס של ההגבהה נותן את אורך השובל, מוגבל ל-100 km. מעל כ-9° שתי ההשפעות מבטלות זו את זו. כשהיא כבויה, החישוב נשאר זהיר.
+
+**הגדרת החישוב** (באותה שורה, כפתורי בחירה): **זהירה** (ברירת מחדל, הערכים הזהירים ביותר: גובה השובלים מהמכ״ם, שובלים רגילים, β פעילה), **כמו DJ5HG** (102 km, שובלים ארוכים יותר, β) ו-**מותאמת אישית**, שנבחרת אוטומטית כשמשנים ידנית את הגובה, את תיבת *מהמכ״ם*, את האפשרות של שובלים ארוכים יותר או את β.
+
 **3. סכום ואחוז.** נקודות כל 15 km בגובה השובלים, רק היכן ששתי התחנות רואות אותן מעל הגבהת האונה (*בחירה*). ‏100 % הוא מיקום הרדיאנט הנוח ביותר לאותו נתיב:
 
-```
-F(ŝ) = Σ_P w_P · S_P · max(0, ŝ·û_P)          η(ŝ) = 100 · F(ŝ) / max F   %
+```math
+F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
 ```
 
 F מחושבת פעם אחת לכל נתיב על רשת של כיוונים (אזימוט כל 5°, הגבהה כל 2.5°) ומאונטרפלת.
 
+**יעילות ב-dB (ייחוס DJ5HG).** האחוז יחסי רק למיקום הטוב ביותר של הרדיאנט עבור אותו נתיב. כדי להשוות נתיבים שונים, התוכנה נותנת גם את היעילות ב-dB ביחס לייחוס הקבוע של DJ5HG: ‏0 dB הוא המקסימום של נתיב צפון–דרום באורך 1000 km החוצה את קו המשווה, עם הרדיאנט על קו המשווה השמימי ביום השוויון, מחושב באותו גובה ובאותם משקלים. DJ5HG מציין שערכיו מדויקים יותר מ-6 dB.
+
 **4. צד ומדד.**
 
-```
-f_A = Σ_{P∈A} w_P·S_P·(ŝ·û_P) / Σ_P w_P·S_P·(ŝ·û_P)          I(t) = Σ_showers ZHR(t)·η(t) / 100
+```math
+f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
 ```
 
 האות בטבלה היא הצד בעל החלק הגדול יותר. *בחירות של התוכנה (משוואות 32–33 במדריך).*
 
 ## השוואה ל-DH9GCD
 
-בדיקה בלתי תלויה: נוסחת הכיוון הטוב ביותר של **DH9GCD**, כפי שדווחה על ידי **DF5HC** (כנס DARC, ינואר 2018), כאשר El ו-Az הם ההגבהה והאזימוט של הרדיאנט כפי שנראים מהתחנה שלך ו-P האזימוט של תחנת ה-DX:
+המקורות הראשוניים לכיוון הטוב ביותר הם Eshleman & Mlodnosky ו-Meeks & James ‏(Proc. IRE, 1957), ‏Hines ‏(1955) והבדיקה הניסויית שלו בידי Forsyth, Hines & Vogan ‏(1955): שימושיים רק רדיאנטים על חצי המעגל של השמיים הניצב לחוצה זווית הפיזור, מספר השובלים גדל עם sin El, וליד נקודת האמצע השובלים השימושיים נופלים כ-H·tan El הצידה, בצד הנגדי לרדיאנט. DJ5HG מוסיף הסתייגות: עם רדיאנט **נמוך** בדיוק לאורך הנתיב, הנוסחה של McKinley נותנת אותות חזקים (המבורג–נרוויק, הקוודרנטידים, בסביבות 19 UTC), ולכן "רדיאנט בקו הנתיב = כמעט אפס" נכון רק לרדיאנט גבוה; התוכנה נשארת זהירה ומציגה את האזהרה *רדיאנט נמוך לאורך הנתיב*.
 
-```
-E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · cos El · |sin(P − Az)|
+בדיקה בלתי תלויה: נוסחת הכיוון הטוב ביותר של **DH9GCD**, כפי שדווחה על ידי **DF5HC** (כנס DARC, ינואר 2018) – אין לה מקור ראשוני שפורסם – כאשר El ו-Az הם ההגבהה והאזימוט של הרדיאנט כפי שנראים מהתחנה שלך ו-P האזימוט של תחנת ה-DX:
+
+```math
+E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
 ```
 
 היא מרבית כשהרדיאנט ב-45° וניצב לנתיב. DF5HC רואה ברדיאנט נמוך מדי מתחת ל-20° ו**גבוה מדי מעל 70°**: שעות אלה מקבלות ↑ בטבלה ואזהרה ב[כיפת השמיים](Sky-View-he#אזהרות). הנוסחה מתעלמת ממרחק ומגבהים, אבל היא נקודת ייחוס טובה.
@@ -99,6 +109,7 @@ E = sin El · cos El · sin(P − Az)          shown as  E% = 200 · sin El · c
 |---|---|
 | כלל SM6FHZ ‏(VUSHF 2025): הנתיב הטוב ביותר ניצב לאזימוט הרדיאנט, כיוון = אזימוט הרדיאנט ±90°, סובלנות ±40–50° | משוחזר על ידי המודל; כשהרדיאנט מיושר עם הנתיב וגבוה בשמיים היעילות כמעט אפס |
 | QTFGUI של DJ5HG, המבורג JO53IM – ברצלונה, קוודרנטידים, 4 בינואר (דוגמה מהמדריך שלה) | QTFGUI: ‏07:00 כיוון 252°, ‎−8 dB; ‏08:00 אין אזור החזרה; 09:00 כיוון 168°, ‎−4 dB. ‏YA-MS (גובה 102 km כמו ב-QTFGUI): ‏07:00 ‏241°, ‎−5.4 dB; ‏08:00 ‏0.6 % (‎−22 dB); ‏09:00 ‏161°, ‎−4.0 dB. ‏DH9GCD: ‏26 %, 2 %, 32 %. כל שלוש השיטות רואות את החור של 08:00, כשהרדיאנט כמעט בזנית |
+| העקומות של DJ5HG ‏(*Die Geometrie…*, Bild 8–9: מהמבורג וממינכן, הקוודרנטידים, 4 בינואר; נקראו מהתרשים, כ-±0.5 dB ו-±15 דקות) מול הבדיקה האוטומטית `--prova-dj5hg` (ערך אחד לשעה) | עיתוי: החור כשהרדיאנט קרוב לזנית נופל באותן שעות (ברצלונה 07:30–08:30 מול 07–09; סופיה 06:36–07:48 מול 07–08; נרוויק 07–08:30 מול 07–09); מוסקבה סגורה 03–10 בשניהם, פתוחה מהמבורג עד כ-02:30 וממינכן עד כ-00:30, כפי ש-DJ5HG כותב. כיוונים: הפרש של 2–10°. רמות וצורה ב-102 km (הפרש ממוצע ו-RMS מהעקומות): ללא β וללא שובלים ארוכים יותר ‎−1.6 / 4.0 dB; שובלים ארוכים יותר +1.1 / 4.6 dB; β ‎−5.4 / 6.2 dB אך עם הצורה הטובה ביותר (3.0 dB אחרי הסרת הממוצע, מול 3.6): המינימומים העמוקים עם רדיאנט נמוך מופיעים (ברצלונה ‎−15.6 dB ב-17 מול ‎−16 dB ב-19:36; סופיה ‎−18.5 dB ב-20 מול ‎−14 dB). β ושובלים ארוכים יותר (*כמו DJ5HG*) ‎−2.2 / 4.7 dB; ההגדרה הזהירה (גובה מכ״ם 89.5 km, β פעילה, ללא שובלים ארוכים יותר) ‎−6.9 / 7.6 dB, צורה 3.3 dB. ללא β, ‏YA-MS כמעט אינו מראה את המינימום כשהרדיאנט נמוך וכמעט בקו הנתיב (‎−8.6 ו-‎−10.4 dB): זו ההסתייגות של DJ5HG עצמו, ומכאן האזהרה |
 | דגימה כל 5 km במקום 15 km | האחוזים משתנים בפחות מ-0.3 נקודות |
 
-> הסולם שבו משתמשים OH5IY ו-MCG_MS אינו ידוע בפירוט (המדריכים של MS-Soft אינם זמינים): השוו את האחוזים לתוכנות אלה לפני שתתייחסו אליהם כשקולים. המודל מתחשב רק בשובלים תת-צפופים, עם אנטנות איזוטרופיות; התפרצויות overdense ורקע הספורדיים אינם ביעילות (רקע הספורדיים מיוצג על ידי שטף המכ״ם).
+> התיעוד של MS-Soft 5.2 מגדיר את היעילות של OH5IY כמדד יחסי לשובלים תת-צפופים בלבד, עם שני גורמים (הגבהת הרדיאנט, הטובה ביותר בסביבות 45°, והזווית לנתיב, הטובה ביותר 90°) ומינימום שהועלה ידנית ל-20 % עבור שובלים overdense; הנוסחה לא פורסמה. MCG_MS מחשבת אותה לארבעה כיוונים קבועים, ועם הלוקייטור של ה-DX גם לנתיב האמיתי. המודל מתחשב רק בשובלים תת-צפופים, עם אנטנות איזוטרופיות; התפרצויות overdense ורקע הספורדיים אינם ביעילות (רקע הספורדיים מיוצג על ידי שטף המכ״ם).

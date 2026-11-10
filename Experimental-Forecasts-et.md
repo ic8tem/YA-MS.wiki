@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · **Eesti** · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · **Eesti** · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Eksperimentaalsed prognoosid
 
@@ -27,17 +27,16 @@ Juhtnuppude all olev oranž rida näitab reeglit praeguste numbritega, nt *N(144
 
 ## Radarilt amatöörsagedusalale
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Allikas:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45. Nordic VUSHF, mai 2025 – peegelduste arv ja intensiivsus skaleeruvad **λ³** järgi, kestus **λ²** järgi (432 MHz on 14–15 dB madalam kui 144 MHz ja kestab 1/9). **Kontroll:** λ³ sõltuvus on sama mis McKinley alatiheda jälje võrrandis. Kui k = 3, muutuvad Collmi 1000 meteoori tunnis umbes **16 peegelduseks tunnis 144 MHz-l**; GRAVESi RMOB-i vaatlejad sagedusel 143,050 MHz loendavad tavaliselt **20 kuni 140 kaja tunnis** (RMOB-i bülletään, juuni 2018): suurusjärk on ühilduv ja erinevus on jaama tegur K. (Juhendi võrrandid 44–45.)
+**Allikas:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45. Nordic VUSHF, mai 2025 – peegelduste arv ja intensiivsus skaleeruvad **λ³** järgi, kestus **λ²** järgi (432 MHz on 14–15 dB madalam kui 144 MHz ja kestab 1/9). **Kontroll:** McKinley võrrandis on λ³ ühe alatiheda jälje võimsus, mitte jälgede arv; massiindeksi 2 korral skaleerub fikseeritud läve ületavate jälgede arv ligikaudu λ^1,5 järgi (IZ5TEK; OH5IY). Programm jätab alles k = 3, SM6FHZ eksperimentaalse reegli, ja ütleb seda; sinu jaamale sobiv k tuleb võrdlusest RMOB-iga. Edasihajumisel kasvab kestus lisaks koos sec²φ-ga (McKinley; OH5IY): Collm mõõdab tagasihajumisel (φ = 0), seega korrutab prognoos trassi keskpunkti sec²φ-ga (×4 60° juures, ×8,5 70° juures, ×33 80° juures). Kui k = 3, muutuvad Collmi 1000 meteoori tunnis umbes **16 peegelduseks tunnis 144 MHz-l**; GRAVESi RMOB-i vaatlejad sagedusel 143,050 MHz loendavad tavaliselt **20 kuni 140 kaja tunnis** (RMOB-i bülletään, juuni 2018): suurusjärk on ühilduv ja erinevus on jaama tegur K. (Juhendi võrrandid 44–45.)
 
 ## Järgmised 24 tundi
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Püsivus:** eelmise päeva sama tunni skaleeritud väärtus (või puudumisel kaks päeva tagasi), korrigeeritud **trassi meteoorivoolude indeksi** I muutusega (Σ ZHR × efektiivsus, vt [Efektiivsuse arvutus](Efficiency-Calculation-et#mudel)). Konstant 10 esindab sporaadilist fooni ja piirab parandust, kui indeks on väike. *Programmi valik (juhendi võrrand 47).*
@@ -65,8 +64,8 @@ Kuu ja aasta võetakse failinimest (`…_MMYYYYrmob…`) või päisest; muidu ka
 
 **Astendaja sobitamine.** K = 1 korral RMOB/Collm suhete mediaanist ühistel tundidel (vähemalt 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Programmi valik (juhendi võrrand 46).* Dialoog näitab ühiseid tunde, suhte mediaani ja k-d; **Jah** rakendab k (ja seab K = 1), **Ei** jätab k = 3 – siis reguleeri K käsitsi samas dialoogis soovitatud väärtusele.

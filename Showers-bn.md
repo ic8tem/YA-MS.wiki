@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · **বাংলা** · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · **বাংলা** · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # উল্কাবৃষ্টি
 
@@ -22,7 +22,8 @@
 | v km/s, r | ভূকেন্দ্রিক গতি ও জনসংখ্যা সূচক |
 | ZHR | সর্বোচ্চ ZHR (*পরি.* = পরিবর্তনশীল) |
 | ধরন | *চাক্ষুষ* অথবা *রেডিও, দিবাকালীন* |
-| আজ সক্রিয় | উল্কাবৃষ্টি এখন সক্রিয় থাকলে *হ্যাঁ* |
+
+**আজ (UTC) সক্রিয়** উল্কাবৃষ্টিগুলো হলুদ স্বচ্ছ আবরণ ও মোটা অক্ষরে চিহ্নিত থাকে।
 
 ## পরবর্তী সর্বোচ্চ
 
@@ -38,9 +39,8 @@
 
 ## সক্রিয়তার প্রোফাইল ও বিকিরণ বিন্দুর সরণ
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 ও λ_max IMO ক্যালেন্ডার থেকে; ঢাল B (সর্বোচ্চের আগে ও পরে আলাদা) এবং দৈনিক সরণ dα/dλ, dδ/dλ হলো `data/sciami.csv`-এ লেখা **কার্যকরী মান** (IMO-র সরণ-সারণি এখনো যোগ করা হয়নি)। *ম্যানুয়ালের সমীকরণ 9 ও 13।* অ্যান্টিহেলিয়ন উৎসের অবস্থান IMO সারণি 6-এর তারিখগুলোর মধ্যে রৈখিকভাবে ইন্টারপোলেট করা হয় (`data/ant_radiante.csv`; 10 ডিসেম্বর – 20 সেপ্টেম্বর সক্রিয়, ZHR প্রায় 4)।
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 ও λ_max IMO ক্যালেন্ডার থেকে;
 
 `data/sciami.csv` একটি সাধারণ টেক্সট ফাইল (বিভাজক `;`) যা আপনি সম্পাদনা করতে পারেন: কোড, নাম, শুরু ও শেষ (MM-DD), λ max, বিষুবাংশ, বিষুবলম্ব, সরণ, v, r, ZHR, আগে/পরে B, ধরন (V চাক্ষুষ, R দিবাকালীন রেডিও)। কোনো লাইন ভুল হলে প্রোগ্রামটি চালুর সময় একটি বার্তা দেখায় এবং লাইনটি উপেক্ষা করে।
 
-উৎস: International Meteor Organization – Meteor Shower Calendar 2026 ও 2027, [www.imo.net](https://www.imo.net) (সারণি 5, 6 ও 7); Philip G0ISW (রেডিওতে সর্বোচ্চ ঘণ্টাভিত্তিক হার); Rossano IZ5TEK (scattertek)।
+উৎস: International Meteor Organization – Meteor Shower Calendar 2026 ও 2027, [www.imo.net](https://www.imo.net) (সারণি 5, 6 ও 7); Rossano IZ5TEK (scattertek)।

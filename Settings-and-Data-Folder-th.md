@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · **ไทย** · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · **ไทย** · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # การตั้งค่าและโฟลเดอร์ข้อมูล
 
@@ -6,27 +6,27 @@
 
 ที่ปลายด้านขวาของแถบแท็บ จากขวาไปซ้าย:
 
-| การควบคุม | หน้าที่ |
+| ตัวควบคุม | หน้าที่ |
 |---|---|
-| **ภาษา** (รายการ) | ภาษาของอินเทอร์เฟซ ดู [ภาษา](#ภาษา) |
-| **ธีม** (รายการ) | ชุดสี ดู [ชุดสี](#ชุดสี) |
-| **การควบคุม ▴ / ▾** | พับหรือกางแถวการควบคุมสามแถวที่อยู่เหนือแท็บ ดู [ตัวอักษรและการควบคุม](#ตัวอักษรและการควบคุม) |
+| **ภาษา** (รายการ) | ภาษาของส่วนติดต่อผู้ใช้ ดูที่ [ภาษา](#ภาษา) |
+| **ธีม** (รายการ) | ชุดสี ดูที่ [ชุดสี](#ชุดสี) |
+| **การควบคุม ▴ / ▾** | พับหรือกางแถวตัวควบคุมสามแถวเหนือแท็บ ดูที่ [แบบอักษรและการควบคุม](#แบบอักษรและการควบคุม) |
 
 การเปลี่ยนภาษาหรือธีมจะบันทึกการตั้งค่าและ **สร้างหน้าต่างใหม่** ในตำแหน่งและขนาดเดิม บนแท็บเดิม: ไม่ต้องเริ่มโปรแกรมใหม่
 
 ## ภาษา
 
-ภาษาของอินเทอร์เฟซ 36 ภาษา:
+ส่วนติดต่อผู้ใช้ 36 ภาษา เช่นเดียวกับ YAEC และ E-LAYER ANALYZER (คำที่ใช้ร่วมกับ YAEC แปลแบบเดียวกัน):
 
 | ภาษา | รหัส | ไฟล์ |
 |---|---|---|
-| Italiano | `it` | ไม่มี: ภาษาอิตาลีเป็นภาษาฐาน (คีย์) |
+| Italiano | `it` | ไม่มี: ภาษาอิตาลีเป็นภาษาพื้นฐาน (คีย์) |
 | English | `en` | `data/lingue/en.txt` |
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,36 +49,36 @@
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-เมื่อเริ่มโปรแกรมครั้งแรก YA-MS จะใช้ **ภาษาของระบบ** หากเป็นหนึ่งในภาษาเหล่านี้ มิฉะนั้นจะใช้ภาษาอิตาลี ตัวเลขและวันที่เป็นไปตามภาษาที่เลือก (เช่น จุดทศนิยมในภาษาอังกฤษและภาษาไทย จุลภาคในภาษาอิตาลีและภาษาเยอรมัน) ข้อความที่ขาดหายไปในไฟล์คำแปลจะแสดงเป็นภาษาอิตาลี บน Linux ภาษาญี่ปุ่นต้องใช้ฟอนต์ที่เหมาะสม: ดู [การแก้ไขปัญหา](Troubleshooting-FAQ-th#linux-ข้อความภาษาญี่ปุ่นแสดงเป็นกล่องสี่เหลี่ยม)
+เมื่อเริ่มครั้งแรก YA-MS จะใช้ **ภาษาของระบบ** หากเป็นหนึ่งในภาษาเหล่านี้ มิฉะนั้นจะใช้ภาษาอิตาลี ตัวเลขและวันที่เป็นไปตามภาษาที่เลือก (เช่น จุดทศนิยมในภาษาอังกฤษ จุลภาคในภาษาอิตาลีและเยอรมัน) ข้อความใดที่ขาดหายไปจากไฟล์แปลจะแสดงเป็นภาษาอิตาลี บน Linux ภาษาจีน ญี่ปุ่น เกาหลี อาหรับ ฮีบรู อูรดู ฮินดี และเบงกาลี ต้องใช้แบบอักษรที่เหมาะสม (เช่น ตระกูล Noto): ดูที่ [การแก้ปัญหา](Troubleshooting-FAQ-th#linux-ข้อความภาษาญี่ปุ่นแสดงเป็นกล่องสี่เหลี่ยม)
 
-เอกสาร [ประสิทธิภาพ - คำอธิบาย](Efficiency-Explanation-th) และคู่มือการคำนวณเป็นภาษาอิตาลี
+เอกสาร [ประสิทธิภาพ - คำอธิบาย](Efficiency-Explanation-th) เป็นไปตามภาษาของส่วนติดต่อผู้ใช้ คู่มือการคำนวณอยู่ใน `doc/` (ภาษาอิตาลี) และ `doc/manuali/` (อีก 35 ภาษา)
 
 ## ชุดสี
 
-รายการ **ธีม** มีชุดสี 12 ชุด เหมือนกับในโปรแกรม EME ของผู้เขียน YAEC และเพิ่มชุดสีดั้งเดิมของ YA-MS:
+รายการ **ธีม** มีให้เลือก 12 ชุด เหมือนกับโปรแกรม EME ของผู้เขียนคือ YAEC บวกกับจานสีดั้งเดิมของ YA-MS:
 
 | ชุดสี | คำอธิบาย |
 |---|---|
 | **สว่าง** | ค่าเริ่มต้น |
-| **กลางคืน** | โทนสีน้ำเงินเข้ม สำหรับใช้ในเวลากลางคืน |
-| **ดำ** | พื้นหลังสีดำ สำหรับที่มืดและสำหรับหน้าจอ OLED |
-| พาสเทล ฟ้าอ่อน · พาสเทล ส้ม · พาสเทล อะความารีน · พาสเทล เขียว · พาสเทล ชมพู · พาสเทล ม่วงไลแลค · พาสเทล คราม · พาสเทล น้ำตาล | ชุดสีพาสเทลโทนสว่างแปดชุด |
-| **รอยทางดาวตก** | สไตล์ดั้งเดิมของ YA-MS (จนถึงเวอร์ชัน 1.2.0): สีม่วงยามค่ำคืนกับสีฟ้าอ่อน สีม่วง สีเขียวอ่อน สีเหลือง และสีส้ม |
+| **กลางคืน** | โทนสีน้ำเงินเข้ม สำหรับใช้งานตอนกลางคืน |
+| **ดำ** | พื้นหลังสีดำ สำหรับที่มืดและหน้าจอ OLED |
+| พาสเทลฟ้าอ่อน · พาสเทลส้ม · พาสเทลอะความารีน · พาสเทลเขียว · พาสเทลชมพู · พาสเทลม่วงไลแลก · พาสเทลคราม · พาสเทลน้ำตาล | ชุดสีพาสเทลอ่อนแปดชุด |
+| **รอยดาวตก** | สไตล์ดั้งเดิมของ YA-MS (จนถึงเวอร์ชัน 1.2.0): ม่วงกลางคืนกับฟ้าอ่อน ม่วง เขียวอ่อน เหลือง และส้ม |
 
 ชุดสีใช้กับทุกแท็บและบันทึกไว้ใน `config.ini` (คีย์ `tema`)
 
-## ตัวอักษรและการควบคุม
+## แบบอักษรและการควบคุม
 
-- **ตัวอักษร** (ที่ปลายแถวการควบคุมแถวแรก): ขยาย **ข้อความทั้งหมด** จาก **100 ถึง 300 %** ทีละ 10 %; เส้น วงกลม และแผนที่จะคงขนาดเดิม เมื่อใช้ตัวอักษรขนาดใหญ่ แท็บจะขึ้นบรรทัดที่สองและการ์ดจะขยายใหญ่ขึ้น
-- **การควบคุม**: เมื่อใช้ตัวอักษรขนาดใหญ่หรือหน้าจอขนาดเล็ก ให้พับแถวการควบคุมสามแถวเพื่อเว้นที่ให้แผนที่และกราฟ โปรแกรมจะจดจำสถานะนี้ไว้
+- **แบบอักษร** (ท้ายแถวแรกของตัวควบคุม): ขยาย **ข้อความทั้งหมด** ตั้งแต่ **100 ถึง 300 %** ทีละ 10 % เส้น วงกลม และแผนที่คงขนาดเดิม เมื่อใช้แบบอักษรขนาดใหญ่ แท็บจะขึ้นบรรทัดที่สองและการ์ดจะขยายขึ้น
+- **การควบคุม**: เมื่อใช้แบบอักษรขนาดใหญ่หรือหน้าจอเล็ก ให้พับแถวตัวควบคุมสามแถวเพื่อเว้นที่ให้แผนที่และกราฟ สถานะนี้จะถูกจดจำไว้
 
 ## โฟลเดอร์ข้อมูล
 
@@ -87,22 +87,22 @@
 | ระบบ | โปรแกรม | ข้อมูล |
 |---|---|---|
 | Windows (ตัวติดตั้ง) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
-| Windows (แบบพกพา) | ที่ใดก็ได้ที่คุณแตกไฟล์ไว้ | `data` ข้าง `YA-MS.exe` |
+| Windows (แบบพกพา) | ที่ใดก็ตามที่คุณแตกไฟล์ไว้ | `data` ข้าง `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
 | macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (ข้างแอป) |
 
-เมื่อเริ่มโปรแกรม โปรแกรมจะสร้างโฟลเดอร์หากจำเป็น และคัดลอกเฉพาะไฟล์เริ่มต้นที่ **ขาดหายไป**: ไฟล์ที่คุณแก้ไขแล้วจะไม่ถูกเขียนทับ ไฟล์คำแปลใน `data/lingue` เป็นไฟล์ของโปรแกรม และจะถูกแทนที่เมื่อไฟล์ของเวอร์ชันใหม่ใหม่กว่า
+ตอนเริ่มต้น โปรแกรมจะสร้างโฟลเดอร์หากจำเป็น และคัดลอกเฉพาะไฟล์เริ่มต้นที่ **ขาดหายไป**: ไฟล์ที่คุณแก้ไขแล้วจะไม่ถูกเขียนทับ ไฟล์แปลใน `data/lingue` เป็นไฟล์ของโปรแกรม และจะถูกแทนที่เมื่อไฟล์ของเวอร์ชันใหม่ใหม่กว่า
 
 ### ไฟล์ที่คุณแก้ไขได้
 
 | ไฟล์ | เนื้อหา |
 |---|---|
-| `sciami.csv` | แคตตาล็อกฝนดาวตก (ค่าของ IMO และค่าทำงาน) ดู [ฝนดาวตก](Showers-th#การแก้ไขแคตตาล็อก) |
-| `massimi_imo.csv` | วันที่และเวลาของจุดสูงสุดที่ IMO เผยแพร่ (2026, 2027): **เพิ่มปีใหม่** ที่นี่ |
-| `ant_radiante.csv` | ตำแหน่งของแหล่งแอนติฮีเลียน (ตาราง 6 ของ IMO) |
-| `fonti_radar.csv` | ที่อยู่ของเรดาร์; `attivo=1` ดาวน์โหลด, `0` ไม่สนใจ |
-| `regole_sperimentali.csv` | ค่าคงที่และกฎที่ใช้ แต่ละรายการพร้อมแหล่งที่มา (สำหรับอ้างอิง) |
-| `lingue/<code>.txt` | คำแปลของอินเทอร์เฟซ ดู [การมีส่วนร่วม](Contributing-and-Contacts-th#การแปล) |
+| `sciami.csv` | แคตตาล็อกฝนดาวตก (ค่าของ IMO และค่าที่ใช้ทำงาน) ดูที่ [ฝนดาวตก](Showers-th#การแก้ไขแคตตาล็อก) |
+| `massimi_imo.csv` | วันที่และเวลาจุดสูงสุดที่ IMO เผยแพร่ (2026, 2027): **เพิ่มปีใหม่** ที่นี่ |
+| `ant_radiante.csv` | ตำแหน่งของ Antihelion Source (ตารางที่ 6 ของ IMO) |
+| `fonti_radar.csv` | ที่อยู่ของเรดาร์ `attivo=1` ดาวน์โหลด `0` ไม่สนใจ |
+| `regole_sperimentali.csv` | ค่าคงที่และกฎที่ใช้ แต่ละรายการพร้อมแหล่งอ้างอิง |
+| `lingue/<code>.txt` | คำแปลของส่วนติดต่อผู้ใช้ ดูที่ [การมีส่วนร่วม](Contributing-and-Contacts-th#การแปล) |
 | `config.ini` | การตั้งค่า (ดูด้านล่าง) |
 
 ### ไฟล์ที่โปรแกรมสร้างขึ้น
@@ -110,40 +110,40 @@
 | ไฟล์ / โฟลเดอร์ | เนื้อหา |
 |---|---|
 | `config.ini` | การตั้งค่า |
-| `flusso_collm.csv` | คลังข้อมูลรายชั่วโมงของฟลักซ์จาก Collm |
-| `quote_collm.csv` | คลังข้อมูลความสูงของรอยทาง |
+| `flusso_collm.csv` | คลังข้อมูลรายชั่วโมงของฟลักซ์ Collm |
+| `quote_collm.csv` | คลังข้อมูลความสูงของรอยดาวตก |
 | `radar/` | ภาพเรดาร์ล่าสุดและไฟล์ RMOB |
-| `mappa/` | แนวชายฝั่งและเส้นพรมแดนจาก Natural Earth (ดาวน์โหลดในการเริ่มโปรแกรมครั้งแรก) |
-| `adif_quadrati.csv` | ช่องกริดจาก ADIF ที่โหลดล่าสุด |
+| `mappa/` | แนวชายฝั่งและพรมแดนจาก Natural Earth (ดาวน์โหลดเมื่อเริ่มครั้งแรก) |
+| `adif_quadrati.csv` | ช่องกริดจากไฟล์ ADIF ล่าสุดที่โหลด |
 | `efficienza_spiegazione.txt`, `.docx` | [เอกสารคำอธิบาย](Efficiency-Explanation-th) |
 
 ## config.ini
 
-ข้อความธรรมดา หนึ่ง `key=value` ต่อบรรทัด (บรรทัดที่ขึ้นต้นด้วย `#` หรือ `;` เป็นหมายเหตุ) โปรแกรมจะเขียนไฟล์นี้เมื่อปิดโปรแกรม ดังนั้น **ให้แก้ไขขณะที่ YA-MS ปิดอยู่** คีย์ที่คุณอาจต้องการทราบ:
+ข้อความธรรมดา หนึ่ง `key=value` ต่อบรรทัด (บรรทัดที่ขึ้นต้นด้วย `#` หรือ `;` เป็นหมายเหตุ) โปรแกรมจะเขียนไฟล์นี้เมื่อปิด ดังนั้น **ให้แก้ไขขณะที่ YA-MS ปิดอยู่** คีย์ที่คุณอาจอยากรู้:
 
 | คีย์ | ค่าเริ่มต้น | ความหมาย |
 |---|---|---|
-| `mio_locator`, `mia_quota_m` | JN70CN, 62 | โลเคเตอร์และความสูง (m) ของคุณ |
-| `dx_locator`, `dx_quota_m` | JO62QM, 50 | โลเคเตอร์และความสูง (m) ของสถานี DX |
+| `mio_locator`, `mia_quota_m` | JN70CN, 62 | locator และความสูงของคุณ (m) |
+| `dx_locator`, `dx_quota_m` | JO62QM, 50 | locator และความสูงของสถานี DX (m) |
 | `banda_MHz` | 144 | ย่านความถี่ (28, 50, 70, 144, 222, 432) |
-| `quota_scie_km`, `quota_da_radar` | 90, 1 | ความสูงของรอยทาง (km); 1 = ใช้ฐานนิยมจาก Collm |
-| `elevazione_lobo_gradi` | 0 | มุมเงยของลำคลื่น (°) |
-| `boom_m` | 4.6 | ความยาวบูมของสายอากาศยากิ (m) |
-| `hot_spot_km` | 150 | ระยะของ Hot A / Hot B จากจุดกึ่งกลาง (30–400 km) |
-| `lingua` | ระบบ / `it` | รหัสภาษา (`it`, `en`, `de`, `th`, … – 36 รหัส ดู [ภาษา](#ภาษา)) |
-| `tema` | `chiaro` | ชุดสี: `chiaro` (สว่าง), `scuro` (กลางคืน), `nero` (ดำ), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (รอยทางดาวตก) |
-| `carattere_pct` | 100 | ขนาดตัวอักษร (100–300 %) |
-| `comandi_visibili` | 1 | 1 = แสดงแถวการควบคุม, 0 = พับไว้ |
-| `mostra_mappa`, `vista_alto` | 1, 1 | แผนที่ยุโรป, มุมมองจากด้านบนในโดมท้องฟ้า |
-| `aggiornamento_automatico` | 1 | ตรวจสอบแหล่งข้อมูลอัตโนมัติทุก 5 นาที |
-| `esponente_lambda` | 3 | เลขชี้กำลังของ λ ในแท็บ ฟลักซ์เรดาร์ |
+| `quota_scie_km`, `quota_da_radar` | 90, 1 | ความสูงของรอยดาวตก (km) 1 = ใช้ฐานนิยมของ Collm |
+| `elevazione_lobo_gradi` | 0 | มุมเงยของโลบ (°) |
+| `boom_m` | 4.6 | ความยาวบูมของยากิ (m) |
+| `hot_spot_km` | 150 | ระยะ Hot A / Hot B จากจุดกึ่งกลาง (30–400 km) |
+| `lingua` | ระบบ / `it` | รหัสภาษา (หนึ่งใน 36 รหัสข้างต้น เช่น `it`, `en`, `de`) |
+| `tema` | `chiaro` | ชุดสี: `chiaro` (สว่าง), `scuro` (กลางคืน), `nero` (ดำ), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (รอยดาวตก) |
+| `carattere_pct` | 100 | ขนาดแบบอักษร (100–300 %) |
+| `comandi_visibili` | 1 | 1 = แสดงแถวตัวควบคุม, 0 = พับเก็บ |
+| `mostra_mappa`, `vista_alto` | 1, 1 | แผนที่ยุโรป มุมมองจากด้านบนในโดมท้องฟ้า |
+| `aggiornamento_automatico` | 1 | ตรวจสอบแหล่งข้อมูลโดยอัตโนมัติทุก 5 นาที |
+| `esponente_lambda` | 3 | เลขชี้กำลัง λ ในแท็บฟลักซ์เรดาร์ |
 | `potenza_W`, `guadagno_dBi`, `sensibilita_dBm`, `densita_esponente_q` | 400, 14, −130, 14 | ข้อมูลป้อนเข้าของงบประมาณลิงก์ |
-| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | การพยากรณ์เชิงทดลอง: ความถี่, k, K |
-| `rmob_osservatore` | ว่าง | ชื่อผู้สังเกต RMOB |
+| `prev_frequenza_MHz`, `prev_esponente`, `prev_fattore_stazione` | 144, 3, 1 | การพยากรณ์ทดลอง: ความถี่ k K |
+| `rmob_osservatore` | ว่าง | ชื่อผู้สังเกตการณ์ RMOB |
 | `rmob_automatico` | 0 | ดาวน์โหลด RMOB อัตโนมัติ (เปิดใช้เฉพาะเมื่อได้รับอนุญาตจาก RMOB) |
-| `rmob_url` | `https://rmob.org/index.php/livedata/live_datas/{NOME}_{MMAAAA}rmob.TXT` | แม่แบบที่อยู่ของ RMOB |
+| `rmob_url` | `https://rmob.org/index.php/livedata/live_datas/{NOME}_{MMAAAA}rmob.TXT` | เทมเพลตที่อยู่ของ RMOB |
 | `graves_sequenza` | 0 | ลำดับของลำคลื่น GRAVES: 0 = 0.8 s (2021), 1 = 3.2 s (2007) |
 
 ## ความเป็นส่วนตัว
 
-YA-MS ไม่เก็บข้อมูลใด ๆ และไม่แสดงโฆษณา โปรแกรมเชื่อมต่ออินเทอร์เน็ตเพียงเพื่อดาวน์โหลดข้อมูลสาธารณะ: ภาพเรดาร์จาก Collm และ Sodankylä แผนที่ Natural Earth (ในการเริ่มโปรแกรมครั้งแรก) และไฟล์ RMOB หากคุณสั่งให้ดาวน์โหลด
+YA-MS ไม่เก็บข้อมูลใด ๆ และไม่แสดงโฆษณา โปรแกรมเชื่อมต่ออินเทอร์เน็ตเพียงเพื่อดาวน์โหลดข้อมูลสาธารณะ: ภาพเรดาร์จาก Collm และ Sodankylä แผนที่ Natural Earth (เมื่อเริ่มครั้งแรก) และไฟล์ RMOB หากคุณร้องขอ

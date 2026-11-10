@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · **हिन्दी** · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · **हिन्दी** · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # प्रायोगिक पूर्वानुमान
 
@@ -27,17 +27,16 @@
 
 ## रडार से शौकिया बैंड तक
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**स्रोत:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, मई 2025 – परावर्तनों की संख्या और तीव्रता **λ³** के साथ स्केल होती है, अवधि **λ²** के साथ (432 MHz, 144 MHz से 14–15 dB नीचे है और 1/9 समय टिकता है)। **जाँच:** λ³ निर्भरता वही है जो McKinley के अल्प-घनत्व समीकरण में है। k = 3 के साथ Collm पर 1000 उल्काएँ/घंटा लगभग **144 MHz पर 16 परावर्तन/घंटा** बनती हैं; 143.050 MHz पर GRAVES के RMOB पर्यवेक्षक आमतौर पर **20 से 140 इको/घंटा** गिनते हैं (RMOB बुलेटिन, जून 2018): परिमाण का क्रम संगत है, और अंतर स्टेशन गुणांक K है। (पुस्तिका समी. 44–45।)
+**स्रोत:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, मई 2025 – परावर्तनों की संख्या और तीव्रता **λ³** के साथ स्केल होती है, अवधि **λ²** के साथ (432 MHz, 144 MHz से 14–15 dB नीचे है और 1/9 समय टिकता है)। **जाँच:** McKinley के समीकरण में λ³ एक अकेले अल्प-घनत्व ट्रेल की शक्ति है, ट्रेलों की संख्या नहीं; द्रव्यमान सूचकांक 2 के लिए किसी निश्चित सीमा से ऊपर ट्रेलों की संख्या लगभग λ^1.5 के अनुपात में बदलती है (IZ5TEK; OH5IY)। प्रोग्राम SM6FHZ का प्रायोगिक नियम k = 3 बनाए रखता है और यह स्पष्ट बताता है; आपके स्टेशन के लिए सही k, RMOB से तुलना से मिलता है। अग्र प्रकीर्णन में अवधि sec²φ के साथ भी बढ़ती है (McKinley; OH5IY): Collm पश्च प्रकीर्णन (φ = 0) में मापता है, इसलिए पूर्वानुमान पथ के मध्य बिंदु पर sec²φ से गुणा करता है (60° पर ×4, 70° पर ×8.5, 80° पर ×33)। k = 3 के साथ Collm पर 1000 उल्काएँ/घंटा लगभग **144 MHz पर 16 परावर्तन/घंटा** बनती हैं; 143.050 MHz पर GRAVES के RMOB पर्यवेक्षक आमतौर पर **20 से 140 इको/घंटा** गिनते हैं (RMOB बुलेटिन, जून 2018): परिमाण का क्रम संगत है, और अंतर स्टेशन गुणांक K है। (पुस्तिका समी. 44–45।)
 
 ## अगले 24 घंटे
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **स्थिरता (persistence):** पिछले दिन के उसी घंटे का स्केल किया गया मान (न हो तो दो दिन पहले का), **पथ उल्का वर्षा सूचकांक** I (Σ ZHR × दक्षता, देखें [दक्षता की गणना](Efficiency-Calculation-hi#मॉडल)) के परिवर्तन से संशोधित। स्थिरांक 10 छिटपुट पृष्ठभूमि को दर्शाता है और सूचकांक छोटा होने पर संशोधन को सीमित करता है। *प्रोग्राम का चयन (पुस्तिका समी. 47)।*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **घातांक निकालना।** K = 1 के साथ, साझा घंटों (कम से कम 3) पर RMOB/Collm अनुपातों की माध्यिका से:
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *प्रोग्राम का चयन (पुस्तिका समी. 46)।* संवाद साझा घंटे, माध्यिका अनुपात और k दिखाता है; **हाँ** k लागू करता है (और K = 1 सेट करता है), **नहीं** k = 3 रखता है – तब K को हाथ से उसी संवाद में सुझाए गए मान पर समायोजित करें।

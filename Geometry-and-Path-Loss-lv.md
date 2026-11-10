@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · **Latviešu** · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · **Latviešu** · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Ģeometrija un vājinājums
 
@@ -39,8 +39,8 @@ Lokators (4, 6 vai 8 rakstzīmes; kvadrāta centrs, IARU Maidenhead sistēma) [1
 
 **Avots:** Cerrotta–Sartori raksta formula (7. attēls), kur x = d/r, d – attālums pa zemi līdz atstarošanas punktam, H – sliežu augstums un h – stacijas augstums [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Pārbaude:** tā sakrīt ar precīzo sfērisko ģeometriju 0,03° robežās. Programma izmanto divargumentu arktangensu, kas aiz horizonta dod negatīvas vērtības un novērš rakstā minēto periodiskuma problēmu. Negatīva elevācija uz viduspunktu nozīmē *trase ir ārpus viena lēciena ģeometriskās sniedzamības*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Attālums pa zemi, kurā stars ar elevāciju e sasniedz augstumu H (iepriekšējās formulas ģeometriskā inversija) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Pārbaude:** H = 89,5 km, e = 0° → **1062 km**. Raksta piemērā (JN44BB–IO53RT) zīmējumā horizonta krustpunkti ir ap 870 km no stacijām, kas atbilst ziedlapiņai, kas pacelta par apmēram 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Avots:** raksts nosaka līkņu krustpunktus, kur katras stacijas horizonts satiekas ar E slāni: divu apļu ar leņķisko rādiusu ρ = d_H/r un centriem A un B krustpunkti [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Ja 1 − |p0|² < 0, trase ir garāka par 2·d_H, un stacijas neredz **nevienu kopēju E slāņa zonu**.
@@ -70,40 +69,42 @@ Ja 1 − |p0|² < 0, trase ir garāka par 2·d_H, un stacijas neredz **nevienu k
 
 ## Hot A un Hot B
 
-**Avots:** atstarojumi koncentrējas divās zonās ("hot spot") ap **50–150 km abpus viduspunktam**. Tas ir AMS Bulletin Nr. 203 antenas nobīžu tabulas pamatā, ko pārņēmis W8WN (10° nobīde 1500 un 1800 km trasēm); LZ2HV MSHV izmanto to pašu kritēriju.
+**Avots:** sporādisko meteoru atstarojumi koncentrējas divās zonās ("hot spot") abpus viduspunktam. J. Richardson (AMS) tabulā, ko citē DJ5HG (*Die Geometrie von Meteorscatterverbindungen*, 2004), dod antenas nobīdi no tiešā virziena: **13° pie 1000 km, 11° pie 1250 km, 10° pie 1500 un 2000 km**. AMS Bulletin Nr. 203, ko pārņēmis W8WN, dod 10° pie 1500 un 1800 km.
 
-**Izvēle:** Hot A un Hot B ir punkti attālumā s no viduspunkta M, perpendikulāri trasei (s = 150 km, regulējams 30–400 km); A pa kreisi, skatoties no tavas stacijas uz DX, B pa labi [21]. Nobīde, kā to redz stacija, ir aptuveni [22]:
+**Izvēle:** Hot A un Hot B ir punkti attālumā s no viduspunkta M, perpendikulāri trasei. Ja atzīmēts *auto (AMS)* (noklusējums), s iegūst no Richardson tabulas nobīdes, lineāri interpolējot (13° zem 1000 km, 10° virs 2000 km): s = (D/2)·tan(nobīde). Ja nav atzīmēts, s ievada ar roku, 30–400 km (MSHV izmanto 150 km); A pa kreisi, skatoties no tavas stacijas uz DX, B pa labi [21]. Nobīde, kā to redz stacija, ir aptuveni [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Pārbaude:** JN70CN–IN78UO, D = 1710 km: 6,7° ar s = 100 km, **10,0° ar s = 150 km** (tāpat kā MSHV un AMS/W8WN), 13,2° ar s = 200 km.
+**Pārbaude:** ar AMS tabulu 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, tāpat kā iepriekš un MSHV izmantotie 150 km; īsās trasēs tabula pietuvina hot spot viduspunktam.
 
 ## Zema blīvuma trases vājinājums
 
-**Avots:** McKinley vienādojums zema blīvuma sliedēm (β = 0, sin α = 1), bez antenu pastiprinājuma; q = elektronu lineārais blīvums, r_e = klasiskais elektrona rādiuss = 2,818·10⁻¹⁵ m, R1, R2 – attālumi no sliedes, φ – puse no izkliedes leņķa [36]:
+**Avots:** McKinley vienādojums un ITU-R ieteikums P.843 zema blīvuma sliedēm (sin α = 1), bez antenu pastiprinājuma; q = elektronu lineārais blīvums, r_e = klasiskais elektrona rādiuss = 2,818·10⁻¹⁵ m, R1, R2 – attālumi no sliedes, φ – puse no izkliedes leņķa, β – leņķis starp sliedi un trases plakni, a₁ – sākotnējā rādiusa koeficients, r₀ metros un h kilometros (P.843, 4. un 7. vien.) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Pārbaude:** ar q = 10¹⁴ elektroni/m pie 144 MHz: **181–192 dB** starp 600 un 2200 km, saskaņā ar raksta atsaucēm 144 MHz: **182 dB minimums** (GM8JBJ, no Kaiser & Closs 1952) un **200 dB vidēji** (OH5IY).
+**Izvēle:** sakaru budžetā un vājinājumu tabulā izmanto β = 90° (sliede šķērso trases plakni, nelabvēlīgākais gadījums: piesardzīga vērtība), un budžetā parāda arī labāko gadījumu, β = 0. r₀ ņem frekvences vidējā atbalss augstumā, h = 124 − 17 log f (P.843, 15. vien.): 0,76 m pie 95 km 50 MHz frekvencei, 0,40 m pie 87 km 144 MHz, 0,21 m pie 79 km 432 MHz. 1000 km trasē a₁ ir 0,2 dB pie 50 MHz, 0,6 dB pie 144 MHz un 1,4 dB pie 432 MHz (2,9 dB pie 600 km); pie DJ5HG fiksētajiem 102 km tas būtu ap 70 dB pie 432 MHz, t. i., nekādas atbalss.
+
+**Pārbaude:** ar q = 10¹⁴ elektroni/m, sliedēm 89,5 km augstumā un β = 0, pie 144 MHz: **182–192 dB** starp 600 un 2100 km (185 dB pie 1000 km), **172–190 dB** diapazonā, ko savā doktora disertācijā aprēķinājis John Worsnop **G4BAO**, kā norāda GM8JBJ. Ar β = 90° vājinājums pieaug par 10 dB pie 600 km, 13 dB pie 1000 km un 16 dB pie 2100 km; OH5IY **200 dB vidēji** atrodas starp abiem gadījumiem. 182 dB GM8JBJ tabulā nav apstiprinājums: tabulā nav norādīta frekvence, tās 86,4 dB katram posmam ir brīvās telpas vājinājums 500 km attālumā pie 1 MHz (trūkst locekļa 20 log f: 129,6 dB pie 144 MHz), un tās pozīciju summa ir 163,8 dB, nevis 182; lapā nav rakstīts ne “minimums”, ne “144 MHz”.
 
 ## Sakaru budžets
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Pastiprinājumus ievada dBi un izmanto dBd (dBi − 2,15). Atskaitē dota arī rezerve ar **OH5IY vidējo trases vājinājumu** (200 dB pie 144 MHz, pārrēķināts ar λ³ uz izvēlēto joslu). Raksta atsauce: vajadzīgi ap **70 dBm EIRP** (−130 dBm + 200 dB, piem. ap 400 W uz 14 dBi).
+[37–38]. Pastiprinājumus ievada un izmanto dBi: McKinley vājinājums attiecas uz izotropām antenām, tāpēc 2,15 dB dipola korekcija netiek atņemta (EIRP = jauda + pastiprinājums). Atskaitē dota arī rezerve ar **OH5IY vidējo trases vājinājumu** (200 dB pie 144 MHz, pārrēķināts ar λ³ uz izvēlēto joslu). Raksta atsauce: vajadzīgi ap **70 dBm EIRP** (−130 dBm + 200 dB, piem. ap 400 W uz 14 dBi).
 
 ## Antenas pastiprinājums un ziedlapiņa
 
 **Pastiprinājums – avots:** Günter Hoch **DL6WU** līkne garām Yagi antenām atkarībā no traverses garuma L, ko citē W8IO (derīga no apmēram 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Pārbaude pret L.B. Cebik W4RNL NEC modeļiem pie 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Starpība nekad nepārsniedz **0,1 dB**: pastiprinājums vairāk atkarīgs no tr
 
 **Ziedlapiņa – avots:** Kraus likums ar apaļu ziedlapiņu θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Pārbaude:** W4RNL NEC modeļi DL6WU Yagi antenām dod **horizontālo ziedlapiņu par 5–10 % šaurāku** nekā Kraus: 33,8° / 26,4° / 22,6° 12, 19 un 26 elementiem pret 37,3° / 28,0° / 23,9°. Vienkāršās formulas neņem vērā priekšējās sānu ziedlapiņas (W4RNL, *Long-Boom Yagi Rules of Thumb*). Garām traversēm vertikālā ziedlapiņa ir nedaudz platāka par horizontālo (14 λ: 18,4° / 18,8°).
 
 **Izvēle** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Piemērs: 14 λ Yagi pie 432 MHz → 20,3 dBi, ziedlapiņa 18,1° horizontāli un 19,5° vertikāli; W4RNL modeļi dod 20,4 dBi un 18,4° / 18,8°. Tie ir aptuveni likumi, kas iegūti no dažām DL6WU antenām.

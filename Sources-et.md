@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · **Eesti** · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · [Español](Sources-es) · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · **Eesti** · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # Allikad
 
@@ -12,7 +12,7 @@ Sakk **Allikad** loetleb kõik tööd, millele YA-MS tugineb, rühmitatuna nagu 
 
 | Allikas | Kasutatud |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikkel itaalia keeles, versioon 7) | Jäljed E-kihis umbes 90 km kõrgusel (SKiYMET radar), Maa raadius 6372,7955 km, elevatsiooni valem, Hot A / Hot B, külghajumine 10–30°, sumbumine 182–200 dB, minimaalne signaal −130 dBm, IARU pingide kestused, sporaadiliste maksimum 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikkel itaalia keeles, versioon 7) | Jäljed E-kihis umbes 90 km kõrgusel (SKiYMET radar), Maa raadius 6372,7955 km, elevatsiooni valem, Hot A / Hot B, külghajumine 10–30°, sumbumine, minimaalne signaal −130 dBm, IARU pingide kestused, sporaadiliste maksimum 06 UTC |
 
 ## EFEKTIIVSUS: ARVUTUS JA TEOORIA
 
@@ -22,7 +22,7 @@ Sakk **Allikad** loetleb kõik tööd, millele YA-MS tugineb, rühmitatuna nagu 
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61, qsl.net/dl5mcg | Efektiivsus neljas fikseeritud suunas (võrdlus) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45. Nordic VUSHF, mai 2025 | λ³ ja λ² reeglid, keskpunkt, parim suund (radiandi az ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | Peegelpeegeldus, alatiheda jälje võrrand |
-| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (Kaiser & Closs 1952 järgi) | 182 dB minimaalne sumbumine |
+| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (Kaiser & Closs 1952 järgi) | John Worsnopi **G4BAO** arvutatud sumbumine 172–190 dB (doktoritöö), trassi suunas jälgede puhul umbes 6 dB väiksem; lehe enda 182 dB tabelit ei kasutata (vt [Geomeetria ja sumbumine](Geometry-and-Path-Loss-et)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (AMS Bulletin 203 nihete tabel) | Optimaalne elevatsioon ja nihe, hot spotid 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (võrdlus; juhendis) |
 | Klaus von der Heide **DJ5HG** – QTFGUI ja juhend "QTFGUI Help" (2007) | Koonushajumise seadus; Hamburg – Barcelona Kvadrantiidide katsejuhtum mudeli kontrolliks |
@@ -38,7 +38,6 @@ Sakk **Allikad** loetleb kõik tööd, millele YA-MS tugineb, rühmitatuna nagu 
 | Allikas | Kasutatud |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (ja 2027), www.imo.net, tabelid 5, 6 ja 7 | Radiandid, λ max, v, r, ZHR, antiheeliumi allikas, maksimumide kuupäevad ja kellaajad |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | Maksimaalsed raadio tunnisagedused |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | Meteoorivoolude andmed |
 
 ## RADARIANDMED OTSE

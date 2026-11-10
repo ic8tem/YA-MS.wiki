@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · **اردو** · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · **اردو** · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # ڈیٹا جمع کرنا
 
@@ -6,18 +6,19 @@
 
 [![ڈیٹا جمع کرنا](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## تین cluster سلسلے
+## چار ذرائع
 
-یہ ٹیب تین telnet سلسلوں سے **meteor scatter اسپاٹ** جمع کرتا ہے، ہر ایک اپنے ذیلی ٹیب میں:
+یہ ٹیب تین telnet سلسلوں اور PSKReporter کی MQTT فیڈ سے **meteor scatter اسپاٹ** جمع کرتا ہے، ہر ایک اپنے ذیلی ٹیب میں:
 
 | ذیلی ٹیب | پہلے سے طے شدہ | نوٹ |
 |---|---|---|
 | **1. DX cluster** | on0dxk.dyndns.org : 8000 | اپنی پسند کا کوئی cluster۔ ON0DXK پر VHF بینڈ فلٹر ہوتے ہیں: انہیں `set/filter dxbm/pass 6` (پھر 4، 2…) سے فعال کریں۔ |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY، 7001 = FT8)۔ اسکمر شاذ و نادر ہی MS موڈ ڈی کوڈ کرتے ہیں۔ |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | **PSKReporter** کے اسپاٹ لانے والا DM4X cluster: WSJT-X اور MSHV کے MSK144 ڈی کوڈ یہاں آتے ہیں۔ |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | **MQTT** کے ذریعے PSKReporter کے لائیو اسپاٹ (M0LTE کی سروس): لاگ اِن نہیں، ہر اسپاٹ میں پہلے ہی بھیجنے والے اور وصول کرنے والے اسٹیشن کے لوکیٹر ہوتے ہیں۔ پہلے سے طے شدہ ٹاپکس: 6 m، 4 m، 2 m، 1.25 m، 70 cm پر MSK144 اور 2 m پر FSK441 (`pskr/filter/v2/band/mode/#`)؛ *پہلے سے طے شدہ ٹاپکس* انہیں بحال کرتا ہے۔ |
 | **جمع شدہ MS اسپاٹ** | – | قبول شدہ اسپاٹس کا جدول، نئے پہلے۔ |
 
-ہر سلسلے میں ہوسٹ، پورٹ، لاگ اِن کے بعد بھیجی جانے والی کمانڈز، *دوبارہ جوڑیں*، *آغاز پر جوڑیں*، ایک کنسول اور کمانڈ بھیجنے کی ایک لائن ہے۔ اوپر اپنا **لاگ اِن کے لیے کال سائن** لکھیں۔ ایک پٹی تینوں سیشنوں کی حالت دکھاتی ہے (سبز نقطہ = منسلک)۔ زبان یا رنگ سکیم بدلنے پر سیشن کھلے رہتے ہیں۔
+ہر سلسلے میں ہوسٹ، پورٹ، لاگ اِن کے بعد بھیجی جانے والی کمانڈز، *دوبارہ جوڑیں*، *آغاز پر جوڑیں*، ایک کنسول اور کمانڈ بھیجنے کی ایک لائن ہے۔ اوپر اپنا **لاگ اِن کے لیے کال سائن** لکھیں۔ MQTT ذریعے میں ہوسٹ، پورٹ، ٹاپکس (ہر لائن میں ایک یا `;` سے الگ)، *دوبارہ جوڑیں* اور *آغاز پر جوڑیں* (پہلے سے بند) اور موصول شدہ اسپاٹس والا ایک کنسول ہے؛ اس کے اسپاٹ بھی اسی فلٹر سے گزرتے ہیں۔ ایک پٹی چاروں ذرائع کی حالت دکھاتی ہے (سبز نقطہ = منسلک)۔ زبان یا رنگ سکیم بدلنے پر سیشن کھلے رہتے ہیں۔
 
 ## فلٹر (ونڈو کا 40 %)
 

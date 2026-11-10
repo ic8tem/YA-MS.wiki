@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · **Bahasa Indonesia** · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · [हिन्दी](Settings-and-Data-Folder-hi) · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · **Bahasa Indonesia** · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # Pengaturan dan folder data
 
@@ -16,7 +16,7 @@ Mengganti bahasa atau tema akan menyimpan pengaturan dan **membangun ulang jende
 
 ## Bahasa
 
-36 bahasa antarmuka:
+36 bahasa antarmuka, sama dengan YAEC dan E-LAYER ANALYZER (istilah yang sama dengan YAEC diterjemahkan dengan cara yang sama):
 
 | Bahasa | Kode | File |
 |---|---|---|
@@ -25,8 +25,8 @@ Mengganti bahasa atau tema akan menyimpan pengaturan dan **membangun ulang jende
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@ Mengganti bahasa atau tema akan menyimpan pengaturan dan **membangun ulang jende
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-Pada start pertama YA-MS memakai **bahasa sistem** jika termasuk salah satu di atas, jika tidak bahasa Italia. Angka dan tanggal mengikuti bahasa yang dipilih (mis. titik desimal dalam bahasa Inggris, koma dalam bahasa Italia dan Jerman). Teks yang tidak ada dalam file terjemahan ditampilkan dalam bahasa Italia. Di Linux, bahasa Jepang memerlukan font yang sesuai: lihat [Pemecahan masalah](Troubleshooting-FAQ-id#linux-teks-jepang-tampil-sebagai-kotak).
+Pada start pertama YA-MS memakai **bahasa sistem** jika termasuk salah satu di atas, jika tidak bahasa Italia. Angka dan tanggal mengikuti bahasa yang dipilih (mis. titik desimal dalam bahasa Inggris, koma dalam bahasa Italia dan Jerman). Teks yang tidak ada dalam file terjemahan ditampilkan dalam bahasa Italia. Di Linux, bahasa Tionghoa, Jepang, Korea, Arab, Ibrani, Urdu, Hindi, dan Bengali memerlukan font yang sesuai (mis. keluarga Noto): lihat [Pemecahan masalah](Troubleshooting-FAQ-id#linux-teks-jepang-tampil-sebagai-kotak).
 
-Dokumen [Efisiensi - penjelasan](Efficiency-Explanation-id) dan manual perhitungan berbahasa Italia.
+Dokumen [Efisiensi - penjelasan](Efficiency-Explanation-id) mengikuti bahasa antarmuka; manual perhitungan ada di `doc/` (bahasa Italia) dan `doc/manuali/` (35 bahasa lainnya).
 
 ## Skema warna
 
@@ -130,7 +130,7 @@ Teks biasa, satu `key=value` per baris (baris yang diawali `#` atau `;` adalah k
 | `elevazione_lobo_gradi` | 0 | Elevasi lobus (°) |
 | `boom_m` | 4.6 | Panjang boom Yagi (m) |
 | `hot_spot_km` | 150 | Jarak Hot A / Hot B dari titik tengah (30–400 km) |
-| `lingua` | sistem / `it` | Kode bahasa (`it`, `en`, `de`, `id`, … – 36 kode, lihat [Bahasa](#bahasa)) |
+| `lingua` | sistem / `it` | Kode bahasa (salah satu dari 36 kode di atas, mis. `it`, `en`, `de`) |
 | `tema` | `chiaro` | Skema warna: `chiaro` (Terang), `scuro` (Malam), `nero` (Hitam), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (Jejak meteor) |
 | `carattere_pct` | 100 | Ukuran huruf (100–300 %) |
 | `comandi_visibili` | 1 | 1 = baris kontrol ditampilkan, 0 = dilipat |

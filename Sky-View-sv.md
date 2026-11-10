@@ -1,4 +1,4 @@
-[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-br) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · **Svenska** · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [ไทย](Sky-View-th) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-tw)
+[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-BR) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · **Svenska** · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [ไทย](Sky-View-th) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [日本語](Sky-View-ja) · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-TW)
 
 # Himlavalv
 
@@ -6,7 +6,9 @@
 
 [![Himlavalv](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png)
 
-Den här underfliken (himlavalvet i tidigare versioner) samlar på en skärm **var** de användbara spåren finns just nu och **vart du ska rikta**. Till vänster **planvyn** över sträckan; till höger svärmlistan, ett litet himlavalv med radianterna, beräkningstexten och **tvärsnittet** sett från din antenn. Allt avser tiden på reglaget *Himlavalvets tid* (realtid som standard; ±36 h i steg om 15 minuter).
+Den här underfliken (himlavalvet i tidigare versioner) samlar på en skärm **var** de användbara spåren finns just nu och **vart du ska rikta**. Till vänster **planvyn** över sträckan; till höger svärmlistan, ett litet himlavalv med radianterna, beräkningstexten och **tvärsnittet** sett från din antenn. Allt avser den tidpunkt som väljs med *Beräkningsdatum (UTC)* och reglaget *Timmar (−12 till +36 h)* (realtid som standard, i steg om 15 minuter).
+
+En **list ovanför planvyn** sammanfattar beräkningen för den tidpunkten: datum och tid (*nu* eller timmar från nu), **sträckindexet Σ ZHR×η**, den **mest användbara svärmen** med dess ZHR och effektivitet (även i dB relativt DJ5HG-referensen, se [Effektivitetsberäkning](Efficiency-Calculation-sv)), antalet svärmar ovanför horisonten och **rekommenderad Hot** med dess azimut.
 
 I det lilla himlavalvet ger en **orange linje** genom zenit alltid **rätt antennriktningar**, ortogonala mot den valda (eller den mest gynnsamma) svärmens drift: radiantens azimut ±90°, märkt *antenn NNN°* i båda ändarna, med toleransen ±45° som tunna linjer. Korta orange streck på kanten anger de ortogonala riktningarna för de andra användbara svärmarna.
 
@@ -17,7 +19,7 @@ En karta över Europa sedd uppifrån (**Ö till höger**) med en gradskala runt 
 | Element | Ritning |
 |---|---|
 | Sträcka / DX | Grön linje från din station till motstationen (alltid den verkliga storcirkelsträckan mellan lokatorerna) |
-| **Hot A / Hot B** | Punkter 150 km (justerbart) på var sida om mittpunkten, vinkelrätt mot sträckan. **Rött = rekommenderad**, **rosa = utanför antennloben**, **grått = inom loben** (med varning) |
+| **Hot A / Hot B** | Punkter på var sida om mittpunkten, vinkelrätt mot sträckan, på det avstånd som AMS-tabellen över förskjutning ger (eller angivet för hand). **Rött = rekommenderad**, **rosa = utanför antennloben**, **grått = inom loben** (med varning) |
 | Antennlob | Den horisontella −3 dB-loben kring antennens azimut (antennen alltid riktad mot DX), märkt *lob …°* |
 | Gränser för den gemensamma zonen | Svaga punkter *gr. A* / *gr. B* och de två cirklarna där varje stations horisont möter E-skiktet (se [Geometri](Geometry-and-Path-Loss-sv#gränser-för-den-gemensamma-zonen)) |
 | Svärmens drift | **Gul linje**: den riktning i vilken den valda (eller den mest gynnsamma) svärmen sveper över himlen, dvs. radiantens azimut |
@@ -34,8 +36,8 @@ Alternativ ovanför svärmlistan: **Riktningar Hot A / Hot B**, **Europakarta** 
 
 För den visade tiden summerar programmet över alla svärmar ovanför horisonten vikten ZHR × effektivitet, fördelad mellan sida A (andelen f_A) och sida B. Sidan med störst vikt ger den rekommenderade Hot, ritad i rött:
 
-```
-W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        rekommenderad = sidan med störst W
+```math
+W_A = \sum \frac{ZHR\,\eta}{100}\,f_A,\qquad W_B = \sum \frac{ZHR\,\eta}{100}\,(1-f_A),\qquad \mathrm{Hot} = \arg\max(W_A,\ W_B)
 ```
 
 *Programmets val (handboken ekv. 23).* Idéns källa: DJ5HG, återgiven av DF5HC (DARC-konferensen 2018) – beroende på radiantens läge är en av de två punkterna, HOT-A eller HOT-B, gynnsammare. Att vrida 10–30° åt den sidan (side-scatter) kommer från artikeln av Cerrotta–Sartori.
@@ -44,8 +46,8 @@ W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        re
 
 För varje punkt P i E-skiktet summeras alla aktiva svärmars bidrag till effektiviteten (samma spegelvillkor som för [effektiviteten](Efficiency-Calculation-sv#modellen)), viktade med ZHR. Punkter med minst 3 % av maximum bildar PREV-zonerna; var och en ritas som en ellips med mittpunkt = punkternas viktade medelvärde och axlar = två gånger deras spridning.
 
-```
-W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F      PREV: W_P ≥ 0.03 · max W
+```math
+W_P = \sum ZHR\; c_P(\hat{s}),\qquad c_P = 100\,\frac{w_P S_P \max(0,\ \hat{s}\cdot\hat{u}_P)}{\max F},\qquad PREV:\ W_P \ge 0{.}03\,\max W
 ```
 
 *Programmets val (handboken ekv. 34).* Det är den praktiska regeln: om svärmen sveper från norr till söder hamnar de användbara spåren i öster och väster.
@@ -81,8 +83,8 @@ Bredvid finns beräkningstexten: sträckans längd och azimut, mittpunkten och d
 
 *TVÄRSNITT – de mest sannolika spåren sedda från antennen mot motstationen.* Horisontellt **azimuten relativt motstationen** (← A vänster, B → höger), vertikalt **elevationen**. För varje svärm tas de 14 starkaste reflexionspunkterna; varje spår är ett segment riktat mot radianten, från 10 km över till 10 km under spårhöjden (högst 60 km per sida), tjockare ju mer sannolikt det är. Dessutom ritas antennloben (−3 dB-cirkel kring lobelevationen), motstationen och Hot A / Hot B.
 
-```
-Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
+```math
+Q = P \pm t_{1/2}\,\hat{s},\qquad t_{1/2} = \min\left(60\ \mathrm{km},\ \frac{10\ \mathrm{km}}{\max(0{.}17,\ |\hat{s}\cdot\hat{u}_P|)}\right)
 ```
 
 *Programmets val (handboken ekv. 35).*
@@ -93,6 +95,8 @@ Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
 |---|---|
 | **VARNING: Hot A (och/eller Hot B) ligger inom antennloben …** | Hot spoten ligger inom ±θ/2 från antennens azimut (θ = horisontell −3 dB-lob): med denna riktning täcks den redan. Visas i grått på kartan. Den rekommenderade Hot förblir röd. |
 | **RADIANTEN FÖR HÖGT (över 70°)** | En användbar radiant står över 70° sett från din station: spåren faller nästan lodrätt och reflekterar lite mot sträckan (DF5HC, DH9GCD). Samma timmar markeras med ↑ i [timtabellen](Efficiency-Calculation-sv#timtabell). |
+| **LÅG RADIANT LÄNGS STRÄCKAN** | En aktiv radiant står under 20° och inom 30° från sträckans riktning. Den beräknade effektiviteten förblir låg (försiktig), men DJ5HG väntar sig sällsynta, starka reflexer från strykande spår i linje med sträckan (Hamburg–Narvik, Kvadrantiderna, omkring 19 UTC): värt att lyssna efter. |
+| **STRÄCKA BORTOM SPÅRENS HORISONT** | På spårhöjd ligger sträckans mittpunkt under horisonten för båda stationerna (omkring 2120 km med spår på 90 km). Varningen anger den minsta spårhöjd som behövs (omkring 96 km för 2200 km, 105 km för 2300 km): förbindelsen är möjlig endast med de högsta spåren, och effektiviteter och dämpningar ligger på gränsen för modellen. |
 | *Ingen gemensam zon i E-skiktet* | Sträckan är längre än två gånger räckvidden på spårhöjden: de två stationerna ser ingen gemensam del av E-skiktet (enkelhopp omöjligt). |
 | *Ingen rekommenderad Hot* | Nästan ingen aktiv svärm vid denna tid. |
 

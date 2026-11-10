@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · **日本語** · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · **日本語** · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # 流星群
 
@@ -22,7 +22,8 @@
 | v km/s、r | 対地速度と光度比 |
 | ZHR | 極大 ZHR (*変動* = 変化する) |
 | 種類 | *眼視* または *電波・昼間* |
-| 本日活動 | 流星群が現在活動中なら *○* |
+
+**今日 (UTC) 活動中**の流星群は、黄色の半透明の背景と太字で強調表示されます。
 
 ## 次の極大
 
@@ -38,9 +39,8 @@
 
 ## 活動プロファイルと放射点の移動
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max、α0、δ0、λ_max は IMO のカレンダーから取ります。勾配 B (極大の前後で異なる) と日々の移動 dα/dλ、dδ/dλ は `data/sciami.csv` に書かれた**作業値**です (IMO の放射点移動表はまだ入力されていません)。*マニュアル式 9 と 13。* 反太陽源の位置は IMO 表 6 の日付間で線形補間します (`data/ant_radiante.csv`; 12 月 10 日 – 9 月 20 日に活動、ZHR 約 4)。
@@ -49,4 +49,4 @@ ZHR_max、α0、δ0、λ_max は IMO のカレンダーから取ります。勾�
 
 `data/sciami.csv` は編集可能なプレーンテキストファイル (区切り文字 `;`) です: 略号、名称、開始と終了 (MM-DD)、λ max、赤経、赤緯、移動量、v、r、ZHR、前/後の B、種類 (V 眼視、R 昼間電波)。行に誤りがあると、プログラムは起動時にメッセージを表示してその行を無視します。
 
-出典: International Meteor Organization – Meteor Shower Calendar 2026 および 2027、[www.imo.net](https://www.imo.net) (表 5、6、7); Philip G0ISW (電波観測の最大時間流星数); Rossano IZ5TEK (scattertek)。
+出典: International Meteor Organization – Meteor Shower Calendar 2026 および 2027、[www.imo.net](https://www.imo.net) (表 5、6、7); Rossano IZ5TEK (scattertek)。

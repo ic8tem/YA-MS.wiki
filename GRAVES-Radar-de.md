@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · **Deutsch** · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · **Deutsch** · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # Radar GRAVES
 
@@ -16,7 +16,7 @@ Der Reiter behandelt **GRAVES → du** als eigene Meteorscatter-Strecke: Mit den
 
 | Bedienelement | Was es tut |
 |---|---|
-| **Jetzt** | Setzt die Zeit der Himmelsansicht auf Echtzeit zurück (der Reiter folgt dem Schieberegler *Zeit der Himmelsansicht*). |
+| **Jetzt** | Setzt die Berechnung auf Echtzeit zurück: das heutige Datum und den Stundenregler auf null (der Reiter folgt *Berechnungsdatum* und *Stunden*). |
 | **GRAVES als Gegenstation** | Die Gegenstation wird GRAVES (JN27SI, Höhe 200 m) und die Hauptstrecke wird neu berechnet: Alle anderen Reiter zeigen dann die Strecke zu GRAVES. |
 | **Strahlfolge** | *0,8 s pro Schritt · Zyklus 4,8 s (PE1ITR 2021)* (Standard) oder *3,2 s pro Schritt · Zyklus 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Die Folge ist an **UTC** gebunden (PE1ITR): Der jetzt beleuchtete Schritt wird a
 
 Eine Spur ist nur hörbar, wenn der Strahl sie während ihrer Dauer beleuchtet:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s ist eine typische Dauer einer unterdichten Spur bei 143 MHz – ein fester Wert, *Entscheidung des Programms* (die λ²-Regel von SM6FHZ skaliert Dauern zwischen Bändern, liefert aber keinen Ausgangswert).
 
 ### Erwartete Echos (experimentell)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 Die Vorhersage aus [Experimentelle Vorhersage](Experimental-Forecasts-de) (die bereits den Stationsfaktor K enthält) wird mit der SM6FHZ-Regel (gleicher Exponent k) von ihrer Frequenz f_fc auf 143,050 MHz umgerechnet, mit dem Verhältnis der Strom-Indizes der beiden Strecken korrigiert (die Konstante 10 steht für den sporadischen Untergrund, wie in der Vorhersage) und mit dem Erfassungsfaktor multipliziert. Nur ein Richtwert: Vergleiche mit RMOB-Beobachtern.

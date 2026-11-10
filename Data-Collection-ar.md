@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · **العربية** · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · **العربية** · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # جمع البيانات
 
@@ -6,18 +6,19 @@
 
 [![جمع البيانات](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## ثلاثة تدفقات cluster
+## أربعة مصادر
 
-تجمع علامة التبويب **بلاغات التشتت النيزكي** من ثلاثة تدفقات telnet، لكل منها علامة تبويب فرعية خاصة:
+تجمع علامة التبويب **بلاغات التشتت النيزكي** من ثلاثة تدفقات telnet ومن تغذية PSKReporter MQTT، لكل منها علامة تبويب فرعية خاصة:
 
 | علامة التبويب الفرعية | الافتراضي | ملاحظات |
 |---|---|---|
 | **1. DX cluster** | on0dxk.dyndns.org : 8000 | cluster من اختيارك. في ON0DXK تكون نطاقات VHF مرشَّحة: فعّلها بالأمر `set/filter dxbm/pass 6` (ثم 4، 2…). |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY، 7001 = FT8). نادراً ما تفك أجهزة skimmer أنماط MS. |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | cluster ‏DM4X الذي ينقل بلاغات **PSKReporter**: تصل إليه فكّات MSK144 من WSJT-X وMSHV. |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | بلاغات PSKReporter المباشرة عبر **MQTT** (خدمة من M0LTE): بلا تسجيل دخول، ويحمل كل بلاغ مسبقاً محددات مواقع المحطة المرسِلة والمحطة المستقبِلة. المواضيع الافتراضية: MSK144 على 6 m و4 m و2 m و1.25 m و70 cm وFSK441 على 2 m (`pskr/filter/v2/band/mode/#`)؛ ويستعيدها زر *المواضيع الافتراضية*. |
 | **بلاغات MS المجمَّعة** | – | جدول البلاغات المقبولة، الأحدث أولاً. |
 
-لكل تدفق: المضيف، والمنفذ، والأوامر المرسلة بعد تسجيل الدخول، و*إعادة الاتصال*، و*الاتصال عند بدء التشغيل*، ووحدة تحكم (console)، وسطر لإرسال الأوامر. اكتب **رمز النداء لتسجيل الدخول** في الأعلى. يعرض شريط حالة الجلسات الثلاث (نقطة خضراء = متصل). تبقى الجلسات مفتوحة عند تغيير اللغة أو نظام الألوان.
+لكل تدفق: المضيف، والمنفذ، والأوامر المرسلة بعد تسجيل الدخول، و*إعادة الاتصال*، و*الاتصال عند بدء التشغيل*، ووحدة تحكم (console)، وسطر لإرسال الأوامر. اكتب **رمز النداء لتسجيل الدخول** في الأعلى. لمصدر MQTT: المضيف، والمنفذ، والمواضيع (موضوع في كل سطر أو مفصولة بـ `;`)، و*إعادة الاتصال* و*الاتصال عند بدء التشغيل* (معطّل افتراضياً)، ووحدة تحكم تعرض البلاغات المستلمة؛ وتمر بلاغاته عبر المرشِّح نفسه. يعرض شريط حالة المصادر الأربعة (نقطة خضراء = متصل). تبقى الجلسات مفتوحة عند تغيير اللغة أو نظام الألوان.
 
 ## المرشِّح (40 % من النافذة)
 

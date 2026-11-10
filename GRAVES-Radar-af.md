@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · **Afrikaans** · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · **Afrikaans** · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · [한국어](GRAVES-Radar-ko) · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES-radar
 
@@ -16,7 +16,7 @@ Die oortjie behandel **GRAVES → jy** as 'n meteor scatter-pad op sigself: met 
 
 | Kontrole | Wat dit doen |
 |---|---|
-| **Nou** | Bring die tyd van die hemelkoepel terug na intyds (die oortjie volg die skuifbalk *Tyd van die hemelkoepel*). |
+| **Nou** | Bring die berekening terug na intyds: vandag se datum en die ure-skuifbalk op nul (die oortjie volg *Berekeningsdatum* en *Ure*). |
 | **Stel GRAVES as DX** | Die DX-stasie word GRAVES (JN27SI, hoogte 200 m) en die hoofpad word herbereken: al die ander oortjies wys dan die GRAVES-pad. |
 | **Bundelvolgorde** | *0,8 s per stap · siklus 4,8 s (PE1ITR 2021)* (verstek) of *3,2 s per stap · siklus 19,2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ Die volgorde is aan **UTC** gekoppel (PE1ITR): die stap wat nou belig word, word
 
 'n Spoor word slegs gehoor as die bundel dit belig terwyl dit duur:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0,3 s is 'n tipiese duur van 'n onderdigte spoor op 143 MHz – 'n vaste waarde, *keuse van die program* (die λ²-reël van SM6FHZ skaal duurtes tussen bande maar gee geen beginwaarde nie).
 
 ### Verwagte eggo's (eksperimenteel)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 Die voorspelling van [Eksperimentele voorspellings](Experimental-Forecasts-af) (wat reeds die stasiefaktor K bevat) word van sy frekwensie f_fc na 143,050 MHz geskaal met die SM6FHZ-reël (dieselfde eksponent k), gekorrigeer deur die verhouding van die swermindekse van die twee paaie (die konstante 10 stel die sporadiese agtergrond voor, soos in die voorspelling) en vermenigvuldig met die opsporingsfaktor. Slegs aanduidend: vergelyk met RMOB-waarnemers.

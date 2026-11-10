@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · **한국어** · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · [Tagalog](Getting-Started-tl) · [日本語](Getting-Started-ja) · **한국어** · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # 시작하기
 
@@ -26,14 +26,15 @@
 | **흔적 고도 km** + **레이더에서** | 유성 흔적의 고도(기본값 90 km). *레이더에서*를 선택하면 Collm 레이더가 측정한 가장 빈번한 고도(최빈값)를 사용합니다. [레이더 플럭스](Radar-Flux-ko)를 참조하세요. |
 | **로브 앙각 °** | 내 안테나 로브의 최저 앙각(0° = 수평선). 두 국 모두에서 이 앙각보다 위로 보이는 E층의 점만 사용합니다. |
 | **야기 안테나: 붐 m** | 야기 안테나의 붐 길이. 프로그램은 λ 단위 길이, 이득(DL6WU 곡선), 수평·수직 −3 dB 로브를 표시합니다. [기하와 경로 손실](Geometry-and-Path-Loss-ko#안테나-이득과-로브)을 참조하세요. 2 λ 미만에서는 대략적인 추정입니다. |
-| **중간점에서 핫스폿까지 km** | 중간점에서 Hot A와 Hot B까지의 거리, 30–400 km(기본값 150 km, AMS Bulletin 203 / W8WN / MSHV와 같음). |
+| **중간점에서 핫스폿까지 km** + **auto (AMS)** | 중간점에서 Hot A와 Hot B까지의 거리. *auto (AMS)*를 선택하면(기본값) DJ5HG가 인용한 J. Richardson(AMS)의 안테나 오프셋 표를 따릅니다: 1000 km에서 13°, 1250 km에서 11°, 1500 km와 2000 km에서 10°(중간점에서 약 115, 121, 132, 176 km). 선택을 해제하면 30–400 km를 직접 입력할 수 있습니다(MSHV는 150 km 사용). |
 
 **3행 – 시각**
 
 | 조작 항목 | 기능 |
 |---|---|
 | **시각** | UTC 시계. |
-| **천구 시각 (±36 h)** | [천구](Sky-View-ko)와 [GRAVES 레이더](GRAVES-Radar-ko) 탭을 15분 단위로 최대 36시간 앞뒤로 옮깁니다. |
+| **계산 날짜 (UTC)** | [예보 계산](Sky-View-ko)과 [GRAVES 레이더](GRAVES-Radar-ko)의 계산 날짜(기본값은 오늘)이며, 시각은 현재 시각입니다. |
+| **시간 (−12 ~ +36 h)** | 계산 시점을 그 시각의 12시간 전부터 36시간 후까지 15분 단위로 옮깁니다. 옆에 *계산 기준: 지금* 또는 *계산 기준: dd/mm hh:mm UTC*가 표시됩니다. |
 | **실시간** | 현재 시각으로 돌아갑니다. |
 | **24 h 표의 날짜 (UTC)** | [효율 계산](Efficiency-Calculation-ko)과 GRAVES 타임라인에 표시할 날짜. |
 

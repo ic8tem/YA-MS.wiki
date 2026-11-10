@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · **Español** · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · **Español** · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Lluvias
 
@@ -22,7 +22,8 @@ El catálogo de lluvias que usan todos los cálculos: **45 lluvias** del **IMO M
 | v km/s, r | Velocidad geocéntrica e índice de población |
 | ZHR | ZHR en el máximo (*var.* = variable) |
 | Tipo | *visual* o *radio, diurna* |
-| Activa hoy | *sí* cuando la lluvia está activa ahora |
+
+Las lluvias **activas hoy (UTC)** aparecen resaltadas con un velo amarillo y texto en negrita.
 
 ## Próximo máximo
 
@@ -38,9 +39,8 @@ El catálogo incluye las **lluvias menores** de la lista IMO, por ejemplo las Ca
 
 ## Perfil de actividad y desplazamiento del radiante
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 y λ_max proceden del calendario IMO; las pendientes B (distintas antes y después del máximo) y los desplazamientos diarios dα/dλ, dδ/dλ son **valores de trabajo** escritos en `data/sciami.csv` (la tabla de desplazamientos de la IMO aún no se ha introducido). *Ec. 9 y 13 del manual.* La posición de la Fuente Antihelio se interpola linealmente entre las fechas de la tabla 6 de la IMO (`data/ant_radiante.csv`; activa del 10 de diciembre al 20 de septiembre, ZHR de unos 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 y λ_max proceden del calendario IMO; las pendientes B (distin
 
 `data/sciami.csv` es un archivo de texto plano (separador `;`) que puedes editar: código, nombre, inicio y fin (MM-DD), λ max, A.R., Decl., desplazamientos, v, r, ZHR, B antes/después, tipo (V visual, R radio diurna). Si una línea es errónea, el programa muestra un mensaje al arrancar y la ignora.
 
-Fuentes: International Meteor Organization – Meteor Shower Calendar 2026 y 2027, [www.imo.net](https://www.imo.net) (tablas 5, 6 y 7); Philip G0ISW (tasas horarias radio máximas); Rossano IZ5TEK (scattertek).
+Fuentes: International Meteor Organization – Meteor Shower Calendar 2026 y 2027, [www.imo.net](https://www.imo.net) (tablas 5, 6 y 7); Rossano IZ5TEK (scattertek).

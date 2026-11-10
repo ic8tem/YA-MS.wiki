@@ -1,31 +1,32 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · **Română** · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · **Română** · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # Colectare date
 
-*Fila: Live și date în timp real › Colectare date.*
+*Filă: Date live și în timp real › Colectare date.*
 
 [![Colectare date](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## Trei fluxuri de cluster
+## Patru surse
 
-Fila colectează **spoturi meteor scatter** din trei fluxuri telnet, fiecare în propria sub-filă:
+Fila colectează **spoturi meteor-scatter** din trei fluxuri telnet și din fluxul MQTT PSKReporter, fiecare în propria subfilă:
 
-| Sub-filă | Implicit | Note |
+| Subfilă | Implicit | Note |
 |---|---|---|
-| **1. DX cluster** | on0dxk.dyndns.org : 8000 | Un cluster la alegere. Pe ON0DXK benzile VHF sunt filtrate: activează-le cu `set/filter dxbm/pass 6` (apoi 4, 2…). |
-| **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY, 7001 = FT8). Skimmerele decodează rar modurile MS. |
-| **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | Clusterul DM4X care transportă spoturile **PSKReporter**: aici sosesc decodările MSK144 din WSJT-X și MSHV. |
-| **Spoturi MS colectate** | – | Tabelul spoturilor acceptate, cele mai recente primele. |
+| **1. DX cluster** | on0dxk.dyndns.org : 8000 | Un cluster ales de dumneavoastră. Pe ON0DXK benzile VHF sunt filtrate: activați-le cu `set/filter dxbm/pass 6` (apoi 4, 2…). |
+| **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY, 7001 = FT8). Skimmer-ele decodează rar modurile MS. |
+| **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | Clusterul DM4X care transportă spoturile **PSKReporter**: decodările MSK144 ale WSJT-X și MSHV ajung aici. |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | Spoturi PSKReporter live prin **MQTT** (serviciu oferit de M0LTE): fără autentificare, fiecare spot conține deja locatorii stației care emite și ai celei care recepționează. Topicuri implicite: MSK144 pe 6 m, 4 m, 2 m, 1,25 m, 70 cm și FSK441 pe 2 m (`pskr/filter/v2/band/mode/#`); *Topicuri implicite* le restabilește. |
+| **Spoturi MS colectate** | – | Tabelul spoturilor acceptate, cele mai noi primele. |
 
-Fiecare flux are host, port, comenzile trimise după login, *Reconectează*, *Conectare la pornire*, o consolă și un rând pentru trimiterea comenzilor. Scrie sus **indicativul pentru login**. O bandă arată starea celor trei sesiuni (punct verde = conectat). Sesiunile rămân deschise când schimbi limba sau schema de culori.
+Fiecare flux are host, port, comenzi trimise după autentificare, *Reconectare*, *Conectare la pornire*, o consolă și o linie pentru trimiterea comenzilor. Scrieți **indicativul pentru autentificare** în partea de sus. Sursa MQTT are host, port, topicuri (câte unul pe linie sau separate prin `;`), *Reconectare* și *Conectare la pornire* (dezactivat implicit) și o consolă cu spoturile primite; spoturile sale trec prin același filtru. O bandă arată starea celor patru surse (punct verde = conectat). Sesiunile rămân deschise când schimbați limba sau schema de culori.
 
 ## Filtrul (40 % din fereastră)
 
-- **Filtru local opțional:** rândurile clusterului sub **27990,0 kHz** sunt respinse imediat (nu sunt afișate, nu sunt memorate).
-- **Criteriul 1 – frecvențe MS tipice:** 50190–50300, 70100–70400, 144290–144399 kHz. Un spot din aceste ferestre este acceptat chiar și fără numele modului, cu excepția cazului în care comentariul declară altă propagare: `<TR> <AS> <ACS> <AU> <ES> <FAI> <F2>`. Ferestrele și etichetele pot fi editate.
-- **Criteriul 2 – moduri MS:** în afara ferestrelor sau cu una dintre acele etichete, un spot este păstrat doar dacă conține **MSK144, FSK441, FSK41, PSK2K, JTMS, JT6M** (moduri digitale folosite doar pentru MS) sau **\<MS\>**, cu litere mari, mici sau amestecate. Cuvintele pot fi dezactivate, adăugate și eliminate; fiecare are contorul său.
-- **Benzi** 28, 50, 70, 144, 222, 432 MHz; **testul filtrului** pe un rând lipit; **contoare**.
+- **Filtru local opțional:** liniile de cluster sub **27990,0 kHz** sunt eliminate imediat (nu sunt afișate, nu sunt stocate).
+- **Primul criteriu – frecvențe MS tipice:** 50190–50300, 70100–70400, 144290–144399 kHz. Un spot în aceste ferestre este acceptat chiar și fără numele modului, cu excepția cazului în care comentariul declară o altă propagare: `<TR> <AS> <ACS> <AU> <ES> <FAI> <F2>`. Ferestrele și etichetele pot fi editate.
+- **Al doilea criteriu – moduri MS:** în afara ferestrelor, sau cu una dintre acele etichete, un spot este păstrat doar dacă conține **MSK144, FSK441, FSK41, PSK2K, JTMS, JT6M** (moduri digitale folosite doar pentru MS) sau **\<MS\>**, cu majuscule, minuscule sau amestecat. Cuvintele pot fi dezactivate, adăugate și eliminate; fiecare are contorul său.
+- **Benzi** 28, 50, 70, 144, 222, 432 MHz; **testul filtrului** pe o linie lipită; **contoare**.
 
-## Locatori și memorare
+## Locatori și stocare
 
-Locatorii lipsă sau cei cu doar 4 caractere se iau din arhiva **CALL3** (`data/call3.txt`, fișier JTDX, peste un milion de indicative), care are întotdeauna prioritate față de un locator cu 4 caractere. Spoturile acceptate se salvează în `data/spot_ms`, câte un fișier CSV pe zi, și alimentează harta [Trafic în direct](Live-Traffic-ro).
+Locatorii lipsă, sau cei cu doar 4 caractere, sunt luați din arhiva **CALL3** (`data/call3.txt`, fișierul JTDX, peste un milion de indicative), care are întotdeauna prioritate față de un locator de 4 caractere. Spoturile acceptate sunt salvate în `data/spot_ms`, câte un fișier CSV pe zi, și alimentează harta [Trafic live](Live-Traffic-ro).

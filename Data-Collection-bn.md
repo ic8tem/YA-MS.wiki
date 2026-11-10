@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · **বাংলা** · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · [עברית](Data-Collection-he) · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · **বাংলা** · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # ডেটা সংগ্রহ
 
@@ -6,18 +6,19 @@
 
 [![ডেটা সংগ্রহ](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## তিনটি ক্লাস্টার প্রবাহ
+## চারটি উৎস
 
-ট্যাবটি তিনটি টেলনেট প্রবাহ থেকে **মিটিওর স্ক্যাটার স্পট** সংগ্রহ করে, প্রতিটি তার নিজস্ব উপ-ট্যাবে:
+ট্যাবটি তিনটি টেলনেট প্রবাহ এবং PSKReporter-এর MQTT ফিড থেকে **মিটিওর স্ক্যাটার স্পট** সংগ্রহ করে, প্রতিটি তার নিজস্ব উপ-ট্যাবে:
 
 | উপ-ট্যাব | ডিফল্ট | মন্তব্য |
 |---|---|---|
 | **1. DX cluster** | on0dxk.dyndns.org : 8000 | আপনার পছন্দের একটি ক্লাস্টার। ON0DXK-এ VHF ব্যান্ড ফিল্টার করা থাকে: `set/filter dxbm/pass 6` (তারপর 4, 2…) দিয়ে সেগুলো চালু করুন। |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (7000 = CW/RTTY, 7001 = FT8)। স্কিমারগুলো কদাচিৎ MS মোড ডিকোড করে। |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | **PSKReporter**-এর স্পট বহনকারী DM4X ক্লাস্টার: WSJT-X ও MSHV-র MSK144 ডিকোড এখানে আসে। |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | **MQTT**-এর মাধ্যমে PSKReporter-এর সরাসরি স্পট (M0LTE-এর পরিষেবা): লগইন লাগে না, প্রতিটি স্পটে আগে থেকেই প্রেরক ও গ্রাহক স্টেশনের লোকেটর থাকে। ডিফল্ট টপিক: 6 m, 4 m, 2 m, 1.25 m, 70 cm-এ MSK144 এবং 2 m-এ FSK441 (`pskr/filter/v2/band/mode/#`); *ডিফল্ট টপিক* সেগুলো ফিরিয়ে আনে। |
 | **সংগৃহীত MS স্পট** | – | গৃহীত স্পটের টেবিল, নতুনগুলো আগে। |
 
-প্রতিটি প্রবাহে আছে হোস্ট, পোর্ট, লগইনের পরে পাঠানো কমান্ড, *পুনঃসংযোগ করুন*, *শুরুতেই সংযোগ*, একটি কনসোল এবং কমান্ড পাঠানোর একটি লাইন। ওপরে আপনার **লগইনের কলসাইন** লিখুন। একটি পট্টি তিনটি সেশনের অবস্থা দেখায় (সবুজ বিন্দু = সংযুক্ত)। ভাষা বা রঙের থিম বদলালেও সেশনগুলো খোলা থাকে।
+প্রতিটি প্রবাহে আছে হোস্ট, পোর্ট, লগইনের পরে পাঠানো কমান্ড, *পুনঃসংযোগ করুন*, *শুরুতেই সংযোগ*, একটি কনসোল এবং কমান্ড পাঠানোর একটি লাইন। ওপরে আপনার **লগইনের কলসাইন** লিখুন। MQTT উৎসে আছে হোস্ট, পোর্ট, টপিক (প্রতি লাইনে একটি অথবা `;` দিয়ে আলাদা), *পুনঃসংযোগ করুন* ও *শুরুতেই সংযোগ* (ডিফল্টে বন্ধ) এবং প্রাপ্ত স্পটসহ একটি কনসোল; এর স্পটগুলোও একই ফিল্টারের মধ্য দিয়ে যায়। একটি পট্টি চারটি উৎসের অবস্থা দেখায় (সবুজ বিন্দু = সংযুক্ত)। ভাষা বা রঙের থিম বদলালেও সেশনগুলো খোলা থাকে।
 
 ## ফিল্টার (উইন্ডোর 40 %)
 

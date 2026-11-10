@@ -1,4 +1,4 @@
-**English** · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+**English** · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # Experimental forecasts
 
@@ -27,17 +27,16 @@ The orange line under the controls shows the rule with the current numbers, e.g.
 
 ## From the radar to the amateur band
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**Source:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, May 2025 – number and intensity of reflections scale with **λ³**, duration with **λ²** (432 MHz is 14–15 dB below 144 MHz and lasts 1/9). **Check:** the λ³ dependence is the same as in McKinley's underdense equation. With k = 3, 1000 meteors/hour at Collm become about **16 reflections/hour at 144 MHz**; RMOB observers of GRAVES on 143.050 MHz usually count **20 to 140 echoes/hour** (RMOB bulletin, June 2018): the order of magnitude is compatible, and the difference is the station factor K. (Manual eq. 44–45.)
+**Source:** SM6FHZ, *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, May 2025 – number and intensity of reflections scale with **λ³**, duration with **λ²** (432 MHz is 14–15 dB below 144 MHz and lasts 1/9). **Check:** in McKinley's equation λ³ is the power of a single underdense trail, not the number of trails; for mass index 2 the number of trails above a fixed threshold scales about as λ^1.5 (IZ5TEK; OH5IY). The program keeps k = 3, SM6FHZ's experimental rule, and says so; the right k for your station comes from the RMOB comparison. In forward scatter the duration also grows with sec²φ (McKinley; OH5IY): Collm measures in backscatter (φ = 0), so the forecast multiplies by sec²φ at the path midpoint (×4 at 60°, ×8.5 at 70°, ×33 at 80°). With k = 3, 1000 meteors/hour at Collm become about **16 reflections/hour at 144 MHz**; RMOB observers of GRAVES on 143.050 MHz usually count **20 to 140 echoes/hour** (RMOB bulletin, June 2018): the order of magnitude is compatible, and the difference is the station factor K. (Manual eq. 44–45.)
 
 ## Next 24 hours
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **Persistence:** the scaled value of the same hour of the day before (or two days before if missing), corrected by the change of the **path shower index** I (Σ ZHR × efficiency, see [Efficiency calculation](Efficiency-Calculation#the-model)). The constant 10 represents the sporadic background and limits the correction when the index is small. *Choice of the program (manual eq. 47).*
@@ -65,8 +64,8 @@ Month and year come from the file name (`…_MMYYYYrmob…`) or from the header;
 
 **Fitting the exponent.** With K = 1, from the median of the RMOB/Collm ratios over the common hours (at least 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *Choice of the program (manual eq. 46).* The dialog shows the common hours, the median ratio and k; **Yes** applies k (and sets K = 1), **No** keeps k = 3 – then adjust K by hand to the value suggested in the same dialog.

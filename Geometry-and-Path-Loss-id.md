@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · **Bahasa Indonesia** · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · **Bahasa Indonesia** · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Geometri dan redaman
 
@@ -39,8 +39,8 @@ Locator (4, 6 atau 8 karakter; pusat kotak, sistem Maidenhead IARU) [14]. Jarak,
 
 **Sumber:** rumus dari artikel Cerrotta–Sartori (Gambar 7), dengan x = d/r, d jarak permukaan ke titik pantul, H ketinggian jejak dan h ketinggian stasiun [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Verifikasi:** cocok dengan geometri bola eksak dalam 0,03°. Program memakai arktangen dua argumen, yang memberikan nilai negatif di luar cakrawala dan menghindari masalah periodisitas yang disebut dalam artikel. Elevasi negatif ke arah titik tengah berarti *lintasan melebihi jangkauan geometris satu lompatan*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Jarak permukaan tempat sinar dengan elevasi e mencapai ketinggian H (invers geometris dari rumus di atas) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Verifikasi:** H = 89,5 km, e = 0° → **1062 km**. Pada contoh dalam artikel (JN44BB–IO53RT) gambar menempatkan perpotongan cakrawala sekitar 870 km dari stasiun, yang sesuai dengan lobus yang dinaikkan sekitar 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Sumber:** artikel menentukan perpotongan kurva tempat cakrawala tiap stasiun bertemu lapisan E: perpotongan dua lingkaran berjari-jari sudut ρ = d_H/r yang berpusat di A dan B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Jika 1 − |p0|² < 0, lintasan lebih panjang dari 2·d_H dan kedua stasiun **tidak melihat zona bersama lapisan E**.
@@ -70,40 +69,42 @@ Jika 1 − |p0|² < 0, lintasan lebih panjang dari 2·d_H dan kedua stasiun **ti
 
 ## Hot A dan Hot B
 
-**Sumber:** pantulan terkonsentrasi di dua zona ("hot spot") sekitar **50–150 km di kedua sisi titik tengah**. Inilah dasar tabel offset antena dalam AMS Bulletin No. 203, yang diambil oleh W8WN (offset 10° untuk lintasan 1500 dan 1800 km); MSHV karya LZ2HV memakai kriteria yang sama.
+**Sumber:** pantulan meteor sporadis terkonsentrasi di dua zona ("hot spot") di kedua sisi titik tengah. J. Richardson (AMS), dalam tabel yang dikutip DJ5HG (*Die Geometrie von Meteorscatterverbindungen*, 2004), memberikan offset antena dari arah langsung: **13° pada 1000 km, 11° pada 1250 km, 10° pada 1500 dan 2000 km**. AMS Bulletin No. 203, yang diambil oleh W8WN, memberikan 10° pada 1500 dan 1800 km.
 
-**Pilihan:** Hot A dan Hot B adalah titik pada jarak s dari titik tengah M, tegak lurus terhadap lintasan (s = 150 km, dapat diatur 30–400 km); A di kiri jika melihat dari stasiun Anda ke DX, B di kanan [21]. Offset yang terlihat dari stasiun kira-kira [22]:
+**Pilihan:** Hot A dan Hot B adalah titik pada jarak s dari titik tengah M, tegak lurus terhadap lintasan. Dengan *auto (AMS)* dicentang (bawaan), s diperoleh dari offset tabel Richardson, diinterpolasi linear (13° di bawah 1000 km, 10° di atas 2000 km): s = (D/2)·tan(offset). Jika tidak dicentang, s dimasukkan secara manual, 30–400 km (MSHV memakai 150 km); A di kiri jika melihat dari stasiun Anda ke DX, B di kanan [21]. Offset yang terlihat dari stasiun kira-kira [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Verifikasi:** JN70CN–IN78UO, D = 1710 km: 6,7° dengan s = 100 km, **10,0° dengan s = 150 km** (sama dengan MSHV dan AMS/W8WN), 13,2° dengan s = 200 km.
+**Verifikasi:** dengan tabel AMS, 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, sama dengan 150 km yang dipakai sebelumnya dan oleh MSHV; pada lintasan pendek, tabel mendekatkan hot spot ke titik tengah.
 
 ## Redaman lintasan underdense
 
-**Sumber:** persamaan McKinley untuk jejak underdense (β = 0, sin α = 1), tanpa penguatan antena; q = kerapatan elektron linear, r_e = jari-jari elektron klasik = 2,818·10⁻¹⁵ m, R1, R2 jarak ke jejak, φ setengah sudut hambur [36]:
+**Sumber:** persamaan McKinley dan Rekomendasi ITU-R P.843 untuk jejak underdense (sin α = 1), tanpa penguatan antena; q = kerapatan elektron linear, r_e = jari-jari elektron klasik = 2,818·10⁻¹⁵ m, R1, R2 jarak ke jejak, φ setengah sudut hambur, β sudut antara jejak dan bidang lintasan, a₁ faktor jari-jari awal dengan r₀ dalam m dan h dalam km (P.843, pers. 4 dan 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Verifikasi:** dengan q = 10¹⁴ elektron/m pada 144 MHz: **181–192 dB** antara 600 dan 2200 km, sejalan dengan referensi artikel pada 144 MHz: **minimum 182 dB** (GM8JBJ, dari Kaiser & Closs 1952) dan **rata-rata 200 dB** (OH5IY).
+**Pilihan:** anggaran link dan tabel redaman memakai β = 90° (jejak memotong bidang lintasan, kasus paling tidak menguntungkan: nilai hati-hati) dan anggaran juga menampilkan kasus terbaik, β = 0. r₀ diambil pada ketinggian gema rata-rata untuk frekuensi tersebut, h = 124 − 17 log f (P.843, pers. 15): 0,76 m pada 95 km untuk 50 MHz, 0,40 m pada 87 km untuk 144 MHz, 0,21 m pada 79 km untuk 432 MHz. Pada 1000 km a₁ adalah 0,2 dB pada 50 MHz, 0,6 dB pada 144 MHz, dan 1,4 dB pada 432 MHz (2,9 dB pada 600 km); pada ketinggian tetap 102 km milik DJ5HG nilainya sekitar 70 dB pada 432 MHz, artinya sama sekali tidak ada gema.
+
+**Verifikasi:** dengan q = 10¹⁴ elektron/m, jejak pada 89,5 km dan β = 0, pada 144 MHz: **182–192 dB** antara 600 dan 2100 km (185 dB pada 1000 km), di dalam rentang **172–190 dB** yang dihitung John Worsnop **G4BAO** dalam disertasi PhD-nya, sebagaimana dilaporkan GM8JBJ. Dengan β = 90° redaman bertambah 10 dB pada 600 km, 13 dB pada 1000 km, dan 16 dB pada 2100 km; **rata-rata 200 dB** dari OH5IY berada di antara kedua kasus. Nilai 182 dB dalam tabel GM8JBJ bukan konfirmasi: tabel tidak menyebut frekuensi, 86,4 dB per ruasnya adalah redaman ruang bebas sejauh 500 km pada 1 MHz (suku 20 log f hilang: 129,6 dB pada 144 MHz), dan pos-posnya berjumlah 163,8 dB, bukan 182; halaman itu tidak menyebut "minimum" maupun "144 MHz".
 
 ## Anggaran link
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Penguatan dimasukkan dalam dBi dan dipakai dalam dBd (dBi − 2,15). Laporan juga memberikan margin dengan **redaman rata-rata OH5IY** (200 dB pada 144 MHz, diskalakan dengan λ³ ke band yang dipilih). Referensi artikel: diperlukan sekitar **70 dBm EIRP** (−130 dBm + 200 dB, mis. sekitar 400 W ke antena 14 dBi).
+[37–38]. Penguatan dimasukkan dan dipakai dalam dBi: redaman McKinley mengacu pada antena isotropik, sehingga koreksi dipol 2,15 dB tidak dikurangkan (EIRP = daya + penguatan). Laporan juga memberikan margin dengan **redaman rata-rata OH5IY** (200 dB pada 144 MHz, diskalakan dengan λ³ ke band yang dipilih). Referensi artikel: diperlukan sekitar **70 dBm EIRP** (−130 dBm + 200 dB, mis. sekitar 400 W ke antena 14 dBi).
 
 ## Penguatan dan lobus antena
 
 **Penguatan – sumber:** kurva Günter Hoch **DL6WU** untuk Yagi panjang sebagai fungsi panjang boom L, dilaporkan oleh W8IO (berlaku mulai sekitar 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Verifikasi terhadap model NEC L.B. Cebik W4RNL pada 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Selisihnya tidak pernah melebihi **0,1 dB**: penguatan lebih bergantung pada pan
 
 **Lobus – sumber:** aturan Kraus, dengan lobus melingkar θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Verifikasi:** model NEC W4RNL untuk Yagi DL6WU memberikan **lobus horizontal 5–10 % lebih sempit** daripada Kraus: 33,8° / 26,4° / 22,6° untuk 12, 19 dan 26 elemen, dibandingkan 37,3° / 28,0° / 23,9°. Rumus sederhana mengabaikan lobus samping depan (W4RNL, *Long-Boom Yagi Rules of Thumb*). Pada boom panjang lobus vertikal sedikit lebih lebar daripada horizontal (14 λ: 18,4° / 18,8°).
 
 **Pilihan** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Contoh: Yagi 14 λ pada 432 MHz → 20,3 dBi, lobus 18,1° horizontal dan 19,5° vertikal; model W4RNL memberikan 20,4 dBi dan 18,4° / 18,8°. Ini adalah aturan perkiraan yang diturunkan dari beberapa antena DL6WU.

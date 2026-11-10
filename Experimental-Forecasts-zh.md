@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · **中文** · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · [עברית](Experimental-Forecasts-he) · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · **中文** · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # 试验性预报
 
@@ -27,17 +27,16 @@
 
 ## 从雷达到业余频段
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**来源：** SM6FHZ，*"432 MHz Meteorscatter, Challenges and Techniques"*，第 45 届 Nordic VUSHF，2025 年 5 月——反射的数量和强度按 **λ³** 缩放，持续时间按 **λ²** 缩放（432 MHz 比 144 MHz 低 14–15 dB，持续时间为其 1/9）。**验证：** λ³ 关系与 McKinley 的欠密余迹方程一致。取 k = 3 时，Collm 的 1000 流星/小时约相当于 **144 MHz 上 16 次反射/小时**；在 143.050 MHz 上收听 GRAVES 的 RMOB 观测者通常统计到 **20 至 140 次回波/小时**（RMOB 公报，2018 年 6 月）：数量级相符，差异即为电台因子 K。（手册公式 44–45。）
+**来源：** SM6FHZ，*"432 MHz Meteorscatter, Challenges and Techniques"*，第 45 届 Nordic VUSHF，2025 年 5 月——反射的数量和强度按 **λ³** 缩放，持续时间按 **λ²** 缩放（432 MHz 比 144 MHz 低 14–15 dB，持续时间为其 1/9）。**验证：** 在 McKinley 方程中，λ³ 是单条欠密余迹的功率，而不是余迹的数量；质量指数为 2 时，高于固定阈值的余迹数量约按 λ^1.5 缩放（IZ5TEK；OH5IY）。程序保留 SM6FHZ 的经验规则 k = 3，并加以说明；适合你电台的 k 来自与 RMOB 的比较。在前向散射中，持续时间还随 sec²φ 增长（McKinley；OH5IY）：Collm 以后向散射（φ = 0）测量，因此预报乘以路径中点处的 sec²φ（60° 时 ×4，70° 时 ×8.5，80° 时 ×33）。取 k = 3 时，Collm 的 1000 流星/小时约相当于 **144 MHz 上 16 次反射/小时**；在 143.050 MHz 上收听 GRAVES 的 RMOB 观测者通常统计到 **20 至 140 次回波/小时**（RMOB 公报，2018 年 6 月）：数量级相符，差异即为电台因子 K。（手册公式 44–45。）
 
 ## 未来 24 小时
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **持续性：** 取前一天同一时刻的换算值（若缺失则取前两天的），并按**路径流星雨指数** I（Σ ZHR × 效率，参见[效率计算](Efficiency-Calculation-zh#模型)）的变化加以修正。常数 10 代表偶发流星背景，在指数很小时限制修正幅度。*程序的选择（手册公式 47）。*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **拟合指数。** 取 K = 1，由共同小时（至少 3 个）上 RMOB/Collm 比值的中位数求得：
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *程序的选择（手册公式 46）。* 对话框显示共同小时、比值中位数和 k；**是** 采用 k（并设 K = 1），**否** 保持 k = 3——之后请将 K 手动调整为同一对话框中建议的值。

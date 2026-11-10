@@ -1,4 +1,4 @@
-[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-br) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · **עברית** · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [ไทย](Data-Collection-th) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-tw)
+[English](Data-Collection) · [Italiano](Data-Collection-it) · [Deutsch](Data-Collection-de) · [Nederlands](Data-Collection-nl) · [Français](Data-Collection-fr) · [Español](Data-Collection-es) · [Português](Data-Collection-pt) · [Português (Brasil)](Data-Collection-pt-BR) · [Dansk](Data-Collection-da) · [Norsk](Data-Collection-nb) · [Svenska](Data-Collection-sv) · [Íslenska](Data-Collection-is) · [Eesti](Data-Collection-et) · [Lietuvių](Data-Collection-lt) · [Latviešu](Data-Collection-lv) · [Polski](Data-Collection-pl) · [Čeština](Data-Collection-cs) · [Magyar](Data-Collection-hu) · [Română](Data-Collection-ro) · [Ελληνικά](Data-Collection-el) · [Русский](Data-Collection-ru) · [Українська](Data-Collection-uk) · [Türkçe](Data-Collection-tr) · [Afrikaans](Data-Collection-af) · [العربية](Data-Collection-ar) · **עברית** · [اردو](Data-Collection-ur) · [हिन्दी](Data-Collection-hi) · [বাংলা](Data-Collection-bn) · [ไทย](Data-Collection-th) · [Bahasa Indonesia](Data-Collection-id) · [Tagalog](Data-Collection-tl) · [日本語](Data-Collection-ja) · [한국어](Data-Collection-ko) · [中文](Data-Collection-zh) · [中文 (繁體)](Data-Collection-zh-TW)
 
 # איסוף נתונים
 
@@ -6,18 +6,19 @@
 
 [![איסוף נתונים](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_4.png)
 
-## שלושה זרמי cluster
+## ארבעה מקורות
 
-הלשונית אוספת **ספוטים של פיזור מטאורי** משלושה זרמי telnet, כל אחד בלשונית משנה משלו:
+הלשונית אוספת **ספוטים של פיזור מטאורי** משלושה זרמי telnet ומזרם ה-MQTT של PSKReporter, כל אחד בלשונית משנה משלו:
 
 | לשונית משנה | ברירת מחדל | הערות |
 |---|---|---|
 | **1. DX cluster** | on0dxk.dyndns.org : 8000 | cluster לבחירתכם. ב-ON0DXK פסי ה-VHF מסוננים: הפעילו אותם עם `set/filter dxbm/pass 6` (ואחר כך 4, 2…). |
 | **2. RBN** | telnet.reversebeacon.net : 7001 | Reverse Beacon Network (‏7000 = CW/RTTY, ‏7001 = FT8). ה-skimmers מפענחים לעיתים רחוקות אופני MS. |
 | **3. DM4X (PSKReporter)** | dm4x.ddns.net : 8500 | ה-cluster של DM4X הנושא את ספוטי **PSKReporter**: פענוחי ה-MSK144 של WSJT-X ו-MSHV מגיעים לכאן. |
+| **4. PSKReporter MQTT** | mqtt.pskreporter.info : 1883 | ספוטים חיים של PSKReporter דרך **MQTT** (שירות של M0LTE): ללא התחברות, כל ספוט כבר נושא את הלוקייטורים של התחנה המשדרת ושל התחנה הקולטת. נושאי ברירת המחדל: MSK144 ב-6 m, ‏4 m, ‏2 m, ‏1.25 m, ‏70 cm ו-FSK441 ב-2 m (`pskr/filter/v2/band/mode/#`); *נושאי ברירת המחדל* משחזר אותם. |
 | **ספוטי MS שנאספו** | – | טבלת הספוטים שהתקבלו, החדשים ראשונים. |
 
-לכל זרם יש מארח, פורט, פקודות הנשלחות אחרי ההתחברות, *התחבר מחדש*, *התחבר בהפעלה*, מסוף ושורה לשליחת פקודות. כתבו את **אות הקריאה להתחברות** למעלה. רצועה מציגה את מצב שלושת החיבורים (נקודה ירוקה = מחובר). החיבורים נשארים פתוחים כשמחליפים שפה או ערכת צבעים.
+לכל זרם יש מארח, פורט, פקודות הנשלחות אחרי ההתחברות, *התחבר מחדש*, *התחבר בהפעלה*, מסוף ושורה לשליחת פקודות. כתבו את **אות הקריאה להתחברות** למעלה. למקור ה-MQTT יש מארח, פורט, נושאים (אחד בכל שורה או מופרדים ב-`;`), *התחבר מחדש* ו-*התחבר בהפעלה* (כבוי כברירת מחדל) ומסוף עם הספוטים שהתקבלו; הספוטים שלו עוברים דרך אותו מסנן. רצועה מציגה את מצב ארבעת המקורות (נקודה ירוקה = מחובר). החיבורים נשארים פתוחים כשמחליפים שפה או ערכת צבעים.
 
 ## המסנן (40 % מהחלון)
 

@@ -1,4 +1,4 @@
-[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-br) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [ไทย](GRAVES-Radar-th) · [日本語](GRAVES-Radar-ja) · **한국어** · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-tw)
+[English](GRAVES-Radar) · [Italiano](GRAVES-Radar-it) · [Deutsch](GRAVES-Radar-de) · [Nederlands](GRAVES-Radar-nl) · [Français](GRAVES-Radar-fr) · [Español](GRAVES-Radar-es) · [Português](GRAVES-Radar-pt) · [Português (Brasil)](GRAVES-Radar-pt-BR) · [Dansk](GRAVES-Radar-da) · [Norsk](GRAVES-Radar-nb) · [Svenska](GRAVES-Radar-sv) · [Íslenska](GRAVES-Radar-is) · [Eesti](GRAVES-Radar-et) · [Lietuvių](GRAVES-Radar-lt) · [Latviešu](GRAVES-Radar-lv) · [Polski](GRAVES-Radar-pl) · [Čeština](GRAVES-Radar-cs) · [Magyar](GRAVES-Radar-hu) · [Română](GRAVES-Radar-ro) · [Ελληνικά](GRAVES-Radar-el) · [Русский](GRAVES-Radar-ru) · [Українська](GRAVES-Radar-uk) · [Türkçe](GRAVES-Radar-tr) · [Afrikaans](GRAVES-Radar-af) · [العربية](GRAVES-Radar-ar) · [עברית](GRAVES-Radar-he) · [اردو](GRAVES-Radar-ur) · [हिन्दी](GRAVES-Radar-hi) · [বাংলা](GRAVES-Radar-bn) · [ไทย](GRAVES-Radar-th) · [Bahasa Indonesia](GRAVES-Radar-id) · [Tagalog](GRAVES-Radar-tl) · [日本語](GRAVES-Radar-ja) · **한국어** · [中文](GRAVES-Radar-zh) · [中文 (繁體)](GRAVES-Radar-zh-TW)
 
 # GRAVES 레이더
 
@@ -16,7 +16,7 @@
 
 | 조작 항목 | 기능 |
 |---|---|
-| **지금** | 천구 시각을 실시간으로 되돌립니다(이 탭은 *천구 시각* 슬라이더를 따릅니다). |
+| **지금** | 계산을 실시간으로 되돌립니다. 날짜는 오늘, 시간 슬라이더는 0이 됩니다(이 탭은 *계산 날짜*와 *시간*을 따릅니다). |
 | **GRAVES를 DX로 설정** | 상대국이 GRAVES(JN27SI, 고도 200 m)가 되고 주 경로를 다시 계산합니다: 이후 다른 모든 탭이 GRAVES 경로를 표시합니다. |
 | **빔 시퀀스** | *스텝당 0.8 s · 주기 4.8 s (PE1ITR 2021)*(기본값) 또는 *스텝당 3.2 s · 주기 19.2 s (PE1ITR 2007)*. |
 
@@ -56,18 +56,16 @@ PE1ITR와 Bolidozor wiki에 따르면 **네 개의 위상 배열 안테나**가 
 
 흔적은 지속되는 동안 빔이 비출 때만 들립니다:
 
-```
-probability ≈ min(1, (step + trail) / cycle)
-2021 sequence:  (0.8 + 0.3) / 4.8  ≈ 23 %
-2007 sequence:  (3.2 + 0.3) / 19.2 ≈ 18 %
+```math
+p \approx \min\left(1,\ \frac{t_{step} + \tau}{T_{cycle}}\right):\qquad 2021:\ \frac{0{.}8+0{.}3}{4{.}8} \approx 23\ \%,\qquad 2007:\ \frac{3{.}2+0{.}3}{19{.}2} \approx 18\ \%
 ```
 
 0.3 s는 143 MHz에서 전형적인 저밀도 흔적의 지속 시간으로, *프로그램의 선택*인 고정값입니다(SM6FHZ의 λ² 규칙은 밴드 사이의 지속 시간을 환산하지만 출발값은 주지 않습니다).
 
 ### 예상 에코 (실험적)
 
-```
-echoes/hour ≈ forecast(main path, f_fc) · (f_fc / 143.05)^k · (I_GRAVES + 10) / (I_main + 10) · probability
+```math
+N_{GRAVES} \approx N_{prev}(f_{fc})\left(\frac{f_{fc}}{143{.}05}\right)^{k}\frac{I_{GRAVES}+10}{I_{DX}+10}\; p
 ```
 
 [예보 실험 적용](Experimental-Forecasts-ko)의 예보(국 계수 K가 이미 포함됨)를 그 주파수 f_fc에서 143.050 MHz로 SM6FHZ 규칙(같은 지수 k)으로 환산하고, 두 경로의 유성우 지수 비로 보정한 뒤(상수 10은 예보에서와 마찬가지로 산발 배경을 나타냄) 검출 계수를 곱합니다. 참고용일 뿐이므로 RMOB 관측자와 비교하세요.

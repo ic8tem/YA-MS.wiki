@@ -1,4 +1,4 @@
-[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-br) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [Bahasa Indonesia](Getting-Started-id) · **Tagalog** · [ไทย](Getting-Started-th) · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-tw)
+[English](Getting-Started) · [Italiano](Getting-Started-it) · [Deutsch](Getting-Started-de) · [Nederlands](Getting-Started-nl) · [Français](Getting-Started-fr) · [Español](Getting-Started-es) · [Português](Getting-Started-pt) · [Português (Brasil)](Getting-Started-pt-BR) · [Dansk](Getting-Started-da) · [Norsk](Getting-Started-nb) · [Svenska](Getting-Started-sv) · [Íslenska](Getting-Started-is) · [Eesti](Getting-Started-et) · [Lietuvių](Getting-Started-lt) · [Latviešu](Getting-Started-lv) · [Polski](Getting-Started-pl) · [Čeština](Getting-Started-cs) · [Magyar](Getting-Started-hu) · [Română](Getting-Started-ro) · [Ελληνικά](Getting-Started-el) · [Русский](Getting-Started-ru) · [Українська](Getting-Started-uk) · [Türkçe](Getting-Started-tr) · [Afrikaans](Getting-Started-af) · [العربية](Getting-Started-ar) · [עברית](Getting-Started-he) · [اردو](Getting-Started-ur) · [हिन्दी](Getting-Started-hi) · [বাংলা](Getting-Started-bn) · [ไทย](Getting-Started-th) · [Bahasa Indonesia](Getting-Started-id) · **Tagalog** · [日本語](Getting-Started-ja) · [한국어](Getting-Started-ko) · [中文](Getting-Started-zh) · [中文 (繁體)](Getting-Started-zh-TW)
 
 # Pagsisimula
 
@@ -26,14 +26,15 @@ Sa itaas ng mga tab ay may tatlong hanay ng mga kontrol, balido para sa lahat ng
 | **Taas ng bakas km** + **mula sa radar** | Taas ng mga bakas ng meteor (default 90 km). Kapag may tsek ang *mula sa radar*, ginagamit ang pinakamadalas na taas (moda) na sinukat ng radar ng Collm; tingnan ang [Flux ng radar](Radar-Flux-tl). |
 | **Elebasyon ng lobe °** | Pinakamababang elebasyon ng lobe ng iyong antenna (0° = horizon). Ginagamit lamang ang mga punto ng E layer na nakikita ng dalawang istasyon sa itaas ng elebasyong ito. |
 | **Yagi antenna: boom m** | Haba ng boom ng iyong Yagi. Ipinapakita ng programa ang haba sa λ, ang gain (kurba ng DL6WU) at ang −3 dB na lobe, pahalang at patayo; tingnan ang [Heometriya at path loss](Geometry-and-Path-Loss-tl#gain-at-lobe-ng-antenna). Sa ilalim ng 2 λ, magaspang ang tantiya. |
-| **Hot spot mula sa gitnang punto km** | Distansiya ng Hot A at Hot B mula sa gitnang punto, 30–400 km (default 150 km, gaya ng AMS Bulletin 203 / W8WN / MSHV). |
+| **Hot spot mula sa gitnang punto km** + **auto (AMS)** | Distansiya ng Hot A at Hot B mula sa gitnang punto. Kapag may tsek ang *auto (AMS)* (default), sinusunod nito ang talahanayan ng offset ng antenna ni J. Richardson (AMS) na sinipi ni DJ5HG: 13° sa 1000 km, 11° sa 1250 km, 10° sa 1500 at 2000 km (mga 115, 121, 132 at 176 km mula sa gitnang punto). Alisin ang tsek para mano-manong ilagay ang 30–400 km (150 km ang ginagamit ng MSHV). |
 
 **Hanay 3 – oras**
 
 | Kontrol | Ano ang ginagawa |
 |---|---|
 | **Oras** | Orasang UTC. |
-| **Oras ng kalangitan (±36 h)** | Inililipat ang [Kalangitan](Sky-View-tl) at ang tab na [Radar GRAVES](GRAVES-Radar-tl) hanggang 36 na oras pabalik o pasulong, sa mga hakbang na 15 minuto. |
+| **Petsa ng kalkulasyon (UTC)** | Ang araw ng kalkulasyon para sa [Kalkulasyon ng pagtataya](Sky-View-tl) at [Radar GRAVES](GRAVES-Radar-tl) (ngayong araw bilang default), sa kasalukuyang oras ng araw. |
+| **Mga oras (mula −12 hanggang +36 h)** | Inililipat ang sandali ng kalkulasyon mula 12 oras bago hanggang 36 na oras pagkatapos ng oras na iyon, sa mga hakbang na 15 minuto. Sa tabi nito: *Kalkulasyon para sa: ngayon* o *Kalkulasyon para sa: dd/mm hh:mm UTC*. |
 | **Real time** | Bumalik sa ngayon. |
 | **Araw para sa 24 h na talahanayan (UTC)** | Ang araw na ipinapakita sa [Kalkulasyon ng episyensya](Efficiency-Calculation-tl) at sa timeline ng GRAVES. |
 

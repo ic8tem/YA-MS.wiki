@@ -1,4 +1,4 @@
-[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · **Español** · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-br) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [ไทย](Sources-th) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-tw)
+[English](Sources) · [Italiano](Sources-it) · [Deutsch](Sources-de) · [Nederlands](Sources-nl) · [Français](Sources-fr) · **Español** · [Português](Sources-pt) · [Português (Brasil)](Sources-pt-BR) · [Dansk](Sources-da) · [Norsk](Sources-nb) · [Svenska](Sources-sv) · [Íslenska](Sources-is) · [Eesti](Sources-et) · [Lietuvių](Sources-lt) · [Latviešu](Sources-lv) · [Polski](Sources-pl) · [Čeština](Sources-cs) · [Magyar](Sources-hu) · [Română](Sources-ro) · [Ελληνικά](Sources-el) · [Русский](Sources-ru) · [Українська](Sources-uk) · [Türkçe](Sources-tr) · [Afrikaans](Sources-af) · [العربية](Sources-ar) · [עברית](Sources-he) · [اردو](Sources-ur) · [हिन्दी](Sources-hi) · [বাংলা](Sources-bn) · [ไทย](Sources-th) · [Bahasa Indonesia](Sources-id) · [Tagalog](Sources-tl) · [日本語](Sources-ja) · [한국어](Sources-ko) · [中文](Sources-zh) · [中文 (繁體)](Sources-zh-TW)
 
 # Fuentes
 
@@ -12,7 +12,7 @@ La pestaña **Fuentes** enumera todas las obras en las que se basa YA-MS, agrupa
 
 | Fuente | Usada para |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artículo en italiano, versión 7) | Estelas en la capa E a unos 90 km (radar SKiYMET), radio terrestre 6372,7955 km, fórmula de la elevación, Hot A / Hot B, side-scatter 10–30°, atenuación del trayecto 182–200 dB, señal mínima −130 dBm, duración de los pings IARU, máximo de esporádicos a las 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artículo en italiano, versión 7) | Estelas en la capa E a unos 90 km (radar SKiYMET), radio terrestre 6372,7955 km, fórmula de la elevación, Hot A / Hot B, side-scatter 10–30°, atenuación del trayecto, señal mínima −130 dBm, duración de los pings IARU, máximo de esporádicos a las 06 UTC |
 
 ## CÁLCULO Y TEORÍA DE LA EFICIENCIA
 
@@ -22,7 +22,7 @@ La pestaña **Fuentes** enumera todas las obras en las que se basa YA-MS, agrupa
 | Wilhelm Rauh **DL5MCG** – MCG_MS, MS Efficiency Calculator v1.61, qsl.net/dl5mcg | Eficiencia en cuatro direcciones fijas (comparación) |
 | Ingolf **SM6FHZ** – *"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, mayo de 2025 | Reglas λ³ y λ², punto medio, mejor dirección (az del radiante ±90°) |
 | D.W.R. **McKinley** – *Meteor Science and Engineering*, McGraw-Hill, 1961 | Reflexión especular, ecuación de la estela subdensa |
-| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (de Kaiser & Closs 1952) | Atenuación mínima del trayecto de 182 dB |
+| John **GM8JBJ** – Meteor scatter path loss, hamradio.engineering (de Kaiser & Closs 1952) | Atenuación del trayecto de 172–190 dB calculada por John Worsnop **G4BAO** (tesis doctoral), unos 6 dB menos para estelas alineadas con el trayecto; no se usa la tabla de 182 dB de la propia página (ver [Geometría y atenuación](Geometry-and-Path-Loss-es)) |
 | Shelby **W8WN** – qsl.net/w8wn/hscw (tabla de desplazamientos del AMS Bulletin 203) | Elevación y desplazamiento óptimos, hot spots a 50–150 km |
 | **LZ2HV** – MSHV | Hot A / Hot B (comparación; en el manual) |
 | Klaus von der Heide **DJ5HG** – QTFGUI y el manual "QTFGUI Help" (2007) | Ley del cone scattering; caso de prueba Hamburgo – Barcelona con las Cuadrántidas usado para verificar el modelo |
@@ -38,7 +38,6 @@ La pestaña **Fuentes** enumera todas las obras en las que se basa YA-MS, agrupa
 | Fuente | Usada para |
 |---|---|
 | International Meteor Organization – Meteor Shower Calendar 2026 (y 2027), www.imo.net, tablas 5, 6 y 7 | Radiantes, λ máx, v, r, ZHR, Fuente Antihelio, fechas y horas de los máximos |
-| Philip **G0ISW** – www.qsl.net/g0isw/g0iswms.htm | Tasas horarias radio máximas |
 | Rossano **IZ5TEK** – www.aripisa.it/images/pdf/scattertek.pdf | Datos de las lluvias |
 
 ## DATOS DE RADAR EN DIRECTO

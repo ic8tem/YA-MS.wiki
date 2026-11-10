@@ -1,4 +1,4 @@
-[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-br) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · [ไทย](Sky-View-th) · **日本語** · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-tw)
+[English](Sky-View) · [Italiano](Sky-View-it) · [Deutsch](Sky-View-de) · [Nederlands](Sky-View-nl) · [Français](Sky-View-fr) · [Español](Sky-View-es) · [Português](Sky-View-pt) · [Português (Brasil)](Sky-View-pt-BR) · [Dansk](Sky-View-da) · [Norsk](Sky-View-nb) · [Svenska](Sky-View-sv) · [Íslenska](Sky-View-is) · [Eesti](Sky-View-et) · [Lietuvių](Sky-View-lt) · [Latviešu](Sky-View-lv) · [Polski](Sky-View-pl) · [Čeština](Sky-View-cs) · [Magyar](Sky-View-hu) · [Română](Sky-View-ro) · [Ελληνικά](Sky-View-el) · [Русский](Sky-View-ru) · [Українська](Sky-View-uk) · [Türkçe](Sky-View-tr) · [Afrikaans](Sky-View-af) · [العربية](Sky-View-ar) · [עברית](Sky-View-he) · [اردو](Sky-View-ur) · [हिन्दी](Sky-View-hi) · [বাংলা](Sky-View-bn) · [ไทย](Sky-View-th) · [Bahasa Indonesia](Sky-View-id) · [Tagalog](Sky-View-tl) · **日本語** · [한국어](Sky-View-ko) · [中文](Sky-View-zh) · [中文 (繁體)](Sky-View-zh-TW)
 
 # 天球図
 
@@ -6,7 +6,9 @@
 
 [![天球図](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png)
 
-このサブタブ (以前のバージョンの天球図) は、有効な流星痕が今**どこに**あり、**どこへ**アンテナを向けるべきかを 1 画面にまとめます。左はパスの**平面図**、右は流星群リスト、放射点を示す小さな天球図、計算結果のテキスト、そして自局アンテナから見た**断面**です。すべて *天球図の時刻* スライダーの時刻 (既定はリアルタイム。15 分刻みで ±36 h) に基づきます。
+このサブタブ (以前のバージョンの天球図) は、有効な流星痕が今**どこに**あり、**どこへ**アンテナを向けるべきかを 1 画面にまとめます。左はパスの**平面図**、右は流星群リスト、放射点を示す小さな天球図、計算結果のテキスト、そして自局アンテナから見た**断面**です。すべて *計算日 (UTC)* と *時間 (−12〜+36 h)* スライダーで選んだ時刻 (既定はリアルタイム。15 分刻み) に基づきます。
+
+**平面図の上の帯**に、その時刻の計算結果がまとめて表示されます: 日付と時刻 (*現在* または現在から何時間後か)、**パス指数 Σ ZHR×η**、ZHR と効率 (DJ5HG 基準に対する dB 値も。[効率の計算](Efficiency-Calculation-ja) を参照) を添えた**最も有効な流星群**、地平線上の流星群の数、方位を添えた**推奨 Hot**。
 
 小さな天球図では、天頂を通る**橙の線**が常に**正しいアンテナ方向**を示します。これは選択した (または最も有利な) 流星群の移動方向に直交する方向、つまり放射点方位 ±90° で、線の両端に *アンテナ NNN°* と表示され、±45° の許容範囲は細い線で示されます。縁にある短い橙の目盛は、ほかの有効な流星群の直交方向を示します。
 
@@ -17,7 +19,7 @@
 | 要素 | 描画 |
 |---|---|
 | パス / DX | 自局から相手局への緑の線 (常にロケーター間の実際の大圏パス) |
-| **Hot A / Hot B** | 中間点の両側 150 km (調整可)、パスに垂直な点。**赤 = 推奨**、**ピンク = アンテナビーム外**、**灰 = ビーム内** (注意表示あり) |
+| **Hot A / Hot B** | 中間点の両側、パスに垂直で、AMS の偏差表から得た距離 (または手入力の距離) にある点。**赤 = 推奨**、**ピンク = アンテナビーム外**、**灰 = ビーム内** (注意表示あり) |
 | アンテナビーム | アンテナ方位を中心とする −3 dB の水平ビーム (アンテナは常に相手局に向いている)。*ビーム …°* と表示 |
 | 共通領域の限界 | 淡い *限界 A* / *限界 B* の点と、各局の地平線が E 層と交わる 2 つの円 ([幾何](Geometry-and-Path-Loss-ja#共通領域の限界) を参照) |
 | 流星群の移動 | **黄線**: 選択した (または最も有利な) 流星群が空を掃く方向、つまり放射点の方位 |
@@ -34,8 +36,8 @@
 
 表示中の時刻について、地平線上にあるすべての流星群の重み ZHR × 効率を合計し、A 側 (割合 f_A) と B 側に分けます。重みの大きい側が推奨 Hot となり、赤で描かれます:
 
-```
-W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        recommended = side with larger W
+```math
+W_A = \sum \frac{ZHR\,\eta}{100}\,f_A,\qquad W_B = \sum \frac{ZHR\,\eta}{100}\,(1-f_A),\qquad \mathrm{Hot} = \arg\max(W_A,\ W_B)
 ```
 
 *プログラム独自の選択 (マニュアル式 23)。* 考え方の出典: DJ5HG、DF5HC による紹介 (DARC 講演 2018) – 放射点の位置に応じて HOT-A と HOT-B の 2 点のどちらかが有利になる。その側へ 10–30° 振る (サイドスキャッター) のは Cerrotta–Sartori の記事によります。
@@ -44,8 +46,8 @@ W_A = Σ (ZHR·η/100)·f_A        W_B = Σ (ZHR·η/100)·(1 − f_A)        re
 
 E 層の各点 P について、活動中の全流星群の効率への寄与 ([効率](Efficiency-Calculation-ja#モデル) と同じ鏡面条件) を ZHR で重み付けして合計します。最大値の 3 % 以上の点が PREV 領域となり、それぞれ中心 = 点の重み付き平均、軸 = ばらつきの 2 倍の楕円で描かれます。
 
-```
-W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F      PREV: W_P ≥ 0.03 · max W
+```math
+W_P = \sum ZHR\; c_P(\hat{s}),\qquad c_P = 100\,\frac{w_P S_P \max(0,\ \hat{s}\cdot\hat{u}_P)}{\max F},\qquad PREV:\ W_P \ge 0{.}03\,\max W
 ```
 
 *プログラム独自の選択 (マニュアル式 34)。* 実用上のルールそのものです: 流星群が北から南へ掃くなら、有効な流星痕は東と西に落ちます。
@@ -81,8 +83,8 @@ W_P = Σ ZHR · c_P(ŝ)      c_P = 100 · w_P·S_P·max(0, ŝ·û_P) / max F    
 
 *断面 - 相手局方向 (方位 …°) のアンテナから見た最も可能性の高い流星痕。* 横軸は **相手局方向に対する方位** (← A (左)、(右) B →)、縦軸は**仰角**です。各流星群について最も強い 14 個の反射点を取り、それぞれの流星痕を、流星痕高度の 10 km 上から 10 km 下まで (片側最大 60 km) 放射点の方向を向いた線分として描きます。可能性が高いほど太くなります。アンテナビーム (ビーム仰角を中心とする −3 dB の円)、相手局、Hot A / Hot B も描かれます。
 
-```
-Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
+```math
+Q = P \pm t_{1/2}\,\hat{s},\qquad t_{1/2} = \min\left(60\ \mathrm{km},\ \frac{10\ \mathrm{km}}{\max(0{.}17,\ |\hat{s}\cdot\hat{u}_P|)}\right)
 ```
 
 *プログラム独自の選択 (マニュアル式 35)。*
@@ -93,6 +95,8 @@ Q = P ± t½·ŝ        t½ = min(60 km, 10 km / max(0.17, |ŝ·û_P|))
 |---|---|
 | **注意: Hot A (および/または Hot B) はアンテナのビーム内 …** | ホットスポットがアンテナ方位の ±θ/2 以内にある (θ = 水平 −3 dB ビーム幅): この方向で既にカバーされています。地図上に灰色で表示。推奨 Hot は赤のままです。 |
 | **放射点が高すぎ (70° 超)** | 有効な放射点が自局から見て 70° より高い: 流星痕がほぼ垂直に落ち、パス方向への反射が少なくなります (DF5HC, DH9GCD)。同じ時間帯は [時間別の表](Efficiency-Calculation-ja#時間別の表) で ↑ が付きます。 |
+| **放射点が低くパスに沿っている** | 活動中の放射点が 20° 未満で、パス方向から 30° 以内にあります。計算上の効率は低いまま (控えめ) ですが、DJ5HG はパスに沿ってかすめる流星痕からまれに強い反射があると見ています (ハンブルク–ナルビク、しぶんぎ座流星群、19 UTC 頃): 聞いてみる価値があります。 |
+| **パスが流星痕の地平線を越えている** | 流星痕の高度では、パスの中間点が両局の地平線より下にあります (流星痕高度 90 km で約 2120 km)。警告には必要な最低流星痕高度が表示されます (2200 km で約 96 km、2300 km で 105 km): 交信は最も高い流星痕でしか成り立たず、効率と損失はモデルの限界にあります。 |
 | *E 層の共通領域なし* | パスが流星痕高度での到達距離の 2 倍より長い: 両局は E 層の共通部分を見られません (1 ホップは不可能)。 |
 | *推奨 Hot なし* | この時刻に活動中の流星群がほとんどありません。 |
 

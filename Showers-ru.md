@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · **Русский** · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · **Русский** · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Потоки
 
@@ -22,7 +22,8 @@
 | v km/s, r | Геоцентрическая скорость и популяционный индекс |
 | ZHR | ZHR в максимуме (*перем.* = переменный) |
 | Тип | *визуальный* или *радио, дневной* |
-| Активен сегодня | *да*, если поток сейчас активен |
+
+Потоки, **активные сегодня (UTC)**, выделены полупрозрачной жёлтой подсветкой и полужирным шрифтом.
 
 ## Следующий максимум
 
@@ -38,9 +39,8 @@
 
 ## Профиль активности и смещение радианта
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 ZHR_max, α0, δ0 и λ_max – из календаря IMO; крутизна B (разная до и после максимума) и суточные смещения dα/dλ, dδ/dλ – это **рабочие значения**, записанные в `data/sciami.csv` (таблица смещений IMO ещё не внесена). *Руководство, ур. 9 и 13.* Положение Антигелийного источника линейно интерполируется между датами таблицы 6 IMO (`data/ant_radiante.csv`; активен с 10 декабря по 20 сентября, ZHR около 4).
@@ -49,4 +49,4 @@ ZHR_max, α0, δ0 и λ_max – из календаря IMO; крутизна B 
 
 `data/sciami.csv` – обычный текстовый файл (разделитель `;`), который можно редактировать: код, название, начало и конец (MM-DD), λ max, П.в., Скл., смещения, v, r, ZHR, B до/после, тип (V визуальный, R дневной радиопоток). Если строка содержит ошибку, программа выводит сообщение при запуске и пропускает её.
 
-Источники: International Meteor Organization – Meteor Shower Calendar 2026 и 2027, [www.imo.net](https://www.imo.net) (таблицы 5, 6 и 7); Philip G0ISW (максимальные часовые радиочисла); Rossano IZ5TEK (scattertek).
+Источники: International Meteor Organization – Meteor Shower Calendar 2026 и 2027, [www.imo.net](https://www.imo.net) (таблицы 5, 6 и 7); Rossano IZ5TEK (scattertek).

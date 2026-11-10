@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · **Norsk** · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · **Norsk** · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Geometri og demping
 
@@ -39,8 +39,8 @@ Lokator (4, 6 eller 8 tegn; midten av ruten, IARUs Maidenhead-system) [14]. Avst
 
 **Kilde:** formelen i artikkelen av Cerrotta–Sartori (figur 7), med x = d/r, d avstanden langs bakken til refleksjonspunktet, H sporhøyden og h stasjonens høyde [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Kontroll:** den stemmer med eksakt sfærisk geometri innenfor 0,03°. Programmet bruker arcustangens med to argumenter, som gir negative verdier bak horisonten og unngår periodisitetsproblemet som nevnes i artikkelen. En negativ elevasjon mot midtpunktet betyr *strekningen er lenger enn den geometriske rekkevidden for ett hopp*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Avstand langs bakken der en stråle med elevasjon e når høyden H (geometrisk invers av formelen ovenfor) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Kontroll:** H = 89,5 km, e = 0° → **1062 km**. I artikkelens eksempel (JN44BB–IO53RT) plasserer tegningen horisontkryssingene ca. 870 km fra stasjonene, noe som svarer til en lobe hevet ca. 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Kilde:** artikkelen bestemmer kryssingspunktene mellom kurvene der hver stasjons horisont møter E-laget: skjæringspunktene mellom to sirkler med vinkelradius ρ = d_H/r sentrert i A og B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Hvis 1 − |p0|² < 0, er strekningen lengre enn 2·d_H, og stasjonene ser **ingen felles sone i E-laget**.
@@ -70,40 +69,42 @@ Hvis 1 − |p0|² < 0, er strekningen lengre enn 2·d_H, og stasjonene ser **ing
 
 ## Hot A og Hot B
 
-**Kilde:** refleksjonene samles i to soner («hot spots») ca. **50–150 km på hver side av midtpunktet**. Dette er grunnlaget for tabellen over antenneforskyvning i AMS Bulletin nr. 203, som W8WN har tatt opp (forskyvning på 10° for strekninger på 1500 og 1800 km); MSHV av LZ2HV bruker samme kriterium.
+**Kilde:** refleksjonene fra sporadiske meteorer samles i to soner («hot spots») på hver side av midtpunktet. J. Richardson (AMS) oppgir i tabellen som DJ5HG siterer (*Die Geometrie von Meteorscatterverbindungen*, 2004), antenneforskyvningen fra den direkte retningen: **13° ved 1000 km, 11° ved 1250 km, 10° ved 1500 og 2000 km**. AMS Bulletin nr. 203, som W8WN har tatt opp, oppgir 10° ved 1500 og 1800 km.
 
-**Valg:** Hot A og Hot B er punktene i avstand s fra midtpunktet M, vinkelrett på strekningen (s = 150 km, justerbart 30–400 km); A til venstre sett fra stasjonen din mot DX, B til høyre [21]. Forskyvningen sett fra stasjonen er omtrent [22]:
+**Valg:** Hot A og Hot B er punktene i avstand s fra midtpunktet M, vinkelrett på strekningen. Med *auto (AMS)* avkrysset (standard) kommer s fra forskyvningen i Richardsons tabell, lineært interpolert (13° under 1000 km, 10° over 2000 km): s = (D/2)·tan(forskyvning). Uten avkrysning legges s inn for hånd, 30–400 km (MSHV bruker 150 km); A til venstre sett fra stasjonen din mot DX, B til høyre [21]. Forskyvningen sett fra stasjonen er omtrent [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Kontroll:** JN70CN–IN78UO, D = 1710 km: 6,7° med s = 100 km, **10,0° med s = 150 km** (samme som MSHV og AMS/W8WN), 13,2° med s = 200 km.
+**Kontroll:** med AMS-tabellen 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, det samme som de 150 km som ble brukt før og brukes av MSHV; på korte strekninger flytter tabellen hot spots nærmere midtpunktet.
 
 ## Demping for underdense spor
 
-**Kilde:** McKinleys likning for underdense spor (β = 0, sin α = 1), antenneforsterkning ikke medregnet; q = lineær elektrontetthet, r_e = klassisk elektronradius = 2,818·10⁻¹⁵ m, R1, R2 avstander fra sporet, φ halve spredningsvinkelen [36]:
+**Kilde:** McKinleys likning og ITU-R-anbefaling P.843 for underdense spor (sin α = 1), antenneforsterkning ikke medregnet; q = lineær elektrontetthet, r_e = klassisk elektronradius = 2,818·10⁻¹⁵ m, R1, R2 avstander fra sporet, φ halve spredningsvinkelen, β vinkelen mellom sporet og strekningens plan, a₁ faktor for startradius med r₀ i m og h i km (P.843, likn. 4 og 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Kontroll:** med q = 10¹⁴ elektroner/m på 144 MHz: **181–192 dB** mellom 600 og 2200 km, i tråd med artikkelens referanser på 144 MHz: **182 dB minimum** (GM8JBJ, etter Kaiser & Closs 1952) og **200 dB gjennomsnitt** (OH5IY).
+**Valg:** linkbudsjettet og dempingstabellen bruker β = 90° (spor som krysser strekningens plan, det minst gunstige tilfellet: forsiktig verdi), og linkbudsjettet viser også det beste tilfellet, β = 0. r₀ tas ved midlere ekkohøyde for frekvensen, h = 124 − 17 log f (P.843, likn. 15): 0,76 m ved 95 km for 50 MHz, 0,40 m ved 87 km for 144 MHz, 0,21 m ved 79 km for 432 MHz. Over 1000 km er a₁ 0,2 dB på 50 MHz, 0,6 dB på 144 MHz og 1,4 dB på 432 MHz (2,9 dB ved 600 km); med DJ5HGs faste 102 km ville den vært omkring 70 dB på 432 MHz, altså ikke noe ekko i det hele tatt.
+
+**Kontroll:** med q = 10¹⁴ elektroner/m, spor i 89,5 km og β = 0, på 144 MHz: **182–192 dB** mellom 600 og 2100 km (185 dB ved 1000 km), innenfor området **172–190 dB** som John Worsnop **G4BAO** beregnet i doktoravhandlingen sin, slik GM8JBJ gjengir det. Med β = 90° øker dempingen med 10 dB ved 600 km, 13 dB ved 1000 km og 16 dB ved 2100 km; OH5IYs **gjennomsnitt på 200 dB** ligger mellom de to tilfellene. De 182 dB i GM8JBJs tabell er ingen bekreftelse: tabellen oppgir ingen frekvens, dens 86,4 dB per delstrekning er fritt-rom-dempingen over 500 km på 1 MHz (leddet 20 log f mangler: 129,6 dB på 144 MHz), og postene summerer seg til 163,8 dB, ikke 182; siden sier verken «minimum» eller «144 MHz».
 
 ## Linkbudsjett
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Forsterkning skrives inn i dBi og brukes i dBd (dBi − 2,15). Rapporten oppgir også marginen med **OH5IYs gjennomsnittlige strekningsdemping** (200 dB på 144 MHz, skalert med λ³ til valgt bånd). Artikkelens referanse: det trengs ca. **70 dBm EIRP** (−130 dBm + 200 dB, f.eks. ca. 400 W inn i 14 dBi).
+[37–38]. Forsterkning skrives inn og brukes i dBi: McKinleys demping gjelder for isotrope antenner, så ingen dipolkorreksjon på 2,15 dB trekkes fra (EIRP = effekt + forsterkning). Rapporten oppgir også marginen med **OH5IYs gjennomsnittlige strekningsdemping** (200 dB på 144 MHz, skalert med λ³ til valgt bånd). Artikkelens referanse: det trengs ca. **70 dBm EIRP** (−130 dBm + 200 dB, f.eks. ca. 400 W inn i 14 dBi).
 
 ## Antenneforsterkning og lobe
 
 **Forsterkning – kilde:** kurve av Günter Hoch **DL6WU** for lange Yagier som funksjon av bomlengden L, gjengitt av W8IO (gyldig fra ca. 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Kontroll mot NEC-modellene til L.B. Cebik W4RNL på 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ Forskjellen overstiger aldri **0,1 dB**: forsterkningen avhenger mer av bomlengd
 
 **Lobe – kilde:** Kraus' regel, med sirkulær lobe θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Kontroll:** NEC-modellene til W4RNL av DL6WU-Yagier gir en **horisontal lobe som er 5–10 % smalere** enn Kraus: 33,8° / 26,4° / 22,6° for 12, 19 og 26 elementer, mot 37,3° / 28,0° / 23,9°. Enkle formler ser bort fra sidelobene framover (W4RNL, *Long-Boom Yagi Rules of Thumb*). På lange bommer er den vertikale loben litt bredere enn den horisontale (14 λ: 18,4° / 18,8°).
 
 **Valg** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Eksempel: Yagi på 14 λ på 432 MHz → 20,3 dBi, lobe 18,1° horisontalt og 19,5° vertikalt; modellene til W4RNL gir 20,4 dBi og 18,4° / 18,8°. Dette er tilnærmede regler utledet fra noen få DL6WU-antenner.

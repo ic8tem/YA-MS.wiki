@@ -1,4 +1,4 @@
-[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-br) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · **العربية** · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · [বাংলা](Radar-Flux-bn) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [ไทย](Radar-Flux-th) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-tw)
+[English](Radar-Flux) · [Italiano](Radar-Flux-it) · [Deutsch](Radar-Flux-de) · [Nederlands](Radar-Flux-nl) · [Français](Radar-Flux-fr) · [Español](Radar-Flux-es) · [Português](Radar-Flux-pt) · [Português (Brasil)](Radar-Flux-pt-BR) · [Dansk](Radar-Flux-da) · [Norsk](Radar-Flux-nb) · [Svenska](Radar-Flux-sv) · [Íslenska](Radar-Flux-is) · [Eesti](Radar-Flux-et) · [Lietuvių](Radar-Flux-lt) · [Latviešu](Radar-Flux-lv) · [Polski](Radar-Flux-pl) · [Čeština](Radar-Flux-cs) · [Magyar](Radar-Flux-hu) · [Română](Radar-Flux-ro) · [Ελληνικά](Radar-Flux-el) · [Русский](Radar-Flux-ru) · [Українська](Radar-Flux-uk) · [Türkçe](Radar-Flux-tr) · [Afrikaans](Radar-Flux-af) · **العربية** · [עברית](Radar-Flux-he) · [اردو](Radar-Flux-ur) · [हिन्दी](Radar-Flux-hi) · [বাংলা](Radar-Flux-bn) · [ไทย](Radar-Flux-th) · [Bahasa Indonesia](Radar-Flux-id) · [Tagalog](Radar-Flux-tl) · [日本語](Radar-Flux-ja) · [한국어](Radar-Flux-ko) · [中文](Radar-Flux-zh) · [中文 (繁體)](Radar-Flux-zh-TW)
 
 # تدفق الرادار
 
@@ -35,8 +35,8 @@
 2. **يقرأ تسميات** أعلى علامة تدريج وتسمية الصفر بمقارنة كل حرف مع خط المصفوفة النقطية المستخدم في المخطط؛
 3. لكل ساعة i (0–47، أمس واليوم) يأخذ العمود المركزي وأول بكسل سماوي من الأعلى، y:
 
-```
-x_i = 101 + (i + 0.5)·(676 − 101)/48        N = (y0 − y)·N_top / (y0 − y_top)   meteors/hour
+```math
+x_i = 101 + (i+0{.}5)\,\frac{676-101}{48},\qquad N = (y_0-y)\,\frac{N_{top}}{y_0-y_{top}}
 ```
 
 y_top وy0 هما صفّا أعلى علامة تدريج والصفر، وN_top القيمة المقروءة على أعلى تسمية (×1000). الدقة: نحو 7–8 شهب/ساعة لكل بكسل. *اختيار خاص بالبرنامج (المعادلة 42 في الدليل).*
@@ -47,8 +47,8 @@ y_top وy0 هما صفّا أعلى علامة تدريج والصفر، وN_top
 
 من المدرج التكراري للارتفاعات (n_k شهاباً في الكيلومتر k، متوسط الارتفاع h_k):
 
-```
-h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sqrt( Σ n_k·(h_k − mean)² / Σ n_k )
+```math
+\hat{h} = h_{k^*},\ k^* = \arg\max_k n_k,\qquad \bar{h} = \frac{\sum_k n_k h_k}{\sum_k n_k},\qquad s = \sqrt{\frac{\sum_k n_k (h_k-\bar{h})^2}{\sum_k n_k}}
 ```
 
 *المعادلة 43 في الدليل.* عند تحديد **من الرادار** (الصف 2 من عناصر التحكم) يصبح **المنوال** ارتفاع الآثار في جميع الحسابات. تحقق: مخطط 5/11/2026 – المنوال 89.5 km، المتوسط 88.6 km، الانحراف المعياري 6.8 km، ما يؤكد قيمة ~90 km في مقال Cerrotta–Sartori (متوسط SKiYMET).
@@ -57,11 +57,11 @@ h_mode = h_k*  with k* = argmax n_k      mean = Σ n_k·h_k / Σ n_k      s = sq
 
 ## التقدير عند نطاقك
 
-```
-meteors/hour at f = Collm(36.2 MHz) · (36.2 / f)^k          ping duration · (36.2 / f)²          k = 3
+```math
+N(f) = N_{Collm}(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k},\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}
 ```
 
-قواعد تجريبية لـ **SM6FHZ** (VUSHF 2025): يتناسب عدد الانعكاسات وشدتها مع λ³، ومدتها مع λ²؛ والاعتماد على λ³ هو نفسه الوارد في معادلة McKinley للآثار منخفضة الكثافة. تُعرض أيضاً أقصى مدة للنبضة وفق IARU Region 1 (1000 ms عند 50 MHz، و500 ms عند 70 MHz، و100 ms عند 144 MHz، و13 ms عند 432 MHz). القيم استرشادية، تُقارَن بالخبرة على الهواء. معامل المحطة K والمقارنة مع RMOB موجودان في [التنبؤات التجريبية](Experimental-Forecasts-ar).
+قواعد تجريبية لـ **SM6FHZ** (VUSHF 2025): يتناسب عدد الانعكاسات وشدتها مع λ³، ومدتها مع λ² (في McKinley تمثّل λ³ قدرة أثر واحد؛ ويتناسب عدد الآثار تقريباً مع λ^1.5، وفي التشتت الأمامي تزداد المدد أيضاً مع sec²φ: انظر [التنبؤات التجريبية](Experimental-Forecasts-ar)). تُعرض أيضاً أقصى مدة للنبضة وفق IARU Region 1 (1000 ms عند 50 MHz، و500 ms عند 70 MHz، و100 ms عند 144 MHz، و13 ms عند 432 MHz). القيم استرشادية، تُقارَن بالخبرة على الهواء. معامل المحطة K والمقارنة مع RMOB موجودان في [التنبؤات التجريبية](Experimental-Forecasts-ar).
 
 ## دون اتصال
 

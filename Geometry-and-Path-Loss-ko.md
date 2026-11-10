@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · **한국어** · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · [Українська](Geometry-and-Path-Loss-uk) · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · **한국어** · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # 기하와 경로 손실
 
@@ -39,8 +39,8 @@
 
 **출처:** Cerrotta–Sartori 논문의 공식(그림 7). x = d/r, d는 반사점까지의 지상 거리, H는 흔적 고도, h는 국의 고도 [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **검증:** 정확한 구면 기하와 0.03° 이내로 일치합니다. 프로그램은 2인수 아크탄젠트를 사용하여 수평선 너머에서는 음수 값을 주고, 논문에서 언급한 주기성 문제를 피합니다. 중간점 방향의 앙각이 음수이면 *단일 홉의 기하학적 도달 거리를 넘는 경로*라는 뜻입니다.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 앙각 e의 전파가 고도 H에 닿는 지상 거리(위 공식의 기하학적 역) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **검증:** H = 89.5 km, e = 0° → **1062 km**. 논문의 예(JN44BB–IO53RT)에서는 그림상 수평선 교차점이 국에서 약 870 km에 있으며, 이는 로브를 약 2° 올린 경우(865 km)에 해당합니다.
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **출처:** 논문은 각 국의 수평선이 E층과 만나는 곡선들의 교점을 구합니다. 즉 A와 B를 중심으로 각반경 ρ = d_H/r인 두 원의 교점입니다 [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 1 − |p0|² < 0이면 경로가 2·d_H보다 길어 두 국이 **E층 공통 영역을 볼 수 없습니다**.
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A와 Hot B
 
-**출처:** 반사는 **중간점 양쪽 약 50–150 km**의 두 영역("핫스폿")에 집중됩니다. 이는 AMS Bulletin No. 203의 안테나 오프셋 표의 바탕이며, W8WN이 이를 이어받았습니다(1500 km와 1800 km 경로에 10° 오프셋). LZ2HV의 MSHV도 같은 기준을 사용합니다.
+**출처:** 산발 유성의 반사는 중간점 양쪽의 두 영역("핫스폿")에 집중됩니다. J. Richardson(AMS)은 DJ5HG가 인용한 표(*Die Geometrie von Meteorscatterverbindungen*, 2004)에서 직접 방향에 대한 안테나 오프셋을 제시합니다: **1000 km에서 13°, 1250 km에서 11°, 1500 km와 2000 km에서 10°**. W8WN이 이어받은 AMS Bulletin No. 203은 1500 km와 1800 km에서 10°를 제시합니다.
 
-**선택:** Hot A와 Hot B는 중간점 M에서 경로에 수직으로 거리 s만큼 떨어진 점입니다(s = 150 km, 30–400 km 조정 가능). 내 국에서 DX를 바라볼 때 A는 왼쪽, B는 오른쪽입니다 [21]. 국에서 본 오프셋은 대략 다음과 같습니다 [22]:
+**선택:** Hot A와 Hot B는 중간점 M에서 경로에 수직으로 거리 s만큼 떨어진 점입니다. *auto (AMS)*를 선택하면(기본값) s는 Richardson 표의 오프셋을 선형 보간하여 구합니다(1000 km 미만은 13°, 2000 km 초과는 10°): s = (D/2)·tan(오프셋). 선택을 해제하면 s를 30–400 km 범위에서 직접 입력합니다(MSHV는 150 km 사용). 내 국에서 DX를 바라볼 때 A는 왼쪽, B는 오른쪽입니다 [21]. 국에서 본 오프셋은 대략 다음과 같습니다 [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**검증:** JN70CN–IN78UO, D = 1710 km: s = 100 km이면 6.7°, **s = 150 km이면 10.0°**(MSHV 및 AMS/W8WN과 같음), s = 200 km이면 13.2°.
+**검증:** AMS 표로 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO(1710 km) → 10°, s ≈ 151 km로, 이전에 쓰던 값 및 MSHV의 150 km와 같습니다. 짧은 경로에서는 표에 따라 핫스폿이 중간점에 더 가까워집니다.
 
 ## 저밀도 흔적 경로 손실
 
-**출처:** 저밀도 흔적에 대한 McKinley의 식(β = 0, sin α = 1), 안테나 이득 제외. q = 전자 선밀도, r_e = 고전 전자 반경 = 2.818·10⁻¹⁵ m, R1, R2는 흔적까지의 거리, φ는 산란각의 절반 [36]:
+**출처:** 저밀도 흔적에 대한 McKinley의 식과 ITU-R 권고 P.843(sin α = 1), 안테나 이득 제외. q = 전자 선밀도, r_e = 고전 전자 반경 = 2.818·10⁻¹⁵ m, R1, R2는 흔적까지의 거리, φ는 산란각의 절반, β는 흔적과 경로면 사이의 각, a₁은 초기 반경 계수(r₀는 m, h는 km; P.843, 식 4와 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**검증:** 144 MHz에서 q = 10¹⁴ 전자/m이면 600–2200 km 사이에서 **181–192 dB**로, 논문이 인용한 144 MHz 기준값 **최소 182 dB**(GM8JBJ, Kaiser & Closs 1952 기반)와 **평균 200 dB**(OH5IY)에 부합합니다.
+**선택:** 링크 버짓과 손실 표는 β = 90°(흔적이 경로면을 가로지르는, 가장 불리한 경우: 신중한 값)를 사용하고, 링크 버짓은 최선의 경우인 β = 0도 표시합니다. r₀는 주파수별 평균 에코 고도 h = 124 − 17 log f(P.843, 식 15)에서 취합니다: 50 MHz는 95 km에서 0.76 m, 144 MHz는 87 km에서 0.40 m, 432 MHz는 79 km에서 0.21 m. 1000 km에서 a₁은 50 MHz에서 0.2 dB, 144 MHz에서 0.6 dB, 432 MHz에서 1.4 dB입니다(600 km에서는 2.9 dB). DJ5HG의 고정 고도 102 km에서는 432 MHz에서 약 70 dB가 되어 에코가 전혀 없습니다.
+
+**검증:** q = 10¹⁴ 전자/m, 흔적 고도 89.5 km, β = 0일 때 144 MHz에서 600–2100 km 사이 **182–192 dB**(1000 km에서 185 dB)로, GM8JBJ가 소개한 John Worsnop **G4BAO**의 박사 논문 계산값 **172–190 dB** 범위 안에 있습니다. β = 90°에서는 손실이 600 km에서 10 dB, 1000 km에서 13 dB, 2100 km에서 16 dB 늘어납니다. OH5IY의 **평균 200 dB**는 두 경우 사이에 있습니다. GM8JBJ 표의 182 dB는 확인 근거가 아닙니다: 표에는 주파수가 없고, 구간당 86.4 dB는 1 MHz에서 500 km의 자유 공간 손실이며(20 log f 항이 빠져 있음: 144 MHz에서 129.6 dB), 항목의 합은 182가 아니라 163.8 dB입니다. 그 페이지에는 "최소"도 "144 MHz"도 적혀 있지 않습니다.
 
 ## 링크 버짓
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. 이득은 dBi로 입력하고 dBd(dBi − 2.15)로 사용합니다. 보고서는 **OH5IY의 평균 경로 손실**(144 MHz에서 200 dB, 선택한 밴드로 λ³ 환산)을 쓴 마진도 제시합니다. 논문의 기준: 약 **70 dBm EIRP**가 필요합니다(−130 dBm + 200 dB, 예: 14 dBi 안테나에 약 400 W).
+[37–38]. 이득은 dBi로 입력하고 dBi로 사용합니다. McKinley의 손실은 등방성 안테나를 기준으로 하므로 2.15 dB의 다이폴 보정을 빼지 않습니다(EIRP = 전력 + 이득). 보고서는 **OH5IY의 평균 경로 손실**(144 MHz에서 200 dB, 선택한 밴드로 λ³ 환산)을 쓴 마진도 제시합니다. 논문의 기준: 약 **70 dBm EIRP**가 필요합니다(−130 dBm + 200 dB, 예: 14 dBi 안테나에 약 400 W).
 
 ## 안테나 이득과 로브
 
 **이득 – 출처:** 붐 길이 L의 함수로 나타낸 긴 야기 안테나에 대한 Günter Hoch **DL6WU**의 곡선, W8IO 소개(약 2 λ부터 유효) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **432 MHz에서 L.B. Cebik W4RNL의 NEC 모델과 비교한 검증**(*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **로브 – 출처:** Kraus 규칙, 원형 로브 θE = θH = θK로 가정 [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **검증:** W4RNL의 DL6WU 야기 NEC 모델은 Kraus보다 **수평 로브가 5–10 % 좁습니다**: 12, 19, 26소자에서 33.8° / 26.4° / 22.6°, Kraus는 37.3° / 28.0° / 23.9°. 단순 공식은 전방 사이드로브를 무시합니다(W4RNL, *Long-Boom Yagi Rules of Thumb*). 긴 붐에서는 수직 로브가 수평보다 약간 넓습니다(14 λ: 18.4° / 18.8°).
 
 **선택** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 예: 432 MHz의 14 λ 야기 → 20.3 dBi, 로브 수평 18.1°, 수직 19.5°. W4RNL 모델은 20.4 dBi, 18.4° / 18.8°입니다. 이는 몇몇 DL6WU 안테나에서 얻은 근사 규칙입니다.

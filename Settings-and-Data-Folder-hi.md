@@ -1,4 +1,4 @@
-[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-br) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · **हिन्दी** · [বাংলা](Settings-and-Data-Folder-bn) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [ไทย](Settings-and-Data-Folder-th) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-tw)
+[English](Settings-and-Data-Folder) · [Italiano](Settings-and-Data-Folder-it) · [Deutsch](Settings-and-Data-Folder-de) · [Nederlands](Settings-and-Data-Folder-nl) · [Français](Settings-and-Data-Folder-fr) · [Español](Settings-and-Data-Folder-es) · [Português](Settings-and-Data-Folder-pt) · [Português (Brasil)](Settings-and-Data-Folder-pt-BR) · [Dansk](Settings-and-Data-Folder-da) · [Norsk](Settings-and-Data-Folder-nb) · [Svenska](Settings-and-Data-Folder-sv) · [Íslenska](Settings-and-Data-Folder-is) · [Eesti](Settings-and-Data-Folder-et) · [Lietuvių](Settings-and-Data-Folder-lt) · [Latviešu](Settings-and-Data-Folder-lv) · [Polski](Settings-and-Data-Folder-pl) · [Čeština](Settings-and-Data-Folder-cs) · [Magyar](Settings-and-Data-Folder-hu) · [Română](Settings-and-Data-Folder-ro) · [Ελληνικά](Settings-and-Data-Folder-el) · [Русский](Settings-and-Data-Folder-ru) · [Українська](Settings-and-Data-Folder-uk) · [Türkçe](Settings-and-Data-Folder-tr) · [Afrikaans](Settings-and-Data-Folder-af) · [العربية](Settings-and-Data-Folder-ar) · [עברית](Settings-and-Data-Folder-he) · [اردو](Settings-and-Data-Folder-ur) · **हिन्दी** · [বাংলা](Settings-and-Data-Folder-bn) · [ไทย](Settings-and-Data-Folder-th) · [Bahasa Indonesia](Settings-and-Data-Folder-id) · [Tagalog](Settings-and-Data-Folder-tl) · [日本語](Settings-and-Data-Folder-ja) · [한국어](Settings-and-Data-Folder-ko) · [中文](Settings-and-Data-Folder-zh) · [中文 (繁體)](Settings-and-Data-Folder-zh-TW)
 
 # सेटिंग्स और डेटा फ़ोल्डर
 
@@ -16,7 +16,7 @@
 
 ## भाषा
 
-36 इंटरफ़ेस भाषाएँ:
+36 इंटरफ़ेस भाषाएँ, वही जो YAEC और E-LAYER ANALYZER में हैं (YAEC के साथ साझा शब्दों का अनुवाद एक जैसा है):
 
 | भाषा | कोड | फ़ाइल |
 |---|---|---|
@@ -25,8 +25,8 @@
 | Deutsch | `de` | `data/lingue/de.txt` |
 | Français | `fr` | `data/lingue/fr.txt` |
 | Español | `es` | `data/lingue/es.txt` |
-| Português | `pt` | `data/lingue/pt.txt` |
-| Português (Brasil) | `pt-br` | `data/lingue/pt-br.txt` |
+| Português (Portugal) | `pt` | `data/lingue/pt.txt` |
+| Português (Brasil) | `pt-BR` | `data/lingue/pt-BR.txt` |
 | Nederlands | `nl` | `data/lingue/nl.txt` |
 | Svenska | `sv` | `data/lingue/sv.txt` |
 | Norsk (bokmål) | `nb` | `data/lingue/nb.txt` |
@@ -49,17 +49,17 @@
 | اردو | `ur` | `data/lingue/ur.txt` |
 | हिन्दी | `hi` | `data/lingue/hi.txt` |
 | বাংলা | `bn` | `data/lingue/bn.txt` |
+| ไทย | `th` | `data/lingue/th.txt` |
 | Bahasa Indonesia | `id` | `data/lingue/id.txt` |
 | Tagalog | `tl` | `data/lingue/tl.txt` |
 | 中文 (简体) | `zh` | `data/lingue/zh.txt` |
-| 中文 (繁體) | `zh-tw` | `data/lingue/zh-tw.txt` |
-| ไทย | `th` | `data/lingue/th.txt` |
+| 中文 (繁體) | `zh-TW` | `data/lingue/zh-TW.txt` |
 | 日本語 | `ja` | `data/lingue/ja.txt` |
 | 한국어 | `ko` | `data/lingue/ko.txt` |
 
-पहली बार शुरू होने पर YA-MS **सिस्टम भाषा** उपयोग करता है यदि वह इनमें से एक हो, अन्यथा इतालवी। संख्याएँ और तिथियाँ चुनी गई भाषा का अनुसरण करती हैं (उदा. अंग्रेज़ी में दशमलव बिंदु, इतालवी और जर्मन में अल्पविराम)। अनुवाद फ़ाइल में अनुपस्थित कोई भी पाठ इतालवी में दिखाया जाता है। Linux पर जापानी के लिए उपयुक्त फ़ॉन्ट चाहिए: देखें [समस्या निवारण](Troubleshooting-FAQ-hi#linux-जापानी-पाठ-बक्सों-के-रूप-में-दिखता-है)।
+पहली बार शुरू होने पर YA-MS **सिस्टम भाषा** उपयोग करता है यदि वह इनमें से एक हो, अन्यथा इतालवी। संख्याएँ और तिथियाँ चुनी गई भाषा का अनुसरण करती हैं (उदा. अंग्रेज़ी में दशमलव बिंदु, इतालवी और जर्मन में अल्पविराम)। अनुवाद फ़ाइल में अनुपस्थित कोई भी पाठ इतालवी में दिखाया जाता है। Linux पर चीनी, जापानी, कोरियाई, अरबी, हिब्रू, उर्दू, हिन्दी और बांग्ला के लिए उपयुक्त फ़ॉन्ट चाहिए (उदा. Noto परिवार): देखें [समस्या निवारण](Troubleshooting-FAQ-hi#linux-जापानी-पाठ-बक्सों-के-रूप-में-दिखता-है)।
 
-[दक्षता - व्याख्या](Efficiency-Explanation-hi) दस्तावेज़ और गणना पुस्तिका इतालवी में हैं।
+[दक्षता - व्याख्या](Efficiency-Explanation-hi) दस्तावेज़ इंटरफ़ेस की भाषा में दिखता है; गणना पुस्तिका `doc/` (इतालवी) और `doc/manuali/` (बाकी 35 भाषाएँ) में है।
 
 ## रंग योजनाएँ
 
@@ -130,7 +130,7 @@
 | `elevazione_lobo_gradi` | 0 | लोब उन्नयन (°) |
 | `boom_m` | 4.6 | यागी बूम की लंबाई (m) |
 | `hot_spot_km` | 150 | मध्य बिंदु से Hot A / Hot B की दूरी (30–400 km) |
-| `lingua` | सिस्टम / `it` | भाषा कोड (`it`, `en`, `de`, `hi`, … – 36 कोड, देखें [भाषा](#भाषा)) |
+| `lingua` | सिस्टम / `it` | भाषा कोड (ऊपर के 36 कोड में से एक, उदा. `it`, `en`, `de`) |
 | `tema` | `chiaro` | रंग योजना: `chiaro` (हल्का), `scuro` (रात), `nero` (काला), `pastello-azzurro`, `pastello-arancione`, `pastello-acquamarina`, `pastello-verde`, `pastello-rosa`, `pastello-lilla`, `pastello-indaco`, `pastello-marrone`, `scia` (उल्का ट्रेल) |
 | `carattere_pct` | 100 | फ़ॉन्ट आकार (100–300 %) |
 | `comandi_visibili` | 1 | 1 = नियंत्रणों की पंक्तियाँ दिखती हैं, 0 = समेटी हुई |

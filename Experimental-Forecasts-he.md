@@ -1,4 +1,4 @@
-[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-br) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · **עברית** · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [ไทย](Experimental-Forecasts-th) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-tw)
+[English](Experimental-Forecasts) · [Italiano](Experimental-Forecasts-it) · [Deutsch](Experimental-Forecasts-de) · [Nederlands](Experimental-Forecasts-nl) · [Français](Experimental-Forecasts-fr) · [Español](Experimental-Forecasts-es) · [Português](Experimental-Forecasts-pt) · [Português (Brasil)](Experimental-Forecasts-pt-BR) · [Dansk](Experimental-Forecasts-da) · [Norsk](Experimental-Forecasts-nb) · [Svenska](Experimental-Forecasts-sv) · [Íslenska](Experimental-Forecasts-is) · [Eesti](Experimental-Forecasts-et) · [Lietuvių](Experimental-Forecasts-lt) · [Latviešu](Experimental-Forecasts-lv) · [Polski](Experimental-Forecasts-pl) · [Čeština](Experimental-Forecasts-cs) · [Magyar](Experimental-Forecasts-hu) · [Română](Experimental-Forecasts-ro) · [Ελληνικά](Experimental-Forecasts-el) · [Русский](Experimental-Forecasts-ru) · [Українська](Experimental-Forecasts-uk) · [Türkçe](Experimental-Forecasts-tr) · [Afrikaans](Experimental-Forecasts-af) · [العربية](Experimental-Forecasts-ar) · **עברית** · [اردو](Experimental-Forecasts-ur) · [हिन्दी](Experimental-Forecasts-hi) · [বাংলা](Experimental-Forecasts-bn) · [ไทย](Experimental-Forecasts-th) · [Bahasa Indonesia](Experimental-Forecasts-id) · [Tagalog](Experimental-Forecasts-tl) · [日本語](Experimental-Forecasts-ja) · [한국어](Experimental-Forecasts-ko) · [中文](Experimental-Forecasts-zh) · [中文 (繁體)](Experimental-Forecasts-zh-TW)
 
 # תחזיות ניסיוניות
 
@@ -27,17 +27,16 @@
 
 ## מהמכ״ם לפס החובבים
 
-```
-N(f) = N(36.2 MHz) · (36.2 / f)^k · K        k = 3
-τ(f) = τ(36.2 MHz) · (36.2 / f)²
+```math
+N(f) = N(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k} K,\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}\sec^2\varphi
 ```
 
-**מקור:** SM6FHZ, ‏*"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, מאי 2025 – מספר ההחזרות ועוצמתן משתנים לפי **λ³**, ומשכן לפי **λ²** (‏432 MHz נמוך ב-14–15 dB מ-144 MHz ונמשך 1/9). **בדיקה:** התלות ב-λ³ זהה לזו שבמשוואת השובל התת-צפוף של McKinley. עם k = 3, ‏1000 מטאורים/שעה ב-Collm הופכים לכ-**16 החזרות/שעה ב-144 MHz**; צופי RMOB של GRAVES ב-143.050 MHz סופרים בדרך כלל **20 עד 140 הדים/שעה** (עלון RMOB, יוני 2018): סדר הגודל תואם, וההפרש הוא מקדם התחנה K. (משוואות 44–45 במדריך.)
+**מקור:** SM6FHZ, ‏*"432 MHz Meteorscatter, Challenges and Techniques"*, 45th Nordic VUSHF, מאי 2025 – מספר ההחזרות ועוצמתן משתנים לפי **λ³**, ומשכן לפי **λ²** (‏432 MHz נמוך ב-14–15 dB מ-144 MHz ונמשך 1/9). **בדיקה:** במשוואה של McKinley ‏λ³ הוא ההספק של שובל תת-צפוף יחיד, לא מספר השובלים; עם אינדקס מסה 2, מספר השובלים מעל סף קבוע משתנה בקירוב לפי λ^1.5 ‏(IZ5TEK; OH5IY). התוכנה שומרת על k = 3, הכלל הניסויי של SM6FHZ, ואומרת זאת; ה-k הנכון לתחנה שלך נובע מההשוואה ל-RMOB. בפיזור קדמי המשך גדל גם לפי sec²φ ‏(McKinley; OH5IY): ‏Collm מודד בפיזור לאחור (φ = 0), ולכן התחזית מוכפלת ב-sec²φ בנקודת האמצע של הנתיב (×4 ב-60°, ×8.5 ב-70°, ×33 ב-80°). עם k = 3, ‏1000 מטאורים/שעה ב-Collm הופכים לכ-**16 החזרות/שעה ב-144 MHz**; צופי RMOB של GRAVES ב-143.050 MHz סופרים בדרך כלל **20 עד 140 הדים/שעה** (עלון RMOB, יוני 2018): סדר הגודל תואם, וההפרש הוא מקדם התחנה K. (משוואות 44–45 במדריך.)
 
 ## 24 השעות הבאות
 
-```
-N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
+```math
+N_{prev}(t) = N(f,\ t-24\,\mathrm{h})\,\frac{I(t)+10}{I(t-24\,\mathrm{h})+10}
 ```
 
 **התמדה:** הערך המותאם של אותה שעה ביום הקודם (או יומיים קודם אם חסר), מתוקן לפי השינוי ב**מדד המטרים לנתיב** I ‏(Σ ZHR × יעילות, ראו [חישוב היעילות](Efficiency-Calculation-he#המודל)). הקבוע 10 מייצג את רקע הספורדיים ומגביל את התיקון כשהמדד קטן. *בחירה של התוכנה (משוואה 47 במדריך).*
@@ -65,8 +64,8 @@ N_forecast(t) = N(f, t − 24 h) · (I(t) + 10) / (I(t − 24 h) + 10)
 
 **התאמת המעריך.** עם K = 1, מהחציון של היחסים RMOB/Collm על פני השעות המשותפות (לפחות 3):
 
-```
-k_emp = − ln( median(N_RMOB / N_Collm) ) / ln( f / 36.2 )
+```math
+k_{emp} = -\frac{\ln\left(\mathrm{median}\,(N_{RMOB}/N_{Collm})\right)}{\ln(f/36{.}2)}
 ```
 
 *בחירה של התוכנה (משוואה 46 במדריך).* תיבת הדו-שיח מציגה את השעות המשותפות, את היחס החציוני ואת k; **כן** מחיל את k (וקובע K = 1), **לא** משאיר k = 3 – ואז כווננו את K ידנית לערך המוצע באותה תיבת דו-שיח.

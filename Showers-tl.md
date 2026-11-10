@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-br) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · **Tagalog** · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · [Português (Brasil)](Showers-pt-BR) · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · **Tagalog** · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-TW)
 
 # Mga shower
 
@@ -22,7 +22,8 @@ Ang katalogo ng mga shower na ginagamit ng lahat ng kalkulasyon: **45 na shower*
 | v km/s, r | Geocentric na bilis at population index |
 | ZHR | Peak ZHR (*var.* = pabago-bago) |
 | Uri | *biswal* o *radyo, sa araw* |
-| Aktibo ngayong araw | *oo* kapag aktibo ngayon ang shower |
+
+Naka-highlight na may dilaw na lambong at makapal na teksto ang mga shower na **aktibo ngayong araw (UTC)**.
 
 ## Susunod na peak
 
@@ -38,9 +39,8 @@ Kasama sa katalogo ang **maliliit na shower** ng listahan ng IMO – halimbawa a
 
 ## Profile ng aktibidad at pag-usad ng radiant
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
 Ang ZHR_max, α0, δ0 at λ_max ay mula sa kalendaryo ng IMO; ang mga slope na B (magkaiba bago at pagkatapos ng peak) at ang araw-araw na pag-usad na dα/dλ, dδ/dλ ay **mga working value** na nakasulat sa `data/sciami.csv` (hindi pa naipapasok ang talahanayan ng pag-usad ng IMO). *Manwal eq. 9 at 13.* Ini-interpolate nang linear ang posisyon ng Antihelion Source sa pagitan ng mga petsa ng talahanayan 6 ng IMO (`data/ant_radiante.csv`; aktibo 10 Disyembre – 20 Setyembre, ZHR mga 4).
@@ -49,4 +49,4 @@ Ang ZHR_max, α0, δ0 at λ_max ay mula sa kalendaryo ng IMO; ang mga slope na B
 
 Ang `data/sciami.csv` ay isang simpleng text file (separator na `;`) na maaari mong i-edit: kodigo, pangalan, simula at katapusan (MM-DD), λ max, R.A., Dec., pag-usad, v, r, ZHR, B bago/pagkatapos, uri (V biswal, R radyo sa araw). Kung mali ang isang linya, nagpapakita ang programa ng mensahe sa pagsisimula at hindi ito pinapansin.
 
-Mga sanggunian: International Meteor Organization – Meteor Shower Calendar 2026 at 2027, [www.imo.net](https://www.imo.net) (mga talahanayan 5, 6 at 7); Philip G0ISW (pinakamataas na radio hourly rate); Rossano IZ5TEK (scattertek).
+Mga sanggunian: International Meteor Organization – Meteor Shower Calendar 2026 at 2027, [www.imo.net](https://www.imo.net) (mga talahanayan 5, 6 at 7); Rossano IZ5TEK (scattertek).

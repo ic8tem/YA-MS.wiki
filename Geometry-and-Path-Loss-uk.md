@@ -1,4 +1,4 @@
-[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-br) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · **Українська** · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [ไทย](Geometry-and-Path-Loss-th) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-tw)
+[English](Geometry-and-Path-Loss) · [Italiano](Geometry-and-Path-Loss-it) · [Deutsch](Geometry-and-Path-Loss-de) · [Nederlands](Geometry-and-Path-Loss-nl) · [Français](Geometry-and-Path-Loss-fr) · [Español](Geometry-and-Path-Loss-es) · [Português](Geometry-and-Path-Loss-pt) · [Português (Brasil)](Geometry-and-Path-Loss-pt-BR) · [Dansk](Geometry-and-Path-Loss-da) · [Norsk](Geometry-and-Path-Loss-nb) · [Svenska](Geometry-and-Path-Loss-sv) · [Íslenska](Geometry-and-Path-Loss-is) · [Eesti](Geometry-and-Path-Loss-et) · [Lietuvių](Geometry-and-Path-Loss-lt) · [Latviešu](Geometry-and-Path-Loss-lv) · [Polski](Geometry-and-Path-Loss-pl) · [Čeština](Geometry-and-Path-Loss-cs) · [Magyar](Geometry-and-Path-Loss-hu) · [Română](Geometry-and-Path-Loss-ro) · [Ελληνικά](Geometry-and-Path-Loss-el) · [Русский](Geometry-and-Path-Loss-ru) · **Українська** · [Türkçe](Geometry-and-Path-Loss-tr) · [Afrikaans](Geometry-and-Path-Loss-af) · [العربية](Geometry-and-Path-Loss-ar) · [עברית](Geometry-and-Path-Loss-he) · [اردو](Geometry-and-Path-Loss-ur) · [हिन्दी](Geometry-and-Path-Loss-hi) · [বাংলা](Geometry-and-Path-Loss-bn) · [ไทย](Geometry-and-Path-Loss-th) · [Bahasa Indonesia](Geometry-and-Path-Loss-id) · [Tagalog](Geometry-and-Path-Loss-tl) · [日本語](Geometry-and-Path-Loss-ja) · [한국어](Geometry-and-Path-Loss-ko) · [中文](Geometry-and-Path-Loss-zh) · [中文 (繁體)](Geometry-and-Path-Loss-zh-TW)
 
 # Геометрія і загасання
 
@@ -39,8 +39,8 @@
 
 **Джерело:** формула зі статті Cerrotta–Sartori (рисунок 7), де x = d/r, d — відстань по поверхні до точки відбиття, H — висота слідів, h — висота станції [17]:
 
-```
-e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) / ( H − r(1 − cos x)/cos x − h·sin x ) ]
+```math
+e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
 ```
 
 **Перевірка:** збігається з точною сферичною геометрією в межах 0,03°. Програма використовує арктангенс двох аргументів, який дає від'ємні значення за горизонтом і усуває проблему періодичності, згадану в статті. Від'ємний кут місця на середню точку означає *траса за межами геометричної дальності одного стрибка*.
@@ -49,8 +49,8 @@ e = 90° − 57.3 · arctan[ ( r·tan x + (H − r(1 − cos x)/cos x)·sin x ) 
 
 Відстань по поверхні, на якій промінь із кутом місця e досягає висоти H (геометрична інверсія формули вище) [18]:
 
-```
-d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
+```math
+d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
 ```
 
 **Перевірка:** H = 89,5 km, e = 0° → **1062 km**. У прикладі статті (JN44BB–IO53RT) на рисунку перетини горизонту розташовано приблизно за 870 km від станцій, що відповідає пелюстці, піднятій приблизно на 2° (865 km).
@@ -59,9 +59,8 @@ d_H = r · [ π/2 − e − arcsin( (r + h)·cos e / (r + H) ) ]
 
 **Джерело:** стаття визначає точки перетину кривих, де горизонт кожної станції перетинає шар E: перетини двох кіл кутового радіуса ρ = d_H/r з центрами в A і B [19–20]:
 
-```
-p0 = cos ρ / (1 + û_A·û_B) · (û_A + û_B)
-p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
+```math
+p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
 ```
 
 Якщо 1 − |p0|² < 0, траса довша за 2·d_H, і станції **не бачать спільної зони шару E**.
@@ -70,40 +69,42 @@ p_A,B = p0 ± sqrt( (1 − |p0|²) / |û_A × û_B|² ) · (û_A × û_B)
 
 ## Hot A і Hot B
 
-**Джерело:** відбиття зосереджуються у двох зонах («hot spot») приблизно за **50–150 km по обидва боки від середньої точки**. На цьому ґрунтується таблиця зміщень антени з AMS Bulletin No. 203, яку використав W8WN (зміщення 10° для трас 1500 і 1800 km); MSHV від LZ2HV використовує той самий критерій.
+**Джерело:** відбиття від спорадичних метеорів зосереджуються у двох зонах («hot spot») по обидва боки від середньої точки. J. Richardson (AMS) у таблиці, яку цитує DJ5HG (*Die Geometrie von Meteorscatterverbindungen*, 2004), дає зміщення антени від прямого напрямку: **13° при 1000 km, 11° при 1250 km, 10° при 1500 і 2000 km**. AMS Bulletin No. 203, який використав W8WN, дає 10° при 1500 і 1800 km.
 
-**Рішення:** Hot A і Hot B — точки на відстані s від середньої точки M, перпендикулярно до траси (s = 150 km, налаштовується 30–400 km); A ліворуч, якщо дивитися від вашої станції на DX, B — праворуч [21]. Зміщення, як його бачить станція, становить приблизно [22]:
+**Рішення:** Hot A і Hot B — точки на відстані s від середньої точки M, перпендикулярно до траси. Якщо позначено *auto (AMS)* (типово), s визначається зі зміщення за таблицею Richardson з лінійною інтерполяцією (13° нижче 1000 km, 10° вище 2000 km): s = (D/2)·tan(зміщення). Без позначки s вводиться вручну, 30–400 km (MSHV використовує 150 km); A ліворуч, якщо дивитися від вашої станції на DX, B — праворуч [21]. Зміщення, як його бачить станція, становить приблизно [22]:
 
+```math
+\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
 ```
-ΔAz_hot ≈ arctan( s / (D/2) )
-```
 
-**Перевірка:** JN70CN–IN78UO, D = 1710 km: 6,7° при s = 100 km, **10,0° при s = 150 km** (як у MSHV і AMS/W8WN), 13,2° при s = 200 km.
+**Перевірка:** за таблицею AMS 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, як і 150 km, що використовувалися раніше та в MSHV; на коротких трасах таблиця наближає hot spot до середньої точки.
 
 ## Загасання для недощільного сліду
 
-**Джерело:** рівняння McKinley для недощільних слідів (β = 0, sin α = 1), без підсилення антен; q — лінійна густина електронів, r_e — класичний радіус електрона = 2,818·10⁻¹⁵ m, R1, R2 — відстані від сліду, φ — половина кута розсіювання [36]:
+**Джерело:** рівняння McKinley і Рекомендація ITU-R P.843 для недощільних слідів (sin α = 1), без підсилення антен; q — лінійна густина електронів, r_e — класичний радіус електрона = 2,818·10⁻¹⁵ m, R1, R2 — відстані від сліду, φ — половина кута розсіювання, β — кут між слідом і площиною траси, a₁ — множник початкового радіуса, r₀ у m і h у km (P.843, рівн. 4 і 7) [36]:
 
-```
-L = 10·log10[ 16·π²·R1·R2·(R1 + R2)·cos²φ / ( λ³·q²·r_e² ) ]   dB
+```math
+L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
 ```
 
-**Перевірка:** при q = 10¹⁴ електронів/m на 144 MHz: **181–192 dB** між 600 і 2200 km, що узгоджується з посиланнями статті на 144 MHz: **мінімум 182 dB** (GM8JBJ, за Kaiser & Closs 1952) і **в середньому 200 dB** (OH5IY).
+**Рішення:** у бюджеті лінії та таблиці загасань використовується β = 90° (слід перетинає площину траси, найменш сприятливий випадок: обережне значення), а бюджет показує також найкращий випадок, β = 0. r₀ береться на середній висоті відлуння для даної частоти, h = 124 − 17 log f (P.843, рівн. 15): 0,76 m на 95 km для 50 MHz, 0,40 m на 87 km для 144 MHz, 0,21 m на 79 km для 432 MHz. На 1000 km a₁ становить 0,2 dB на 50 MHz, 0,6 dB на 144 MHz і 1,4 dB на 432 MHz (2,9 dB на 600 km); на фіксованій висоті 102 km у DJ5HG було б близько 70 dB на 432 MHz, тобто жодного відлуння.
+
+**Перевірка:** при q = 10¹⁴ електронів/m, слідах на 89,5 km і β = 0, на 144 MHz: **182–192 dB** між 600 і 2100 km (185 dB на 1000 km), у межах діапазону **172–190 dB**, розрахованого John Worsnop **G4BAO** у його дисертації PhD, як повідомляє GM8JBJ. При β = 90° загасання зростає на 10 dB на 600 km, на 13 dB на 1000 km і на 16 dB на 2100 km; **200 dB у середньому** від OH5IY лежать між двома випадками. 182 dB у таблиці GM8JBJ не є підтвердженням: у таблиці не вказано частоту, її 86,4 dB на ділянку — це загасання у вільному просторі на 500 km при 1 MHz (бракує члена 20 log f: 129,6 dB на 144 MHz), а її статті в сумі дають 163,8 dB, а не 182; на сторінці немає ні «мінімум», ні «144 MHz».
 
 ## Бюджет лінії
 
-```
-P_rx = P_tx(dBm) + G_tx − 2.15 − L + G_rx − 2.15        margin = P_rx − P_min,   P_min = −130 dBm
+```math
+P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
 ```
 
-[37–38]. Підсилення вводяться в dBi і використовуються в dBd (dBi − 2,15). Звіт також дає запас із **середнім загасанням на трасі за OH5IY** (200 dB на 144 MHz, перераховане як λ³ на вибраний діапазон). Посилання зі статті: потрібно близько **70 dBm EIRP** (−130 dBm + 200 dB, напр. близько 400 W на 14 dBi).
+[37–38]. Підсилення вводяться й використовуються в dBi: загасання за McKinley стосується ізотропних антен, тому дипольна поправка 2,15 dB не віднімається (EIRP = потужність + підсилення). Звіт також дає запас із **середнім загасанням на трасі за OH5IY** (200 dB на 144 MHz, перераховане як λ³ на вибраний діапазон). Посилання зі статті: потрібно близько **70 dBm EIRP** (−130 dBm + 200 dB, напр. близько 400 W на 14 dBi).
 
 ## Підсилення і пелюстка антени
 
 **Підсилення – джерело:** крива Günter Hoch **DL6WU** для довгих Yagi залежно від довжини буму L, за повідомленням W8IO (дійсна приблизно від 2 λ) [39]:
 
-```
-G = 7.773 · log10(L/λ) + 11.43   dBi
+```math
+G = 7{.}773\,\log_{10}(L/\lambda) + 11{.}43\ \mathrm{dBi}
 ```
 
 **Перевірка за NEC-моделями L.B. Cebik W4RNL на 432 MHz** (*Appreciating DL6WU Wide-Band Long-Boom Yagi Design*; *70-CM Yagi Stacks Part 2*):
@@ -117,16 +118,16 @@ G = 7.773 · log10(L/λ) + 11.43   dBi
 
 **Пелюстка – джерело:** правило Kraus з круглою пелюсткою θE = θH = θK [40]:
 
-```
-G_lin = 41253 / (θE · θH)   ⇒   θK = sqrt( 41253 / 10^(G/10) )
+```math
+G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
 ```
 
 **Перевірка:** NEC-моделі W4RNL для Yagi DL6WU дають **горизонтальну пелюстку на 5–10 % вужчу**, ніж за Kraus: 33,8° / 26,4° / 22,6° для 12, 19 і 26 елементів проти 37,3° / 28,0° / 23,9°. Прості формули не враховують передні бічні пелюстки (W4RNL, *Long-Boom Yagi Rules of Thumb*). На довгих бумах вертикальна пелюстка трохи ширша за горизонтальну (14 λ: 18,4° / 18,8°).
 
 **Рішення** [41]:
 
-```
-θ_horizontal = 0.93 · θK        θ_vertical = θK
+```math
+\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
 ```
 
 Приклад: Yagi 14 λ на 432 MHz → 20,3 dBi, пелюстка 18,1° по горизонталі й 19,5° по вертикалі; моделі W4RNL дають 20,4 dBi і 18,4° / 18,8°. Це наближені правила, виведені з кількох антен DL6WU.
