@@ -1,4 +1,4 @@
-[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · **Português (Brasil)** · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [ไทย](Showers-th) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
+[English](Showers) · [Italiano](Showers-it) · [Deutsch](Showers-de) · [Nederlands](Showers-nl) · [Français](Showers-fr) · [Español](Showers-es) · [Português](Showers-pt) · **Português (Brasil)** · [Dansk](Showers-da) · [Norsk](Showers-nb) · [Svenska](Showers-sv) · [Íslenska](Showers-is) · [Eesti](Showers-et) · [Lietuvių](Showers-lt) · [Latviešu](Showers-lv) · [Polski](Showers-pl) · [Čeština](Showers-cs) · [Magyar](Showers-hu) · [Română](Showers-ro) · [Ελληνικά](Showers-el) · [Русский](Showers-ru) · [Українська](Showers-uk) · [Türkçe](Showers-tr) · [Afrikaans](Showers-af) · [العربية](Showers-ar) · [עברית](Showers-he) · [اردو](Showers-ur) · [हिन्दी](Showers-hi) · [বাংলা](Showers-bn) · [ไทย](Showers-th) · [Bahasa Indonesia](Showers-id) · [Tagalog](Showers-tl) · [日本語](Showers-ja) · [한국어](Showers-ko) · [中文](Showers-zh) · [中文 (繁體)](Showers-zh-tw)
 
 # Chuvas
 
@@ -22,31 +22,31 @@ O catálogo de chuvas usado por todos os cálculos: **45 chuvas** do **IMO Meteo
 | v km/s, r | Velocidade geocêntrica e índice de população |
 | ZHR | ZHR no máximo (*var.* = variável) |
 | Tipo | *visual* ou *rádio, diurna* |
-| Ativa hoje | *sim* quando a chuva está ativa agora |
+
+As chuvas **ativas hoje (UTC)** aparecem destacadas com um véu amarelo e texto em negrito.
 
 ## Próximo máximo
 
-O programa mostra sempre o **próximo** máximo. Quando a IMO já publicou o calendário daquele ano, ele usa a **data e hora IMO** de `data/massimi_imo.csv` (2026 e 2027 estão incluídos); caso contrário, calcula o instante em que o Sol atinge a longitude solar do máximo (Meeus, *Astronomical Algorithms*, cap. 25, resolvido pelo método de Newton).
+O programa mostra sempre o **próximo** máximo. Quando a IMO publicou o calendário desse ano, usa a **data e hora IMO** de `data/massimi_imo.csv` (2026 e 2027 estão incluídos); caso contrário calcula o instante em que o Sol atinge a longitude solar do máximo (Meeus, *Astronomical Algorithms*, cap. 25, resolvido pelo método de Newton).
 
-**Verificação:** o cálculo concorda com os calendários IMO 2026 e 2027 dentro de poucos minutos quando a IMO dá a hora (p. ex. Quadrântidas 3/1/2026 21:13 contra 21:00; Geminídeas 14/12/2027 19:51 contra 20:00). Exceções: kappa-leônidas diurnas 2026 um dia depois (26/9 em vez de 25/9) e a hora das eta-Aquáridas 2027 (15:10 contra 09:00 da IMO) – nesses casos é usado o valor IMO.
+**Verificação:** o cálculo concorda com os calendários IMO 2026 e 2027 dentro de poucos minutos onde a IMO dá a hora (p. ex. Quadrântidas 3/1/2026 21:13 contra 21:00; Geminídeas 14/12/2027 19:51 contra 20:00). Exceções: kappa-Leônidas diurnas 2026 um dia mais tarde (26/9 em vez de 25/9) e a hora das eta-Aquáridas 2027 (15:10 contra 09:00 da IMO) – nestes casos é usado o valor IMO.
 
-**Adicionar um ano:** quando a IMO publicar um novo calendário, adicione as suas linhas a `data/massimi_imo.csv` (`year;code;MM-DD;hh:mm`, hora vazia se a IMO der apenas o dia). Até lá, o máximo é calculado.
+**Acrescentar um ano:** quando a IMO publicar um novo calendário, acrescente as suas linhas a `data/massimi_imo.csv` (`year;code;MM-DD;hh:mm`, hora vazia se a IMO der apenas o dia). Até lá o máximo é calculado.
 
 ## Chuvas menores e diurnas
 
-O catálogo inclui as **chuvas menores** da lista IMO – por exemplo, as Camelopardálidas de outubro (OCT, ZHR 5, ativas de 5 a 6 de outubro), as Andromédidas, as gama-Ursae Minóridas – e as **chuvas rádio diurnas** de abril a outubro (Piscídeas de abril diurnas, Arietídeas diurnas, zeta-Perseidas diurnas, beta-Táuridas diurnas, kappa-leônidas diurnas, Sextântidas diurnas, …). Mesmo com ZHR pequenas, elas contribuem para o [índice do percurso](Efficiency-Calculation-pt-br#o-modelo) e para o [Hot recomendado](Sky-View-pt-br#hot-recomendado). Para as chuvas rádio diurnas a IMO não dá ZHR: quando nenhuma é indicada, o programa usa um valor de trabalho de 5.
+O catálogo inclui as **chuvas menores** da lista IMO – por exemplo as Camelopardálidas de outubro (OCT, ZHR 5, ativas de 5 a 6 de outubro), as Andromédidas, as gama-Ursae Minóridas – e as **chuvas rádio diurnas** de abril a outubro (Piscídeas de abril diurnas, Arietídeas diurnas, zeta-Perseidas diurnas, beta-Táuridas diurnas, kappa-Leônidas diurnas, Sextântidas diurnas, …). Mesmo com ZHR pequenos contribuem para o [índice do percurso](Efficiency-Calculation-pt-br#o-modelo) e para o [Hot recomendado](Sky-View-pt-br#hot-recomendado). Para as chuvas rádio diurnas a IMO não dá ZHR: quando nenhum é indicado, o programa usa um valor de trabalho de 5.
 
 ## Perfil de atividade e deslocamento do radiante
 
-```
-ZHR(λ☉) = ZHR_max · 10^( −B± · |λ☉ − λ_max| )
-α = α0 + (dα/dλ)·Δλ      δ = δ0 + (dδ/dλ)·Δλ      Δλ = λ☉ − λ_max
+```math
+ZHR(\lambda_\odot) = ZHR_{max}\,10^{-B_\pm |\lambda_\odot - \lambda_{max}|},\qquad \alpha = \alpha_0 + \frac{d\alpha}{d\lambda}\Delta\lambda,\quad \delta = \delta_0 + \frac{d\delta}{d\lambda}\Delta\lambda,\quad \Delta\lambda = \lambda_\odot - \lambda_{max}
 ```
 
-ZHR_max, α0, δ0 e λ_max vêm do calendário IMO; as inclinações B (diferentes antes e depois do máximo) e os deslocamentos diários dα/dλ, dδ/dλ são **valores de trabalho** escritos em `data/sciami.csv` (a tabela de deslocamentos da IMO ainda não foi inserida). *Eq. 9 e 13 do manual.* A posição da Fonte Anti-helion é interpolada linearmente entre as datas da tabela 6 da IMO (`data/ant_radiante.csv`; ativa de 10 de dezembro a 20 de setembro, ZHR cerca de 4).
+ZHR_max, α0, δ0 e λ_max vêm do calendário IMO; as inclinações B (diferentes antes e depois do máximo) e os deslocamentos diários dα/dλ, dδ/dλ são **valores de trabalho** escritos em `data/sciami.csv` (a tabela de deslocamentos da IMO ainda não foi incorporada). *Eq. 9 e 13 do manual.* A posição da Fonte Anti-helion é interpolada linearmente entre as datas da tabela 6 da IMO (`data/ant_radiante.csv`; ativa de 10 de dezembro a 20 de setembro, ZHR cerca de 4).
 
 ## Editar o catálogo
 
-`data/sciami.csv` é um arquivo de texto simples (separador `;`) que você pode editar: código, nome, início e fim (MM-DD), λ max, A.R., Decl., deslocamentos, v, r, ZHR, B antes/depois, tipo (V visual, R rádio diurna). Se uma linha estiver errada, o programa mostra uma mensagem na inicialização e a ignora.
+`data/sciami.csv` é um arquivo de texto simples (separador `;`) que você pode editar: código, nome, início e fim (MM-DD), λ max, A.R., Decl., deslocamentos, v, r, ZHR, B antes/depois, tipo (V visual, R rádio diurna). Se uma linha estiver errada, o programa mostra uma mensagem na inicialização e ignora-a.
 
-Fontes: International Meteor Organization – Meteor Shower Calendar 2026 e 2027, [www.imo.net](https://www.imo.net) (tabelas 5, 6 e 7); Philip G0ISW (taxas horárias rádio máximas); Rossano IZ5TEK (scattertek).
+Fontes: International Meteor Organization – Meteor Shower Calendar 2026 e 2027, [www.imo.net](https://www.imo.net) (tabelas 5, 6 e 7); Rossano IZ5TEK (scattertek).

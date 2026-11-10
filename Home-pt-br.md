@@ -1,10 +1,10 @@
-[English](Home) · [Italiano](Home-it) · [Deutsch](Home-de) · [Nederlands](Home-nl) · [Français](Home-fr) · [Español](Home-es) · [Português](Home-pt) · **Português (Brasil)** · [Dansk](Home-da) · [Norsk](Home-nb) · [Svenska](Home-sv) · [Íslenska](Home-is) · [Eesti](Home-et) · [Lietuvių](Home-lt) · [Latviešu](Home-lv) · [Polski](Home-pl) · [Čeština](Home-cs) · [Magyar](Home-hu) · [Română](Home-ro) · [Ελληνικά](Home-el) · [Русский](Home-ru) · [Українська](Home-uk) · [Türkçe](Home-tr) · [Afrikaans](Home-af) · [العربية](Home-ar) · [עברית](Home-he) · [اردو](Home-ur) · [हिन्दी](Home-hi) · [বাংলা](Home-bn) · [Bahasa Indonesia](Home-id) · [Tagalog](Home-tl) · [ไทย](Home-th) · [日本語](Home-ja) · [한국어](Home-ko) · [中文](Home-zh) · [中文 (繁體)](Home-zh-tw)
+[English](Home) · [Italiano](Home-it) · [Deutsch](Home-de) · [Nederlands](Home-nl) · [Français](Home-fr) · [Español](Home-es) · [Português](Home-pt) · **Português (Brasil)** · [Dansk](Home-da) · [Norsk](Home-nb) · [Svenska](Home-sv) · [Íslenska](Home-is) · [Eesti](Home-et) · [Lietuvių](Home-lt) · [Latviešu](Home-lv) · [Polski](Home-pl) · [Čeština](Home-cs) · [Magyar](Home-hu) · [Română](Home-ro) · [Ελληνικά](Home-el) · [Русский](Home-ru) · [Українська](Home-uk) · [Türkçe](Home-tr) · [Afrikaans](Home-af) · [العربية](Home-ar) · [עברית](Home-he) · [اردو](Home-ur) · [हिन्दी](Home-hi) · [বাংলা](Home-bn) · [ไทย](Home-th) · [Bahasa Indonesia](Home-id) · [Tagalog](Home-tl) · [日本語](Home-ja) · [한국어](Home-ko) · [中文](Home-zh) · [中文 (繁體)](Home-zh-tw)
 
 # YA-MS – previsões de meteor scatter e eficiência das chuvas ao vivo
 
 *por Costantino Cerrotta IC8TEM*
 
-O **YA-MS** é um programa gratuito para radioamadores que operam em **meteor scatter (MS) em 50, 70, 144, 222 e 432 MHz**. Para o percurso real entre o seu locator e o do correspondente, ele calcula hora a hora o quanto cada chuva de meteoros ativa ajuda esse percurso (a sua **eficiência**), de que lado do percurso chegam as reflexões (**Hot A / Hot B**), para onde apontar a antena e uma previsão experimental das reflexões por hora obtida de um **radar meteórico ao vivo** (Collm, Alemanha). Funciona em **Windows, Linux e macOS** (.NET 8 + Avalonia), com 36 idiomas de interface.
+O **YA-MS** é um programa gratuito para radioamadores que trabalham em **meteor scatter (MS) nos 50, 70, 144, 222 e 432 MHz**. Para o percurso real entre o seu locator e o do correspondente, calcula hora a hora quanto cada chuva de meteoros ativa ajuda esse percurso (a sua **eficiência**), de que lado do percurso chegam as reflexões (**Hot A / Hot B**), para onde apontar a antena e uma previsão experimental das reflexões por hora obtida de um **radar meteórico ao vivo** (Collm, Alemanha). Funciona em **Windows, Linux, Raspberry Pi e macOS** (.NET 8 + Avalonia), com 36 idiomas de interface.
 
 A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (versão 7). Cada fórmula e cada dado do programa cita a sua fonte; veja [Fontes](Sources-pt-br).
 
@@ -16,13 +16,13 @@ A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"M
 
 ## Para quem é
 
-- Operadores que querem saber **quando** um percurso de meteor scatter está aberto e **para onde** apontar, indo além do genérico "o máximo da chuva é hoje à noite".
-- Estações que operam **percursos longos em 144 e 432 MHz**, onde a posição do radiante decide se uma chuva é útil ou inútil.
-- Quem quiser **conferir os números**: o manual de cálculo e a explicação integrada ao programa apresentam cada passo com a sua origem: uma fonte publicada, uma verificação feita no programa ou uma escolha do programa.
+- Operadores que querem saber **quando** um percurso de meteor scatter está aberto e **para onde** apontar, para além do genérico "esta noite é o máximo da chuva".
+- Estações que trabalham **percursos longos nos 144 e 432 MHz**, onde a posição do radiante decide se uma chuva é útil ou inútil.
+- Quem quiser **verificar os números**: o manual de cálculo e a explicação integrada no programa apresentam cada passo com a sua origem: uma fonte publicada, uma verificação feita no programa ou uma escolha do programa.
 
 ## As abas
 
-Desde a versão 1.6 as abas principais têm **subabas** (uma linha mais clara embaixo da principal). Na inicialização, uma tela de abertura de 5 segundos mostra as Perseidas sobre o VLT do ESO (foto ESO/S. Guisard, CC BY 4.0).
+Desde a versão 1.6 as abas principais têm **subabas** (uma linha mais clara abaixo da principal). Na inicialização, uma tela de abertura de 5 segundos mostra as Perseidas sobre o VLT do ESO (foto ESO/S. Guisard, CC BY 4.0).
 
 | Aba | Subaba | O que mostra |
 |---|---|---|
@@ -30,18 +30,18 @@ Desde a versão 1.6 as abas principais têm **subabas** (uma linha mais clara em
 | | [Fluxo radar](Radar-Flux-pt-br) | Contagens horárias de meteoros e altitudes dos rastros lidas do radar SKiYMET de Collm, imagem de Sodankylä, estimativa na sua banda |
 | | [Radar GRAVES](GRAVES-Radar-pt-br) | O percurso de forward scatter GRAVES → você: zona útil no feixe, setor e passo, próxima passagem do feixe, como escutar |
 | | [Coleta de dados](Data-Collection-pt-br) | Três fluxos de cluster telnet (DX cluster, RBN, DM4X/PSKReporter) e o filtro dos spots MS |
-| **Cálculo de previsão** | [Cálculo de previsão](Sky-View-pt-br) | Mapa em planta do percurso com Hot A / Hot B, lóbulo da antena, zonas PREV e deslocamento das chuvas; lista de chuvas; pequena abóbada celeste com os radiantes e as direções de antena corretas; seção vista a partir da antena |
+| **Cálculo de previsão** | [Cálculo de previsão](Sky-View-pt-br) | Mapa em planta do percurso com Hot A / Hot B, lóbulo da antena, zonas PREV e deslocamento das chuvas; lista de chuvas; pequena abóbada celeste com os radiantes e as direções de antena certas; seção vista a partir da antena |
 | | [Geometria e atenuação](Geometry-and-Path-Loss-pt-br) | Distância, ponto médio, elevação, Hot A / Hot B, limites da zona comum, atenuação do percurso 28–432 MHz, balanço do enlace, antena |
 | | [Cálculo da eficiência](Efficiency-Calculation-pt-br) | Cartões de resumo, eficiência horária de cada chuva com lado A/B, índice do percurso, comparação com DH9GCD, gráfico |
-| | [Previsões experimentais](Experimental-Forecasts-pt-br) | Fluxo de Collm transposto para 144 MHz (ou qualquer frequência) com λ^k e fator de estação K, previsão para 24 horas, comparação com o RMOB |
+| | [Previsões experimentais](Experimental-Forecasts-pt-br) | Fluxo de Collm transposto para 144 MHz (ou qualquer frequência) com λ^k e fator de estação K, previsão a 24 horas, comparação com o RMOB |
 | **Documentos técnicos** | [Fontes](Sources-pt-br) | Todas as fontes; a principal é o artigo Cerrotta–Sartori |
-| | [Mapa dos radares europeus](European-Radar-Map-pt-br) | Onde ficam Collm, Sodankylä, GRAVES e CMOR em relação à sua estação |
+| | [Mapa dos radares europeus](European-Radar-Map-pt-br) | Onde estão Collm, Sodankylä, GRAVES e CMOR em relação à sua estação |
 | | [Eficiência - explicação](Efficiency-Explanation-pt-br) | Documento passo a passo sobre o cálculo da eficiência, exportável para Word |
-| [Chuvas ao vivo](Live-Showers-pt-br) | – | ZHR medidas pela Global Meteor Network e mapas de radiantes do CMOR |
+| [Chuvas ao vivo](Live-Showers-pt-br) | – | ZHR medidos pela Global Meteor Network e mapas de radiantes do CMOR |
 | [Chuvas](Showers-pt-br) | – | Catálogo IMO com o próximo máximo (data e hora IMO ou calculadas) |
 | [Mapa de quadrados](Grid-Square-Map-pt-br) | – | Quadrados Maidenhead trabalhados e confirmados a partir de um arquivo ADIF, uma aba por banda |
 
-Acima das abas há três linhas de comandos (o seu locator, correspondente, banda, antena, altitude dos rastros, hora); veja [Primeiros passos](Getting-Started-pt-br). O botão **Comandos** as recolhe; o idioma e o esquema de cores são escolhidos no canto superior direito; veja [Configurações e pasta de dados](Settings-and-Data-Folder-pt-br).
+Acima das abas há três linhas de comandos (o seu locator, correspondente, banda, antena, altitude dos rastros, hora); veja [Primeiros passos](Getting-Started-pt-br). O botão **Comandos** as oculta; o idioma e o esquema de cores são escolhidos no canto superior direito; veja [Configurações e pasta de dados](Settings-and-Data-Folder-pt-br).
 
 ## Em resumo
 
@@ -49,8 +49,8 @@ Acima das abas há três linhas de comandos (o seu locator, correspondente, band
 - **Modelo de reflexão especular** (McKinley) em pontos da camada E a cada 15 km, com a altitude dos rastros lida ao vivo do radar de Collm.
 - **Hot A / Hot B** a 150 km de cada lado do ponto médio (ajustável de 30 a 400 km), o recomendado em vermelho, os que já estão dentro do lóbulo da sua antena em cinza.
 - **Radar ao vivo**: Collm é verificado a cada 5 minutos e só as fontes alteradas são baixadas de novo; sem conexão o programa continua funcionando com os últimos dados salvos.
-- Previsão **experimental** em 50/144/432 MHz com a regra λ³ de SM6FHZ, comparável com os observadores RMOB.
-- Tudo em uma única pasta **`data`** ao lado do programa: nada de AppData nem de pastas do sistema.
+- Previsão **experimental** a 50/144/432 MHz com a regra λ³ de SM6FHZ, comparável com os observadores RMOB.
+- Tudo em uma única pasta **`data`** ao lado do programa: nada de AppData nem pastas do sistema.
 
 > A eficiência é um modelo experimental (reflexão especular + rastros subdensos). Compare-a com o MCG_MS, o MS-Soft e a sua própria experiência no ar.
 

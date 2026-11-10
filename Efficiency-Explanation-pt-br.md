@@ -1,4 +1,4 @@
-[English](Efficiency-Explanation) · [Italiano](Efficiency-Explanation-it) · [Deutsch](Efficiency-Explanation-de) · [Nederlands](Efficiency-Explanation-nl) · [Français](Efficiency-Explanation-fr) · [Español](Efficiency-Explanation-es) · [Português](Efficiency-Explanation-pt) · **Português (Brasil)** · [Dansk](Efficiency-Explanation-da) · [Norsk](Efficiency-Explanation-nb) · [Svenska](Efficiency-Explanation-sv) · [Íslenska](Efficiency-Explanation-is) · [Eesti](Efficiency-Explanation-et) · [Lietuvių](Efficiency-Explanation-lt) · [Latviešu](Efficiency-Explanation-lv) · [Polski](Efficiency-Explanation-pl) · [Čeština](Efficiency-Explanation-cs) · [Magyar](Efficiency-Explanation-hu) · [Română](Efficiency-Explanation-ro) · [Ελληνικά](Efficiency-Explanation-el) · [Русский](Efficiency-Explanation-ru) · [Українська](Efficiency-Explanation-uk) · [Türkçe](Efficiency-Explanation-tr) · [Afrikaans](Efficiency-Explanation-af) · [العربية](Efficiency-Explanation-ar) · [עברית](Efficiency-Explanation-he) · [اردو](Efficiency-Explanation-ur) · [हिन्दी](Efficiency-Explanation-hi) · [বাংলা](Efficiency-Explanation-bn) · [Bahasa Indonesia](Efficiency-Explanation-id) · [Tagalog](Efficiency-Explanation-tl) · [ไทย](Efficiency-Explanation-th) · [日本語](Efficiency-Explanation-ja) · [한국어](Efficiency-Explanation-ko) · [中文](Efficiency-Explanation-zh) · [中文 (繁體)](Efficiency-Explanation-zh-tw)
+[English](Efficiency-Explanation) · [Italiano](Efficiency-Explanation-it) · [Deutsch](Efficiency-Explanation-de) · [Nederlands](Efficiency-Explanation-nl) · [Français](Efficiency-Explanation-fr) · [Español](Efficiency-Explanation-es) · [Português](Efficiency-Explanation-pt) · **Português (Brasil)** · [Dansk](Efficiency-Explanation-da) · [Norsk](Efficiency-Explanation-nb) · [Svenska](Efficiency-Explanation-sv) · [Íslenska](Efficiency-Explanation-is) · [Eesti](Efficiency-Explanation-et) · [Lietuvių](Efficiency-Explanation-lt) · [Latviešu](Efficiency-Explanation-lv) · [Polski](Efficiency-Explanation-pl) · [Čeština](Efficiency-Explanation-cs) · [Magyar](Efficiency-Explanation-hu) · [Română](Efficiency-Explanation-ro) · [Ελληνικά](Efficiency-Explanation-el) · [Русский](Efficiency-Explanation-ru) · [Українська](Efficiency-Explanation-uk) · [Türkçe](Efficiency-Explanation-tr) · [Afrikaans](Efficiency-Explanation-af) · [العربية](Efficiency-Explanation-ar) · [עברית](Efficiency-Explanation-he) · [اردو](Efficiency-Explanation-ur) · [हिन्दी](Efficiency-Explanation-hi) · [বাংলা](Efficiency-Explanation-bn) · [ไทย](Efficiency-Explanation-th) · [Bahasa Indonesia](Efficiency-Explanation-id) · [Tagalog](Efficiency-Explanation-tl) · [日本語](Efficiency-Explanation-ja) · [한국어](Efficiency-Explanation-ko) · [中文](Efficiency-Explanation-zh) · [中文 (繁體)](Efficiency-Explanation-zh-tw)
 
 # Eficiência - explicação
 
@@ -6,17 +6,17 @@
 
 [![Eficiência - explicação](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png)
 
-Um documento técnico, *"Come YA-MS calcola l'efficienza di uno sciame"* (Como o YA-MS calcula a eficiência de uma chuva), mostrado dentro do programa como uma página clara. Ele explica **passo a passo** como a eficiência é obtida e indica, para cada passo, **de onde ele vem**. Por enquanto o documento está **em italiano**; esta wiki apresenta o seu conteúdo em português em [Cálculo da eficiência](Efficiency-Calculation-pt-br#o-modelo) e [Geometria e atenuação](Geometry-and-Path-Loss-pt-br).
+Um documento técnico, *"Come YA-MS calcola l'efficienza di uno sciame"* (Como o YA-MS calcula a eficiência de uma chuva), mostrado dentro do programa como uma página clara. Explica **passo a passo** como se obtém a eficiência e indica, para cada passo, **de onde vem**. O programa o mostra **no idioma da interface** (todos os 36 idiomas), assim como o manual de cálculo; esta wiki também apresenta o seu conteúdo em [Cálculo da eficiência](Efficiency-Calculation-pt-br#o-modelo) e [Geometria e atenuação](Geometry-and-Path-Loss-pt-br).
 
 ## Etiquetas
 
-Cada passo traz uma etiqueta colorida:
+Cada passo tem uma etiqueta colorida:
 
 | Etiqueta | Cor | Significado |
 |---|---|---|
-| **FONTE** (fonte) | azul | o passo retoma uma fonte citada; o número entre colchetes remete à lista no final |
+| **FONTE** (fonte) | azul | o passo retoma uma fonte citada; o número entre colchetes remete à lista no fim |
 | **RILIEVO** (verificação) | verde | comparação entre o programa e as fontes, com o resultado |
-| **SCELTA** (escolha) | laranja | uma escolha do programa, não tirada de uma fonte: a ser conferida com a experiência no ar |
+| **SCELTA** (escolha) | laranja | uma escolha do programa, não tirada de uma fonte: a ser verificada com a experiência no ar |
 
 ## Capítulos
 
@@ -46,6 +46,8 @@ Cada passo traz uma etiqueta colorida:
 |---|---|
 | `data/efficienza_spiegazione.txt` | O texto mostrado na aba, um bloco por linha (`TITLE`, `SUB`, `H1`, `H2`, `P`, `TAG|FONTE|…`, `TAG|RILIEVO|…`, `TAG|SCELTA|…`, `EQ`, `LI`, `SRC`) |
 | `data/efficienza_spiegazione.docx` | A versão Word |
-| `doc/YA-MS_manuale_calcoli.docx` | O **manual de cálculo**: todas as equações (editor de equações do Word), numeradas, com as suas fontes |
+| `data/spiegazione/efficienza_spiegazione_<code>.txt` / `.docx` | O mesmo documento nos outros 35 idiomas (p. ex. `_en`, `_de`, `_pt-br`) |
+| `doc/YA-MS_manuale_calcoli.docx` | O **manual de cálculo** (em italiano): todas as equações (editor de equações do Word), numeradas, com as suas fontes |
+| `doc/manuali/YA-MS_manuale_calcoli_<code>.docx` | O manual de cálculo nos outros 35 idiomas |
 
-Os dois documentos são regenerados a partir do código-fonte com `tools/build_spiegazione.py data` e `node tools/build_manuale.js doc/YA-MS_manuale_calcoli.docx`.
+Os dois documentos são regenerados a partir do código-fonte com `tools/build_spiegazione.py data [code]` e `node tools/build_manuale.js <file.docx> [code]`; as traduções estão em `tools/traduzioni_doc/` (`tools/build_documenti.sh` reconstrói todos os idiomas).
